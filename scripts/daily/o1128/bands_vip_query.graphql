@@ -1,0 +1,6 @@
+# 毎朝の bands_vip_<日付>_raw.json を取る graphql（日付の2か所ずつを書き換える。日時は引用符で囲む）。vip は 7,000円以上の注文＝b7 の件数と同じ数が返ること
+{ all: ordersCount(query: "created_at:>='2026-11-28T00:00:00+09:00' created_at:<'2026-11-29T00:00:00+09:00'") { count precision }
+  b7: ordersCount(query: "created_at:>='2026-11-28T00:00:00+09:00' created_at:<'2026-11-29T00:00:00+09:00' current_total_price:>=7000") { count precision }
+  b8: ordersCount(query: "created_at:>='2026-11-28T00:00:00+09:00' created_at:<'2026-11-29T00:00:00+09:00' current_total_price:>=8000") { count precision }
+  b10: ordersCount(query: "created_at:>='2026-11-28T00:00:00+09:00' created_at:<'2026-11-29T00:00:00+09:00' current_total_price:>=10000") { count precision }
+  vip: orders(first: 60, query: "created_at:>='2026-11-28T00:00:00+09:00' created_at:<'2026-11-29T00:00:00+09:00' current_total_price:>=7000") { nodes { name createdAt currentTotalPriceSet { shopMoney { amount } } lineItems(first: 10) { nodes { quantity product { id } } } } } }
