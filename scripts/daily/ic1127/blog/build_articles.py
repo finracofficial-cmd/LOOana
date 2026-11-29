@@ -224,7 +224,7 @@ A['glove'] = dict(
  ])
 
 BAN = ['4.9', 'No.1', '15万', '一生モノ', 'ブランドだから安心', '年間', 'OFF）※', '限定セール', '在庫限り', '残りわずか', '9,980', '14,800', '全車種対応', '安心して着用']
-def build(key, colors=None, outdir=None):
+def build(key, colors=None, outdir=None, date='2026-11-27'):   # date: 下書きのファイル名と「◯/◯時点」に使う（11/29 の 68本目から渡す）
     a = A[key]
     body = '\n'.join(a['body'])
     if '__COLORS__' in body:
@@ -240,8 +240,8 @@ def build(key, colors=None, outdir=None):
             f'タイトル: {a["title"]}\nhandle: {handle}\nタグ: pid-{a["pid"]} / {a["name"]} / 使い方\n'
             f'SEOタイトル: {a["seo_title"]}\nSEO説明文: {a["seo_desc"]}\nsummary: {a["summary"]}\n'
             f'アイキャッチ: {a["hero_note"]}\nレビュー: 不使用\n'
-            f'内容の根拠: 商品ページ（11/27時点の商品説明＋よくある質問・まとめ買い表示・商品画像の注記）の記載のみ。{a["avoid"]}\n-->\n')
-    path = f'{ROOT}/data/lp/blog-{a["slug"]}-2026-11-27.html'
+            f'内容の根拠: 商品ページ（{int(date[5:7])}/{int(date[8:])}時点の商品説明＋よくある質問・まとめ買い表示・商品画像の注記）の記載のみ。{a["avoid"]}\n-->\n')
+    path = f'{ROOT}/data/lp/blog-{a["slug"]}-{date}.html'
     open(path, 'w', encoding='utf-8').write(meta + html_ + '\n')
     one = html_.replace('\n', '')
     v = {'article': {'blogId': BLOG, 'title': a['title'], 'handle': handle, 'author': {'name': 'LOOTY'},
