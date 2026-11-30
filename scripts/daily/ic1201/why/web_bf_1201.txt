@@ -3,3 +3,12 @@ Amazon ブラックフライデー 2026（Amazon.co.jp）
   先行セール 11/27（金）0:00〜11/29（日）23:59／本セール 11/30（月）0:00〜12/7（月）23:59（合計11日間）
   出典: https://www.watch.impress.co.jp/docs/news/2157749.html（2026/11/19 11:25）・https://www.phileweb.com/news/hobby/202611/19/8720.html（2026/11/19 12:30）
   ※ほかの広告主の入札は Meta から見えないので、LOOTY の CPM の上昇との関係は確かめられない（時期が重なるだけ）
+
+追記 12/01 00時台（ユーザー「cpmがこうとうする時期なんだっけ？いつもこの時期は」）・外の情報（LOOTY のデータではない）
+楽天スーパーSALE: 2026年12月の日程は検索では見つからず（未発表）。前回の12月（2025年）は 12/4 20:00〜12/11 01:59、2026年9月は 9/4 20:00〜9/11 01:59＝「4日20時〜11日」の型（過去の型からの見込みで、正式な発表ではない）
+  出典: https://www.goal.com/jp/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/when-is-rakuten-super-sale-december/blta5dbd83fb555a265 ・ https://event.rakuten.co.jp/campaign/supersale/20260904kahkt/presale/
+Meta の CPM の季節（主に米国・英語圏の広告会社。日本の月別の数字は見つからなかった）:
+  Lebesgue（2025年）: 業界の中央値の CPM は 11/10 の週に9月より +15%、ブラックフライデーの週 +59%、当日 +84%。同じ期間の1購入あたりの費用は −20%（買う人が増えるため）
+  Jon Loomer（2024年）: 毎年上がるとは限らない・曜日のずれも混ざる
+  Marketing Brew: その時期を過ぎると高い CPM は下がる、という広告代理店の見方（日付は無し）
+  出典: https://lebesgue.io/facebook-ads/are-meta-ads-worth-it-black-friday ・ https://www.jonloomer.com/qvt/holiday-competition-and-cpm/ ・ https://marketingbrew.com/stories/media-buyers-navigating-higher-ad-prices-on-meta
