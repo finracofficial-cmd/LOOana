@@ -1,0 +1,2 @@
+{"strip":false,"removed":0,"visibleTimer":["14:55","14:52"],"bar":"あと 14:52 で限定セール終了！⏰","errors":8}
+{"strip":true,"removed":1,"visibleTimer":["14:56","14:53"],"bar":"あと 14:53 で限定セール終了！⏰","errors":0}
