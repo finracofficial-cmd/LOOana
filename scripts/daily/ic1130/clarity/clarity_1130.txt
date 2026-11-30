@@ -1,0 +1,22 @@
+■ Clarity（11/24 0時〜11/30 16:24）↔ Shopify（11/24〜11/30 16:26 の取得）
+  セッション: Clarity 12,805（うちボット 702＝5.5%）↔ Shopify 15,398（Clarity ÷ Shopify 83%）
+  カートに入れた: Clarity 314 ↔ Shopify 927｜チェックアウト: Clarity 5 ↔ Shopify（決済画面まで来た） 830・購入 453 → Clarity のイベントは数え漏れが大きく、買う流れの数字には使えない（決済画面の中は Clarity に映っていない形）
+  1セッションのページ数 1.17・スクロールの深さの平均 23.8%・操作していた時間 33秒／滞在 83秒
+  気になる操作（セッション数・割合）: イライラしたクリック 1（< 0.01%）・デッド クリック 107（0.84%）・過剰なスクロール 1（< 0.01%）・クイック バック クリック 178（1.39%）
+  ブラウザー: Instagram の中 46.7%・Facebook の中 14.9%（アプリの中で見ている人 61.6%）・Safari 21.4%・Chrome（スマホ） 14.0%
+  よく見られたページ: 伸縮ガラスクリーナー 2,609・ナノガラス脱毛パッド 1,827・W固定スマホ車載ホルダー 1,586・ワイド水切りワイパー 1,019・4-in-1マルチクリーナー 857・スマートノーズEMS美顔器 734・快適マジックインソール 711・360°マルチクリップ車載スマホホルダー 647・クリアビューレインガードフィルム 612・マグネットドアクッション 471・トップページ 399・2WAY防眩サンバイザー 291
+  JavaScript エラー 合計 69,154件:
+    null is not an object (evaluating 'document.getelementbyid("minutes").textconten … 51,660件（74.70%）
+    cannot set properties of null (setting 'textcontent') … 16,024件（23.17%）
+    can't find variable: _autofillcallbackhandler … 556件（0.80%）
+    error invoking postmessage: java object is gone … 299件（0.43%）
+    cannot read properties of null (reading 'addeventlistener') … 189件（0.27%）
+  → 「minutes」の2種類（Safari と Chrome で書き方が違うだけの同じエラー）で 67,684件＝97.9%
+  表示の速さ: LCP 1.864s（Google の「良い」は 2.5秒以内）・INP 216ms（「良い」は 200ms 以内）・CLS 0.013（「良い」は 0.1 以下）
+■ 確認用ブラウザ（iPhone 13 の画面・計測の通信は止めた・お店には保存していない）
+  ガラスクリーナーのページ（高さ 13,631px・最初の画面は上から 4.9% まで）: 価格 6.0%・カラー 7.4%・まとめ買いの枠 11.3〜12.5%・「カートに追加する」15.0%・質問欄 17.6%・説明 19.4%〜・レビューの欄 85.2%・よく一緒に購入 96.0%（m2.js・measure.js）
+  ナノのページ: 「カートに追加する」13.3%・説明 17.3%〜（measure.js）
+  /products/nano-fine-fiber-defogging-and-windproof-window-cleaning-brush {"strip":false,"removed":0,"errors10s":11,"kinds":{"Cannot set properties of null (setting 'textContent')":11},"addBtn":true,"low":true}
+  /products/nano-fine-fiber-defogging-and-windproof-window-cleaning-brush {"strip":true,"removed":1,"errors10s":0,"kinds":{},"addBtn":true,"low":true}
+  / {"strip":false,"removed":0,"errors10s":240,"kinds":{"Cannot set properties of null (setting 'textContent')":240},"addBtn":false,"low":true}
+  / {"strip":true,"removed":24,"errors10s":0,"kinds":{},"addBtn":false,"low":true}

@@ -1,0 +1,54 @@
+商品の価格の下にある、表示先のないタイマーの script を消す手順（2026-11-30）
+
+■ 何が起きているか
+・商品ページの価格の下（「残りわずか お早めに」の直後）に、20分のタイマーを毎秒書きかえる script が入っている
+・書きかえる先（id="minutes" と id="seconds" の要素）がページのどこにも無いので、1秒ごとにエラーになる
+・商品の一覧（トップページなど）では商品カード1枚ごとに同じ script が入っていて、トップページでは1秒に24回エラーになる
+・Clarity の7日（11/24〜11/30）の JavaScript エラー 69,154件のうち 67,684件（97.9%）がこれ
+・画面には何も出ていない（書きかえる先が無いため）。消しても見た目は変わらない
+
+■ 確かめたこと（確認用ブラウザ・お店には保存していない・計測の通信は止めた）
+・ガラスクリーナーのページ: そのまま 10秒でエラー 11回 → この script だけ除くと 0回。「カートに追加する」ボタン・「残りわずか お早めに」はそのまま出る
+・トップページ: そのまま 10秒でエラー 240回（script 24個）→ 除くと 0回
+
+■ 手順
+1. Shopify 管理画面 → オンラインストア → テーマ → 公開中のテーマの「…」→「コードを編集」
+2. 左上の検索で  getElementById("minutes")  を探す
+   （商品ページとトップページの商品カードの両方に出ているので、価格を出す共通のファイル＝snippets の price.liquid の可能性が高い。ファイル名はこちらからは見ていない）
+3. 見つかった <script> から </script> までをまるごと消して保存する。消すのは下の部分だけ（すぐ上の「残りわずか お早めに」の div は残す）
+
+<script>
+(function () {
+  let duration = 20 * 60; // 20分（秒）
+  let timer = duration;
+
+  function startTimer() {
+    setInterval(function () {
+      let minutes = Math.floor(timer / 60);
+      let seconds = timer % 60;
+
+      document.getElementById("minutes").textContent =
+        minutes.toString().padStart(2, "0");
+      document.getElementById("seconds").textContent =
+        seconds.toString().padStart(2, "0");
+
+      timer--;
+
+      if (timer < 0) {
+        timer = duration; // 0になったら復活
+      }
+    }, 1000);
+  }
+
+  document.addEventListener("DOMContentLoaded", startTimer);
+})();
+</script>
+
+4. 保存したら、商品ページとトップページを開いて見た目が変わっていないことを確かめる。1〜2日あとの Clarity で「minutes」のエラーが消えているかを見る
+
+■ 消したくない場合（同じ動きのまま、エラーだけ止める）
+上の script の  function startTimer() {  のすぐ下に、次の1行を足す
+    if (!document.getElementById("minutes") || !document.getElementById("seconds")) return;
+
+■ 分かっていないこと
+・このエラーが売上や表示の速さに影響しているかは分からない（ほかの部品は動いていて、注文も入っている）。消して数字が良くなるとは言えない
