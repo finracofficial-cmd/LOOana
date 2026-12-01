@@ -1,0 +1,28 @@
+■ 変更履歴（日本時間 12/01 9時〜17:01 の取得まで）
+  16:52:50 UPDATE_CAMPAIGN_BUDGET_SCHEDULING_STATE（ビジュアル耳かきv2）Power Editor
+  16:52:50 UPDATE_AD_SET_TARGET_SPEC（ビジュアル耳かきv2）Power Editor
+  16:52:50 UPDATE_AD_SET_OPTIMIZATION_GOAL（ビジュアル耳かきv2）Power Editor
+  16:52:50 UPDATE_AD_SET_BID_STRATEGY（ビジュアル耳かきv2）Power Editor
+  16:52:50 CREATE_AD_SET（ビジュアル耳かきv2）Power Editor
+  16:52:50 UPDATE_CAMPAIGN_GROUP_BUDGET_SCHEDULING_STATE（ビジュアル耳かきv2）Power Editor
+  16:52:50 CREATE_CAMPAIGN_GROUP（ビジュアル耳かきv2）Power Editor
+  16:52:52 CREATE_AD（A）Power Editor
+  16:53:08 UPDATE_AD_SET_RUN_STATUS（ビジュアル耳かきv2）Power Editor
+  16:53:08 UPDATE_BUDGET_FLEX_TOGGLE_STATUS（ビジュアル耳かきv2）Power Editor
+  16:53:40 UPDATE_AD_RUN_STATUS（A）Power Editor
+  16:58:13 UPDATE_AD_RUN_STATUS（A）Meta
+  最初の配信の記録: まだ無い（17:01 の取得時点）
+■ 新しいキャンペーン（直読 17:02）
+  ビジュアル耳かきv2（キャンペーン 52589890075212・広告セット 52589890075612・日予算 8,000・ENABLED）｜広告 A（52589890157012・ACTIVE・審査 APPROVED）
+  動画 7682437046731803924.mp4（素材 2021100672199099）・投稿 122167068303157201・ボタン SHOP_NOW・リンク先 https://looty-japan.com/products/fu-visual-earpick-ear-cleaning-mobile-app
+  見出し 6本・本文 6本・ほかの商品の名前が入った文 0本｜商品の拡張 OPT_IN・商品閲覧 OPT_OUT
+■ 前回（ビジュアル耳かき v1）
+  キャンペーン 52561561229012・PAUSED・動画 7673103669063093525 (2).mp4（素材 2246880272728054）・投稿 122156285283157201・見出し 1本・本文 6本・商品の拡張 OPT_OUT・商品閲覧 OPT_IN・ボタン SHOP_NOW
+  広告を出した日 2026-08-28〜2026-09-01（5日）・広告費 26,459（Meta 8/28〜9/4 の合計 26,464）・表示 9,402・クリック 176（クリック率 1.87%・クリック1回 150円）・来訪 136・カート（Meta）9・購入（Meta）6
+  Shopify: 08-28 2個・08-29 2個・08-30 2個＝6個・売上（値引後）28,884・倍率 0.72・利益 -7,325（今の原価 1,625 で計算。8/31 の記録は 0.79・−6,453）
+  クリック1回の粗利 109円（前回）→ 同じ買われ方なら クリック1回 87円まで 倍率 1.25・72円まで 1.5（前回は 150円）
+■ 商品と見方の線
+  【在庫セール⏰】【累計15万台突破🏆】LOOTY ビジュアル耳かき【顧客満足度4.9⭐️】【全国送料無料🚗】｜ACTIVE・在庫 22,560・売価 4,980（2色）・原価 1,625（32.6%）・1個の粗利 3,355
+  事故停止（購入0のまま 粗利×3）10,065円｜広告費1万円あたり 倍率 1.25 ＝ 3.7個・1.5 ＝ 4.5個・1.94 ＝ 5.8個
+  判定: 2日目の確認 12/3 朝（12/2 の終日まで・基準5 のクリック率）・丸2日の通算 12/4 朝・7日 12/8 朝（12/1〜12/7）
+  日予算の合計 194,500 → 202,500・配信中 13本 → 14本
