@@ -1,0 +1,41 @@
+12/03 ユーザー「クリック率低下は外的要因が濃厚？幅広にリサーチしてくれる？」→ 外の情報（LOOTY のデータではない・検索と公開ページの読み取り）
+
+■ 見つからなかったもの
+- 2026/11/30〜12/02 に Meta 広告のクリック率が広く下がったという報告（日本語・英語とも）
+- 同じ時期の Meta 広告の障害・不具合の報告（障害の記録サイトで見つかった最新は 2026年9月22日の配信障害 1.5時間・10月の WhatsApp。Meta の公式ステータスページは中身が読み取れず、11/27〜12/3 は未確認）
+- 2026年のブラックフライデー〜サイバーマンデーのクリック率を日ごとに出した集計（公開されていたのは CPM・ROAS まで）
+
+■ 見つかったもの
+1. セールの時期
+- Amazon ブラックフライデー 2026（日本）: 先行 11/27〜29・本セール 11/30 0時〜12/7 23:59（gori.me／Impress Watch）
+- 米国のサイバーマンデーは 2026/11/30
+- 楽天スーパーSALE の 2026年12月の日程は確認できず（2025年12月は 12/4 20時〜12/11。2026年は 6月・9月とも 4日 20時開始）
+2. セールの時期の広告の数字（海外・業者の集計）
+- CPM は上がる: Lebesgue 2025年＝ブラックフライデーの週は9月より +59%・当日 +84%・12/3 でもまだ +20%。AdScale 2026年（速報・393アカウント）＝当日 16.10ドル ↔ 11/13〜19 の 11.40ドル（+41%）
+- クリック率が下がるという集計は見つからず。むしろ逆の報告: eCorn（2025年の BFCM）クリック率 1.79%＝前年比 +13%／Search Engine Land（2025年）「費用は上がったがクリックと反応は強いまま」／別の解説「CPM が上がってクリック率・買う率が変わらないのがよくある形」
+- 買う側: Lebesgue 2025年＝ブラックフライデーの週は買う率 +48%・1購入の費用 −20%
+3. Meta の側
+- AdExchanger（2025/11/24 の記事・2026年ではない）: 毎年 10月末〜11月に Meta の広告の仕組みが不安定になる（「Glitchmas」）。日予算の 150% 以上を最初の1時間（夜中 1〜2時）で使う・質の低い配信・CPM の異常など。クリック率の話は無い
+- note（片山雅弘・2026/11/8）: 2026年10月から Meta 広告がおかしい＝「クリック率・クリック単価は悪くないのに買われない」・日ごとの差が極端。原因は特定できていないと明記。クリック率が下がったという話ではない
+- マーケティングワン（2026/11/2）: Meta が 10/13 に広告推薦 AI「GEM」の進展を発表。11月後半の変更は載っていない
+- 2026/3/3 に Meta のクリックの数え方がリンククリックだけに絞られた（複数のブログ）＝時期が違うので今回とは関係しない
+
+■ まとめ
+- 外の情報では「セールの時期はクリック率が下がる」は裏づけられない（上がるのは CPM。クリック率は横ばい〜上の報告）
+- Meta 側の変更・障害も、11/30 に合うものは見つからなかった
+- 時期の一致（Amazon 本セールの開始日＝サイバーマンデー＝クリック率が下がり始めた日＝11/30）は事実だが、因果は確かめられない
+
+出典
+https://gori.me/amazon/amazon-sale/172815
+https://www.watch.impress.co.jp/docs/news/2157749.html
+https://lebesgue.io/facebook-ads/are-meta-ads-worth-it-black-friday
+https://adscale.com/blog/black-friday-2026-ad-benchmarks/ （検索の抜粋だけ・本文は開けず）
+https://searchengineland.com/black-friday-2025-more-expensive-still-engaging-465575 （抜粋だけ）
+https://ecorn.agency/blog/facebook-black-friday-ads （抜粋だけ）
+https://mhigrowthengine.com/blog/meta-ads-black-friday-2026-live-benchmarks/ （2026年の日別は載っていなかった）
+https://www.adexchanger.com/social-media/metas-ad-platform-is-going-haywire-in-time-for-the-holidays-again/
+https://note.com/topcast/n/n102e14ddf97c
+https://marketingone.co.jp/web-ads-update-2026-11/
+https://www.aimerce.ai/blogs/why-meta-narrowed-click-through-rate-drops-and-what-to-do-about-it （抜粋だけ）
+https://isdown.app/status/meta/incidents/659084-outage-in-facebook-ads-manager-ads-delivery （抜粋だけ）
+https://www.goal.com/jp/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/when-is-rakuten-super-sale-december/blta5dbd83fb555a265 （抜粋だけ）
