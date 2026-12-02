@@ -1,0 +1,6 @@
+12/02 19時台 ユーザー「インスタショップの概要欄がおかしい」（裏起毛タッチ防寒グローブの商品情報に CJ の英語の仕様「製品情報: Processing Technology: Printing … パッキングリスト: Gloves × 1 pair / Product Image:」が出ている）
+- Shopify の公開中 69商品の説明（/products/<handle>.js・desc_all_raw.json）: 英語の仕様（Processing Technology・製品情報・パッキングリスト・Product Image・Fabric name など）を含む商品は 0。全部日本語の LP の文。文字数は最大 3,851（Meta の説明の上限 9,999 字の内）
+- グローブ（15547286749426）: 翻訳なし（店の言語は ja だけ）・メタフィールドは Judge.me とレビューだけ・販売チャネル（Facebook・Meta AI and Muse ほか）に 11/17 09:44 UTC から公開・フィードバック（チャネルの不具合の通知）なし
+- インスタのページのバリエーション名（男性用グレー・女性用グレー・男性用グリーン・女性用ピンク）は Shopify の今の名前と同じ＝商品は同期されている
+- 外の情報（Meta の開発者向け文書）: Instagram の商品ページに出るのは rich_text_description（無ければ description）。画面に画像が入っているので rich_text_description が出ている形
+- ＝ Meta のカタログに、今の Shopify には無い古い説明（または別の入口から入った説明）が残っている形。なぜ更新されないかは未確認（こちらから Meta のカタログは読めない）
