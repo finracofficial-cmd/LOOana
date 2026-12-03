@@ -1,0 +1,16 @@
+2026-12-04 01時台 ユーザー「cpmは年末にかけて高くなる傾向にあるらしいよ。調べてみてよ」（外の情報・LOOTY のデータではない。読んだのは検索結果の要約）
+今日の検索 3回（日本語）では、日本の月別の実績は新しく見つからなかった（出てきたのは主に米国・ドイツの記事）。日本の実績は 12/01 に見つけた2本（ic1201/cpmsale/web_sales_1201.txt）のまま。
+
+■ 日本（運用会社の実績の記事）
+  JECCICA「年末年始、Meta広告はどう動いたか」（約100アカウントの平均・2023年と2024年）: CPM のピークは 12/5 前後 → 12/25 まで高いまま → クリスマス後にピークの約半分 → 元日がいちばん低い → 1月の2週目に向けて戻る  https://jeccica.jp/article/meta-advertising-trends/
+  アドプラス「広告費が高騰する12月の対策完全ガイド」（2024年12月・件数と業種は不明・自社サービスの宣伝の記事）: 11月平均を1として 12/1〜15 1.4倍 → 12/16〜25 1.8倍 → 12/26〜31 1.2倍 → 1月 0.75倍  https://note.com/ad_plus/n/n650b58f90715
+  2本とも CPM の水準は LOOTY の 1/2〜1/4（業種・目的が違う可能性）。ピークの時期は 12/5 前後とクリスマス前で食い違う
+■ 海外（主に米国）
+  Lebesgue（2025年）: 中央値のブランドの CPM は ブラックフライデーの2週前に 9月比 +15%・1週前 +24%・その週 +59%・当日 +84%  https://lebesgue.io/facebook-ads/are-meta-ads-worth-it-black-friday
+  Revealbot（2021〜2023年）: 山は 11月末（ふだんの +40%）・いちばん安いのは 1月  https://revealbot.com/blog/meta-ad-costs-analysis/amp/
+  Jon Loomer（2024年）: 11/8 の 7ドル → 12/3 に約 15ドル。ただし近年は毎年そうなるとは限らない  https://www.jonloomer.com/qvt/holiday-cpms-2024/
+  OMR（ドイツ・図は概念図で実数ではない）: 1月が最安・11月末が年間の最高・クリスマス直前まで高い・休暇中に大きく下がる  https://omr.com/de/education/articles/meta-ads-zum-jahresende-so-teuer
+  Marketing Brew: 山を過ぎれば高い CPM は下がる（12月末から出稿を厚くする広告主の話）  https://marketingbrew.com/stories/media-buyers-navigating-higher-ad-prices-on-meta
+■ LOOTY の数字と重ねると（scripts/daily/ic1204/cpc/cpc_history_1204.txt）
+  同じ年代×性別の CPM は 9/28 の週から上がり続けている（男性55〜64 2,661 → 3,993・女性45〜54 2,722 → 3,496）・同じキャンペーンどうしで 11/16 の週 → 11/30 の週 ×1.18・アカウント 11/1〜24 2,435 → 11/30〜12/03 3,034（×1.25）＝外の資料の形と合う
+  LOOTY の去年の 12〜1月は 1日 4千〜1.1万円・商品1つで比べられない＝「LOOTY で毎年そうなる」は確かめられない
