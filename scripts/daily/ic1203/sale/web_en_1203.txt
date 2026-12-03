@@ -1,0 +1,423 @@
+外の情報（LOOTY のデータではない）・2026-12-03 に確認
+
+題: 大きなセール（Amazon Prime Day／Prime Big Deal Days／Black Friday・Cyber Monday〔BFCM〕／Singles' Day）のとき、
+    Amazon に出していない D2C の店（Shopify 型・Meta 広告頼み・$25〜45 の小物）の売上・買う率・客単価・Meta 広告の効率はどうなるか
+    （英語の資料を検索して、ページを開いて数字を確かめた）
+
+==============================================================
+0. 読む前に
+==============================================================
+- ほぼ全部が米国・英国・欧州・世界まとめのデータ。日本の数字は1つも無い。
+- 「開いた」＝ページ本文を開いて数字を確かめた。「抜粋のみ・未確認」＝検索結果の抜粋でしか見ていない。
+- 開けなかった主なページ:
+  Triple Whale（triplewhale.com 全体が 403。Prime Day 2024 の振り返り・Amazon Big Deal Days のベンチマーク・BFCM の Meta の記事）
+  AdScale（403）／Search Engine Land（403）／Adobe の Prime Day 2021 の PDF（503）／IMRG の 2025年1月の記事（別のページが出た）
+  Nest Commerce の BFCM 2024 レポート（404）／Varos の Black Friday 記事（中身なし・404）／Modern Retail（有料）
+  Adobe の Prime Day 2025・2026 は blog が 503 だったので、同じ発表文の PDF（mediapost に置いてあるもの）を開いた
+- 比べ方が2種類混ざっている。「前年比（YoY）」と「平常との比（9月比・前の週比・ふだんの日比）」。
+  前年比が横ばいでも、セール中に平常より上がったか下がったかは分からない。各項目にどちらの比べ方かを書いた。
+- どの集計も、業者（広告ツール・代理店・アフィリエイト網・ホスティング会社）が自社の客のデータをまとめたもの。
+  店の選び方がそれぞれ違い、ほとんどは値引きをする店を含んだ数字。
+- 用語: CPM＝表示1,000回の値段／CPC＝クリック1回の値段／CTR＝クリック率／CVR＝買う率／CPA・CAC＝1購入（1新規客）あたりの広告費／
+  ROAS・MER＝売上÷広告費／AOV＝1注文の金額
+- 日付: Prime Day 2024＝7/16〜17、2025＝7/8〜11、2026＝6/23〜26。Prime Big Deal Days 2024＝10/8〜9、2025＝10/7〜8、2026＝10/6〜7。
+  BFCM 2024＝11/29・12/2、2025＝11/28・12/1。
+
+==============================================================
+1. Prime Day の「おこぼれ」（Amazon 以外の店は増えるのか減るのか）
+==============================================================
+(a) 実測
+
+1-1 Salesforce（Commerce Cloud を使う小売・ブランドのサイト。大きめの店が中心・社数は書いていない）
+  - Prime Day 2025（7/8〜11）: Amazon 以外の小売の売上は 北米 前年比 +1%・米国 +1%・カナダ +9%・世界 +8%・欧州は「2けた」。
+    カナダは Prime Day の前の3日も +9%・+3%・+13%。買う率・AOV は記事に無い。
+    Retail Insider 2025-07-29（Salesforce の Caila Schwartz の発言）・開いた
+    https://retail-insider.com/retail-insider/2025/07/canadian-prime-day-sales-surge-9-as-shoppers-seek-deals/
+  - Prime Day 2024 の初日: 北米の売上 前年比 +3%・来訪 +4%／世界は売上 横ばい（0%）・来訪 +2%。
+    Digital Commerce 360 2024-07-17・開いた
+    https://www.digitalcommerce360.com/2024/07/17/prime-day-effect-amazon-day-1-2024/
+  - （古い）2019年: Amazon 以外のサイトの売上 前年比 +37%（2018年は +60%）。7月は「ふだんの月より約10%高い」。
+    Salesforce blog 2019-07-17・開いた  https://www.salesforce.com/blog/amazon-prime-day-news/
+
+1-2 Adobe Analytics（米国の小売サイト全体。Amazon を含み、Amazon とそれ以外を分けていない）
+  - Prime Day 2025（7/8〜11）: 米国のオンライン支出 $24.1 billion・前年比 +30.3%。2026（6/23〜26）: $26.4 billion・+9.3%。
+    発表文の PDF（2025-07-13 作成・2026-06-28 作成）・開いた
+    https://s3.amazonaws.com/media.mediapost.com/uploads/2025_07_12_adobe_amazon_prime.pdf
+    https://s3.amazonaws.com/media.mediapost.com/uploads/ADOBE_ANALYTICS_prime_day_2026.pdf
+  - 店の大きさで分けた数字があるのは古い年だけ:
+    2018年: 年商 $1 billion 超の小売は「ふだんの火曜」比で売上 +54%。年商 $5 million 未満の小さな店（niche retailers）は −18%。
+      TechCrunch 2018-07-18・開いた  https://techcrunch.com/2018/07/18/prime-day-boosted-other-large-retailers-sales-by-54-says-report
+    2019年: $1 billion 超は「ふだんの月曜」比 +64%。$5 million 未満は +30%。
+      TechCrunch 2019-07-16・開いた  https://techcrunch.com/2019/07/16/large-retailers-saw-64-increase-in-sales-on-monday-thanks-to-amazon-prime-day
+    2021年: $1 billion 超は $10 million 未満より伸びが 10 ポイント高い（抜粋のみ・未確認。PDF が 503）
+      https://business.adobe.com/content/dam/dx/us/en/resources/digital-economy-index/adobe-digital-economy-index-amazon-prime-day-2021.pdf
+  → 小さな店は 2018年 −18%・2019年 +30% で向きが逆。2023年以降の「大きさ別」は見つからなかった。
+
+1-3 Criteo（広告ネットワークにつながる小売。Amazon は含まない）
+  - Prime Day 2021（6/21〜22・基準は 6/1〜14 の平均・8,000 小売・3億件の取引）:
+    米国で「参加した小売」（＝期間中に売上が 20% 以上増えた小売。全体の約30%）は 初日 +48%・2日目 +38%。
+    「参加していない小売」（＝20% 未満）は 初日 −7%・2日目 −3%。
+    世界では 参加 売上 +45%・来訪 +19%・買う率 +23%／不参加 売上 −14%・来訪 −9%・買う率 −6%。
+    注意: 「参加」は自分でセールをしたかどうかではなく、結果（20% 以上増えたか）で分けている。
+    Criteo blog 2021-06-29（2023-09-26 更新）・開いた  https://www.criteo.com/blog/what-happened-on-amazon-prime-day-2021/
+  - Prime Day 2024 の初日（7/16・基準は前の7日の平均・米国 1,300+ 小売・1億1,600万件超）:
+    小売の 28% が「自分のセールをしたか、おこぼれを受けた」。その 28% はオンライン取引 +73%（2023年は +52%）。
+    残り 72% の数字は書いていない。家具 +100%（買う率 +75%）・家電 +57%・アパレル +51%。
+    P2PI 2024-07-17・開いた  https://p2pi.com/prime-day-results-highlights-commentary
+
+1-4 Checkout.com（決済会社。対象の店の数・大きさは書いていない）
+  - Prime Day 2025 の初日（7/8・基準は前月の同じ日）: 一部の業種で売上 +9%。家電は Prime Day のある国で +35%（無い国では −29%）、
+    インテリアは +34%（無い国 +13%）。「衣料と一般小売は Prime Day のある国で全体として下がった」（数字なし）。
+    2025-08-26・開いた  https://www.checkout.com/blog/how-amazon-prime-day-sales-impact-online-merchants
+
+1-5 impact.com（アフィリエイト経由の、ブランド自身のサイトでの売上。Amazon は含まない。北米の小売・ブランド）
+  - Prime Day 2025（7/8〜11 ↔ 2024 の 7/16〜17・1,146 社・1日あたり）: クリック +5%・注文 +2%・支出 −5%・買う率 −3%・
+    AOV −7%（$120）・1注文の点数 +14%（2.5→2.8）・1点の値段 −19%（$52→$43）。パソコン・家電は買う率 −14%。
+    Prime Day の前日の注文は初日より 4% 多い。前の30日の1日あたりクリックは期間中より 61% 多い。
+    ページに日付なし・開いた  https://impact.com/affiliate/prime-day-2025-extended-sales-insights-and-strategy/
+  - Prime Day 2026（6/23〜26・1,364 社）: 期間中の4日の支出 前年比 −45%。その前の助走期間は1日あたり +14%。
+    31日まとめて クリック +9%・取引 −25%・買う率 −31%・AOV $221→$160。（6月と7月で季節がずれる点は記事も注意している）
+    ページに日付なし（画像は 2026/07）・開いた  https://impact.com/affiliate/prime-day-halo-effect/
+  - Prime Big Deal Days 2025（10/7〜8・1,098 社）: 売上 前年比 +5%・注文 +12%・クリック +1%・買う率 +11%・AOV −6%（$128→$120）。
+    開いた  https://impact.com/affiliate/october-prime-day-customer-growth/
+  - Prime Big Deal Days 2026（10/6〜7・1,286 社）: 支出 +8%・取引 +3%・クリック +12%・買う率 −8%・AOV +6%（$145→$154）。
+    開いた  https://impact.com/affiliate/october-prime-day/
+  → 同じ会社のデータでも、買う率は回ごとに −31%〜+11% と向きがそろわない。全部 前年比で、アフィリエイト経由だけ。
+
+1-6 Klaviyo（メール配信の客・米国の EC ブランド 10,000 社・自社サイトの売上）
+  - 2025年: Prime Day の前日（7/7）が「夏でいちばん売上の多い日」。上位5日のうち3日は 6/30・7/1・7/7。
+    「7/4 の週のほうが Prime Day（の週）より少し売上が多い」。割合の数字は無い。7/4 の週は AOV が下がった（幅は不明）。
+    2025-07-18・開いた  https://www.klaviyo.com/blog/days-before-prime-day
+
+1-7 Triple Whale（Shopify の D2C ブランド）
+  - Prime Day 2024: Shopify の売上は 7/16〜17 ↔ 7/9〜10 で +9.7%（2023年は +2%）。抜粋のみ・未確認（403）
+    https://www.triplewhale.com/blog/prime-day-2024-recap
+
+1-8 Stamped（レビュー・ロイヤルティのアプリの客。店の数は書いていない）
+  - Prime Day 2025: 客の店の売上 合計 $80M 超。1注文の値引き率 18.49%（2024年 17.29%・2023年 15.44%）＝D2C 側も値引きを深くしていた。
+    AOV +3.7%。「4日とも堅調」（平常比の数字は無い）。
+    2025-07-26・開いた  https://repeat.substack.com/p/advantage
+
+1-9 そのほか
+  - PMG（代理店）: 「参加した小売の大半は来訪も買う率も前年比2けた増」。社数・数字なし。Retail Brew 2025-07-24・開いた
+    https://www.retailbrew.com/stories/2025/07/24/weeklong-sales-lead-to-strong-summer-for-some-retailers-online
+  - Forrester: 見て回った 116 の小売・ブランドのうち 76 が何らかの形で参加（2025年7月）。サイト全体のセールは 16。成果の数字は無い。
+    2025-07-14・開いた  https://www.forrester.com/blogs/how-116-retailers-competed-with-amazons-july-2025-prime-day-event/
+  - Similarweb: Walmart の来訪 +14%・Amazon は横ばい（抜粋のみ・未確認）  https://www.ttnews.com/articles/amazon-prime-day-walmart
+  - （古い）Bluecore（客の小売 400 社・2017年の Prime Day）: 家電を売る店で来訪者 平均 +16%・$50 未満の注文が最大 +26%。
+    TWICE 2018-07-09・開いた  https://www.twice.com/?p=7051
+
+(c) データの無い意見
+  - Beyond ROAS（代理店のニュースレター 2025-10-09）: 「Prime Day 2025 に多くの独立店で来訪・買う率・ROAS が大きく落ちた」
+    「年 20〜30% 伸びていたアカウントが7月は横ばい」。出どころ・件数の記載なし。開いた
+    https://beyondroas.beehiiv.com/p/why-dtc-brands-struggled-during-prime-day-2025
+  - Northbeam のニュースレター（2026-07-09）: 「Amazon への支出が増えて買う率が下がり、今週は元に戻りつつある」。数字なし（図は読めない）。開いた
+    https://themediabuyer.northbeam.io/p/what-s-your-plan-for-ecomm-summer
+
+「対抗セールをする大手」と「何もしない小さな D2C」を分けると:
+  - 大手・対抗セールをする店: 平常比で大きく増える（Adobe 2018・2019 の $1 billion 超 +54%・+64%／Criteo の「参加」+48%・+73%）。
+  - 何もしない小さな店: 分けて測った数字は Adobe 2018（−18%）・2019（+30%）と Criteo 2021 の「不参加」（米国 −7%・−3%／世界 −14%）だけ。
+    向きがそろわず、古い。2023〜2026 年で「何もしない小さな D2C」を分けた実測は見つからなかった。
+
+==============================================================
+2. Meta 広告（Prime Day のとき・BFCM のとき）
+==============================================================
+2-A Prime Day のとき
+
+(a) 実測（どれも Prime Day の日だけを切り出していない）
+  - GeistM（代理店・件数の記載なし）: 2025年 7/1〜15 CPM +5%・CPC −6%・CTR +11%／7/16〜31 CPM 横ばい・CPC −8%・CTR +6%。
+    10/1〜15（Prime Big Deal Days を含む）CPM −12%・CPC −15%・CTR +1%。どの比べ方かは書いていない。Prime Day への言及なし。
+    2025-10-08・2026-01-13・開いた
+    https://geistm.com/q3-meta-ad-trends-2025/   https://geistm.com/blog/meta-rate-trends-q4-2025/
+  - Gupta Media の CPM トラッカー（Meta・月の平均・「数千万〜数百億の表示」）:
+    2025年 6月 $8.06 → 7月 $8.02（リンクのクリック率 1.15% → 1.21%）／2024年 6月 $8.11 → 7月 $7.05
+    2025年 9月 $8.37 → 10月 $6.95／2024年 9月 $8.30 → 10月 $8.94
+    ＝前の月との比（こちらの計算）は 2025年7月 −0.5%・2024年7月 −13%・2025年10月 −17%・2024年10月 +8%。
+    Prime Day のある月に決まって CPM が上がる形は、月の平均では見えない。Prime Day への言及なし。
+    「2025年12月時点」・開いた  https://www.guptamedia.com/social-media-ads-cost
+  - Strike Social（代理店・2025年 7/1〜19・件数の記載なし）: Facebook の認知目的のキャンペーンは Prime Day 中に「7月上旬より費用 +72%」。
+    クリック目的は期間中に上がり、翌週に「大きく下がった」（数字なし）。「2025年7月更新」・開いた
+    https://strikesocial.com/blog/strategies-for-post-amazon-prime-day-sales-advertising/
+  - Adobe（米国の小売全体）: Prime Day 2026 で SNS 経由は売上の 4.4%（前年比 +15.8%）。SNS から来た人のカートに入れる率 3%・
+    決済に進む率 28%（アフィリエイトは 9%・56%）。開いた（上の PDF）
+  - Skai: 2024年7月の有料 SNS の CPM は前月比 −6%（抜粋のみ・未確認）
+    https://skai.io/blog/monthly-paid-media-spend-snapshot-july-2024/
+  - Triple Whale の「Amazon Big Deal Days: Benchmarks」（Prime Day 2025・Big Deal Days 2025・Prime Day 2026 で Meta などを比べたもの）は
+    存在するが開けなかった（403）。数字は分からない。
+(c) 意見
+  - Common Thread Collective（2026-05-20・客 230+ ブランド）: 「Prime Day は Amazon の広告費でオークションがあふれる」。
+    7月の上乗せは「6〜8%」「6〜25%」「15〜25%」と記事の中で数字がそろわず、出し方の説明も無い。開いた
+    https://commonthreadco.com/blogs/coachs-corner/meta-cpms-are-about-to-spike-heres-your-6-week-window-to-get-ahead
+→ Prime Day の日の Meta の CPM・CVR・CPA・ROAS を D2C の広告主で測った数字は、開けた範囲では見つからなかった。
+
+2-B BFCM のとき
+
+(a) 実測・平常との比
+  - Lebesgue（Shopify 向け分析ツール・Meta の支出 $22.6 million・2025年9〜11月・「大口の広告主」・社数の記載なし・中央値の店）
+    Black Friday の週 ↔ 9月: CPM +59%（2024年は +80%）・買う率（購入÷リンクのクリック）+48%・1購入の費用 −20%・Meta 計上の ROAS +19%。
+    日ごとの CPM（9月比）: 11/10 +13%・11/20 +27%・11/27 +53%・11/28（Black Friday）+84%・12/1（Cyber Monday）+71%・12/2 +48%・12/3 +20%。
+    9月〜11月第1週の CPM は9月の ±7% 以内。店による幅は −51%〜+172%・店の 90% は 10% 以上高く払った。
+    種類別の CPM: Home & decor +116%・Electronics & sporting goods +76%・Fashion +66%・Beauty +42%・Other accessories & home goods +23%。
+    クリック率は記事に無い。2026-10-16・開いた  https://lebesgue.io/facebook-ads/are-meta-ads-worth-it-black-friday
+    （同社の別ページ: ピークの週の Meta CPM は9月比 +51%・全体の CAC は −15%。開いた  https://lebesgue.io/bfcm-benchmark ）
+  - Billy Grace（アムステルダムの計測会社・ユーロ建て・国別の内訳なし・社数の記載なし・中央値）
+    Black Friday の週（2025-11-24〜12-01）↔ 9〜10月: CPM の中央値 EUR 6.50 → 8.83・Meta の CPM +45%・1注文の費用 −18%
+    （Black Friday 当日 EUR 27.10 ↔ ふだん約 EUR 38）・ROAS +26%・週の売上は9月比 約 +80%。注文の 66% が新規客。
+    PPC Land 2026-09-26・開いた  https://ppc.land/cost-per-order-drops-18-in-2025-black-friday-week-billy-grace-finds/
+  - Supermetrics（小売の広告主 5,000+・Meta の支出 $675 million・5業種）
+    Black Friday の週 ↔ 9月: CPM +16%〜+41%・CPC +10%〜+31%（業種による）。10月までは横ばい。Electronics & Gaming は 11/10 の週に CPM +26%。
+    クリスマスの週の CPC は9月比 −11%〜−17%（5業種のうち4つで季節でいちばん安い）。
+    クリック率の数字は無いが「クリック率が上がって CPM の上昇を打ち消した」と書いている。日付の記載なし・開いた
+    https://supermetrics.com/ebook/black-friday-retail-playbook
+  - MHI Growth Engine（代理店・金額はポンドからドルに換算と記載・D2C 27 ブランドの固定パネル・Facebook と Instagram・中央値）
+    1購入の費用: 11/3 の週 $44.72（6週でいちばん安い）・Black Friday の週 $50.86・Cyber Monday の週 $50.07・12/15 の週 $67.66（四半期でいちばん高い）。
+    ROAS: 11/7 1.87・11/23〜27 1.47〜1.49・11/28（Black Friday）1.84・12/1（Cyber Monday）2.05・12/2〜5 1.43〜1.54・12/6 1.72。
+    支出は 10月の平均日＝100 として Black Friday 194・Cyber Monday 266・12/2〜5 196〜202。CPM・クリック率・買う率は無い。
+    2026-10-31・開いた  https://mhigrowthengine.com/blog/meta-ads-black-friday-benchmarks-2025/
+  - Gupta Media（Meta・2024年）: Cyber Monday（12/2）の CPM $17.70（年平均 $7.43 の 138% 上）・Black Friday（11/29）$16.85。
+    週の平均は 11/25〜12/1 $13.42・12/2〜8 $12.53・12/9〜15 $11.03。「BFCM の前後の週は 12〜27% 安い」。
+    月の平均（CPM／リンク1クリックの値段／リンクのクリック率）:
+      2024年 10月 $8.94／$0.71／1.25% → 11月 $9.61／$0.84／1.14% → 12月 $10.83／$0.98／1.11% → 2025年1月 $8.27／$0.82／1.01%
+      2025年 10月 $6.95／$0.57／1.22% → 11月 $9.72／$0.63／1.55% → 12月 $10.02／$0.85／1.18%
+    開いた  https://www.guptamedia.com/social-media-ads-cost
+  - GeistM（代理店・件数の記載なし・2025年）: 11/16〜30 CPM +11%・CPC −3%・CTR +14%／12/1〜15 CPM +11%・CPC +10%・CTR +1%／
+    12/16〜31 CPM −10%・CPC 横ばい・CTR −9%。2026-01-13・開いた  https://geistm.com/blog/meta-rate-trends-q4-2025/
+
+(a) 実測・前年比
+  - Triple Whale（BFCM 2025・客のブランド全体・売上 $2.88 billion・広告費 $606 million）: Meta の ROAS 2.26（前年比 +3.18%）・
+    CPM $22.26（+7.6%）。年商 $1M 未満のブランドは BFCM の売上の約3分の2が初めての客。
+    発表文 2025-12-04・開いた（配信サイト経由）
+    https://digital-release.koin.com/business/press-releases/cision/20251204CL39463/triple-whale-reports-record-bfcm-engagement-as-brands-turn-to-ai-to-drive-smarter-growth
+    （同社 blog の「Meta の CPA $34.06」は 抜粋のみ・未確認）
+  - Power Digital（代理店・「数百のアカウント」）: Cyber 5 2025 で Meta の CPC 前年比 −18%・CPM +3.1%（$22.9）。
+    2025-12-11・開いた  https://powerdigitalmarketing.com/blog/cyber-5-2025-ecommerce-performance-analysis/
+  - Northbeam（「数千の D2C ブランド」）: Cyber Week 2025 は広告費 前年比 +9%・売上 +13%・初回客の CAC 約 +8%。
+    Black Friday 当日は MER が 2024年より低く、CAC は 10% 台半ばの上昇。年商 $10M 未満は「支出は慎重・売上は小幅増・MER は小さく改善」。
+    2025-12-22・開いた  https://www.northbeam.io/blog/cyber-week-2025-a-data-driven-look-at-performance-and-strategy
+  - Tinuiti（Q4 2025）: Meta の CPM は前年比 −7%・表示 +17%（抜粋のみ・未確認）
+    https://tinuiti.com/research-insights/research/digital-ads-benchmark-report-q4-2025/
+  - AdScale（Black Friday 2026・速報）: 11/13〜19 比で Meta の CPM $11.40 → $16.10（+41%）・ROAS +26%（抜粋のみ・未確認。403）
+    https://adscale.com/blog/black-friday-2026-ad-benchmarks/
+
+出どころのはっきりしない数字（使わないほうがよい）
+  - eCORN の表「BFCM 2025: CTR 1.79%（+13.29%）・CPM $20.33（+17.79%）・CPA $31.38（+6.70%）」は、出どころの記載が無く、
+    Triple Whale の 2025年の発表（CPM $22.26・+7.6%）と合わない。別の年の数字の可能性がある。開いた
+    https://ecorn.agency/blog/facebook-black-friday-ads
+  - Hawke Media（2025-11-28）の「2024年: Meta の ROAS +17%・買う率 +32%・CPM +2%」も、元のデータの記載が無い。開いた
+    https://hawkemedia.com/?p=16032
+
+質問への答え
+  「買う率の上がり方は CPM の上昇を打ち消すか」
+    - 9月（または9〜10月）と比べた集計2つ（Lebesgue・Billy Grace）は、Black Friday の週に CPM +45〜59% でも1購入の費用が −18〜−20%。
+    - 27 ブランドのパネル（MHI）では1購入の費用は下がっていない（11/3 の週 $44.72 → Black Friday の週 $50.86）。
+      ROAS も Black Friday・Cyber Monday の当日だけ 11月上旬の水準に戻った形。
+    - 前年比では CPM も CPA も少し上・ROAS はほぼ同じ（Triple Whale・Northbeam）。
+    - どれも、ほとんどの店が値引きをしている中での数字。値引きをしない店だけの Meta の数字は無い（3 を参照）。
+  「クリック率はこの時期に下がるか」
+    - BFCM の週にクリック率が下がったという実測は見つからなかった。2025年は上がった側の数字が多い
+      （GeistM 11/16〜30 +14%・Gupta 11月 1.55% ↔ 10月 1.22%・Power Digital の CPC −18% と CPM +3.1%・Supermetrics の記述）。
+    - 2024年の Gupta は 10月 1.25% → 11月 1.14% → 12月 1.11% で少し下がっている。年で向きが違う。
+    - はっきり下がるのは BFCM のあと: GeistM 12/16〜31 −9%・Gupta 2025年 11月 1.55% → 12月 1.18%（リンク1クリックの値段は $0.63 → $0.85）。
+    - Prime Day のときにクリック率が下がるという実測は見つからなかった（GeistM の 2025年7月は +11%・+6%）。
+
+==============================================================
+3. BFCM に値引きをしない店は、値引きをする店と比べてどうなるか
+==============================================================
+(a) 実測
+  - Lebesgue（約 1,000 店・BFCM 2025 の週 11/27〜12/2 ↔ その店のふだんの 11月の日・中央値）
+    値引きの深さ別の売上（値引き後）の倍率: 「実質セールなし（値引き注文が 15% 未満）」1.8倍（FAQ では 1.76倍）／約15% 引き 1.95倍／
+    約20% 引き 1.88倍／約30% 引き 2.4倍／約40%・50% 以上 2.0倍。各グループの真ん中の半分は 1.3〜2.9倍。
+    粗利の倍率: セールなし 1.78倍／15% 2.05倍／20% 1.93倍／30% 2.34倍／40% 1.75倍／50%+ 1.93倍。AOV はどのグループもふだんの ±5% 以内。
+    注意: 相関であって因果ではない（記事も明記）。30% 引きの店はふだんの粗利率が高く、ふだんから値引きが多い。
+    2026-11-12・開いた  https://lebesgue.io/?p=15271
+  - Hostinger（ホスティング会社の客の EC 店 49,318 店・2025年11月 ↔ 8〜10月の平均・世界）
+    「準備しなかった店」（商品の更新・値引きやクーポン・支払い方法の変更のどれもしなかった 36,580 店）: 来訪 +5.8%・注文 −3.5%・売上 −6.2%。
+    その半分は注文が 20% 以上減り、20% 以上増えたのは約 30%。12月の注文 −3.0%・1月 −8.8%。
+    「準備した店」: 注文 約 +16%・売上 約 +23%。8〜21日前に準備した店は 来訪 +13.2%・注文 +34.2%・売上 +36.7%。12月 +13.7%・1月 +3.3%。
+    注意: 来訪は HTTP リクエスト数で、買う率は出せない。「準備」は値引きだけではない。店の種類・大きさの記載なし。
+    2026-10-19・開いた  https://www.hostinger.com/blog/black-friday-research-2026/
+  - Intelligems（Shopify 3,000+ ブランド・2026年の Labor Day の金〜月 ↔ その店のセールでない日。BFCM ではない）
+    何もしなかったブランド 売上 +3%／2.5% 未満しか引かなかったブランド −2%／値引きしたブランド +22%（2025年は +31%）。
+    2026-09-08・開いた  https://www.intelligems.io/resources/blog/labor-day-recap-2026
+    （同社の BFCM 2025: Black Friday の注文はふだんの日の 443%。値引きしない店の区分は無い。開いた
+      https://www.intelligems.io/resources/blog/did-tariffs-and-economic-uncertainty-ruin-bfcm ）
+  - Nest Commerce（英国の代理店・BFCM 2024）: セールをしたブランドは Black Friday のクリック率 +36%、
+    セールをしなかったブランドは反応が前年比 約 −31%（抜粋のみ・未確認。404）
+    https://issuu.com/nestcommerce/docs/bfcm_report_2024
+  - Modern Retail（2023-12-05）: 値引きをしないブランド1社（Bearaby）は Black Friday の週の売上が前の週の4倍（抜粋のみ・未確認。1社の例）
+    https://www.modernretail.co/marketing/dtc-briefing-how-bearaby-drives-holiday-sales-without-offering-discounts/
+(c) 数字の無い記述
+  - Klaviyo（2025-12-02）: 「値引きがいちばん小さいブランドに、いちばん健全な伸びが見られた」。割合・件数なし。開いた
+    https://www.klaviyo.com/blog/why-big-results-dont-need-big-discounts
+→ 値引きしない店と する店を、Meta の ROAS・買う率・CPM で比べた実測は見つからなかった。
+  売上では「セールなしでも BFCM の週は平常の約 1.8倍」（Lebesgue）と「準備しない店は 11月の注文 −3.5%」（Hostinger）で向きが違う
+  （対象の店も、比べる期間〔6日 ↔ 1か月〕も違う）。
+
+==============================================================
+4. セールの前の落ち込み（待つ人が増えて売れなくなるか）
+==============================================================
+Prime Day の前
+  (a) 実測
+  - Amazon の中: PMG（Amazon 米国・2025年にベストセラー 100位以内に入った商品の集まり）
+    Prime Day 2025 の前の 6/21 までの週: 売れた個数が前年比 −27%（値段の高い種類）・−12%（値段の安い種類）。
+    セールの週には前年比で戻った（数字なし）。春のセールの前にも同じ落ち込み（数字なし）。
+    2025-07-01・開いた  https://www.pmg.com/insights-and-news/top-product-sales-pre-prime-day-2025
+  - Amazon の外: 落ち込みを示す実測は見つからなかった。出てきた数字は逆向き。
+    impact.com 2025（前日の注文は初日より +4%・前の30日のクリックは期間中より 61% 多い）／Klaviyo 2025（前日が夏でいちばん売れた日）／
+    Salesforce 2025 カナダ（前の3日 前年比 +9%・+3%・+13%）／impact.com 2026（助走期間 +14%・期間中 −45%）。出どころは 1-1・1-5・1-6。
+BFCM の前
+  (a) 実測
+  - IMRG Online Retail Index（英国・200+ 小売）: 2024年 10/28 の週 前年比 −5.9%・11/3 の週 −3.9%（Black Friday が前年より5日遅い年）。
+    Insight DIY 2024-11-22・開いた  https://www.insightdiy.co.uk/news/imrg-reports-a-slow-start-to-black-november/14427.htm
+  - MHI（27 ブランド）: Meta の ROAS が 11/23〜27 に 1.47〜1.49（11/7 は 1.87・Black Friday 1.84）、1購入の費用は 11/22 $41.46 → 11/23 $62.21。
+    ＝直前の5日は低い。ただし同じページは「Black Friday の前に安い時期は無い」とも書いている。出どころは 2-B。
+  - impact.com（1,078 社・2025年 11/1〜12/1・アフィリエイト）: クリック 前年比 +11%・買う率 −7%。Cyber Monday だけは買う率 +7%。
+    開いた  https://impact.com/affiliate/black-friday-shopping-spending-trends/
+  - Northbeam: 11/4〜24 は初回客の CAC が前年比で 10% 台半ばの上昇。出どころは 2-B。
+  - 落ち込みが見えない数字: Salesforce（2025年 10/1〜11/15 の売上 前年比 米国 +3%・世界 +6%）
+    2025-11-20・開いた  https://www.salesforce.com/news/stories/2025-cyber-week-predictions/
+    （同社の Cyber Week 2025 は米国 +5%・世界 +7%＝別の発表文で、抜粋のみ・未確認）
+    Adobe（2025年 11/1〜12/1 $137.4 billion・前年比 +7.2%／Cyber Week $44.2 billion・+7.7%）
+    2025-12-02・開いた  https://news.adobe.com/news/2025/12/adobe-cyber-monday-hits-record
+    「Salesforce: 11月前半の米国は −2%・買い控え」という抜粋があったが、開いたページでは +3% で、確認できなかった（抜粋のみ・未確認）。
+  (c) 数字の無い記述: Common Thread Collective「11月前半はいまひとつだった」（2025-12-03 のポッドキャストの文字起こし・開いた）
+    https://commonthreadco.com/blogs/ecommerce-playbook/bfcm-2025-results
+    （同じ回の数字: 客の BFCM の週末は社内の見込み比で 売上 +7%・新規客の売上 +10%。前年比では売上 約 +9%・注文 +1〜2%。社数の記載なし）
+→ 「その年の平常と比べて、直前に買う率が何 % 下がる」という形の実測は、27 ブランドのパネル（ROAS）以外に見つからなかった。ほかは前年比。
+
+==============================================================
+5. セールのあとの落ち込みと、CPM がいつ下がるか
+==============================================================
+(a) 実測
+  - CPM の戻り方（2025年・Lebesgue・9月比）: Cyber Monday +71% → 翌日 +48% → 2日後 +20%。「12/3 でもまだ平常には戻っていない」。
+  - 12月前半は高いまま: GeistM 2025年 12/1〜15 CPM +11%・CPC +10%／Gupta 2024年 12/2〜8 $12.53・12/9〜15 $11.03（Black Friday の週 $13.42）。
+    Gupta の月平均は 12月がいちばん高い（2024年 $10.83・2025年 $10.02）。
+  - 下がるのは 12月後半〜1月: GeistM 2025年 12/16〜31 CPM −10%／Supermetrics クリスマスの週の CPC は9月比 −11〜−17%／
+    Gupta 2024年12月 $10.83 → 2025年1月 $8.27（−24%・こちらの計算）、2023年12月 $7.62 → 2024年1月 $6.05（−21%・こちらの計算）。
+    Superads（Facebook の支出 $3 billion 超・日付の記載なし）: 2025年12月 $18.09 → 2026年1月 $16.87（13か月でいちばん低い）。開いた
+    https://www.superads.ai/facebook-ads-costs/cpm-cost-per-mille
+  - セール直後の効率: MHI（27 ブランド）ROAS は Cyber Monday 2.05 → 12/2〜5 1.43〜1.54 → 12/6 1.72。支出は 10月の約2倍のまま。
+    12/15 の週の1購入の費用 $67.66 は四半期でいちばん高い。
+  - 値引きは 12月第1週まで残る見込み（実測ではなく、12/2 の発表時点の見通し）: Adobe 2025年
+    （Cyber Monday のピーク → 12月第1週の見込み）家電 31% → 19%・玩具 28% → 23%・衣料 25% → 18%。出どころは 4 の Adobe。
+  - Awin（英国のアフィリエイト網）: 2024年、Cyber Weekend のあと買う率が −47%（前の年は −23%）。IMRG 2025-01-16（抜粋のみ・未確認）
+    https://www.imrg.org/?p=18155
+  - Salesforce: 2024年 11/30〜12/13 の世界のオンライン売上は前年比 0%（$268 billion）（抜粋のみ・未確認）
+    https://www.salesforce.com/news/stories/buy-online-pick-up-in-store/
+  - Hostinger: 準備しなかった店の注文は 12月 −3.0%・1月 −8.8%（8〜10月比）。出どころは 3。
+  - Prime Day のあと: Retail Brew（2026-07-21）「6月の Prime Day のあと、7月に 10〜15% の落ち込みを見ているブランドがある」。
+    Amazon で売る店の話で、1社（Hydros）の発言と出どころ不明の記述。D2C のサイトの数字ではない。開いた
+    https://www.retailbrew.com/stories/what-does-july-look-like-for-amazon-merchants-without-a-prime-day
+    Strike Social「Facebook のクリック目的の費用は Prime Day の翌週に大きく下がった」（数字なし）。
+(c) 意見: Lebesgue「1月はふつう CPM が下がる。年末に予算を使い切った広告主が止めるため」（抜粋のみ・未確認）
+    https://lebesgue.io/?p=2937
+→ Prime Day のあとの D2C サイトの落ち込みを測った数字は見つからなかった。2026年1月の CPM は Superads の1点だけ（Gupta の表は 2025年12月まで）。
+
+==============================================================
+6. Amazon のセールに来た人は、ほかの店でも買うか
+==============================================================
+(b) アンケート
+  - Numerator（Prime Day 2025・確認済みの購入者 2,248 人・2025-07-10）: 57% が Amazon の値段をほかの小売と比べた。
+    49% が Walmart Deals、38% が Target Circle Week、11% が Best Buy のセールで買った／買う予定。開いた
+    https://www.numerator.com/press/amazon-prime-day-2025-first-half-results-are-in-consumers-prioritizing-essentials-over-splurges-numerator-reports/
+  - Numerator（Prime Day 2026・2,049 人・2026-06-25）: 53% が値段を比べた。73% がほかの小売の夏のセールでも買った／買う予定。開いた
+    https://www.numerator.com/?p=44084
+  - Numerator（Prime Big Deal Days 2025・5,120 人・2025-10-09）: 56% が比べた。比べた先は Walmart 68%・Target 43%・会員制店 25%・
+    百貨店 20%・eBay 13%・Temu 11% など。ブランドの自社サイトは選択肢に出てこない。開いた
+    https://www.numerator.com/press/amazon-prime-big-deal-days-early-read-results-are-in-consumers-focusing-on-household-essentials-numerator-reports/
+  - Numerator（Cyber Weekend 2025・9,199 人・2025-12-02）: 買った／買う予定の店は Amazon 87%・Walmart 65%・Target 42%・Temu 10%・
+    TikTok Shop 8%・Shein 8%。93% が2つ以上の店・サイトで買った（5つ以上 27%）。59% は早めのセール（Prime Big Deal Days など）にも参加。開いた
+    https://www.numerator.com/press/64-of-cyber-weekend-buyers-say-rising-prices-impacted-their-shopping-56-shopped-primarily-or-exclusively-online-numerator-reports/
+  - Digital Commerce 360／Bizrate（米国のオンライン購入者 990 人・Prime Day 2024・2024-11-12）:
+    Prime Day に Amazon で買った 36.87%。Prime Day の間ほかの小売では買わなかった 65.05%。
+    Prime Day の買い物を全部 Amazon の外でした 11.31%。行き先は Walmart 20.61%・Target 8.79%・Home Depot 5.76%・Kohl's 5.25%・ほかは各 5% 以下。開いた
+    https://www.digitalcommerce360.com/2024/11/12/how-amazon-prime-day-affects-shopping-habits/
+  - Stackline（1,500 人・Prime Day 2026・2026-07-01）: 3分の2 がほかの小売も見た。Walmart 46%・Target 37%・Best Buy 5%（見ただけで、買ったかは不明）。開いた
+    https://stackline.com/news/what-shoppers-told-us-after-prime-day-2026
+  - OpenBrand（2026-07-10・人数の記載なし）: 「ほかの店も見る割合は前年より下がった」。Walmart が 27%。開いた
+    https://openbrand.com/newsroom/blog/prime-day-2026-shopper-survey-insights
+  - Bazaarvoice（年は不明）: Prime Day の買い物客の 76% がほかの店で評価やレビューを調べる。ブランドのサイトは 39%（抜粋のみ・未確認）
+    https://creativepool.com/magazine/features/bazaarvoice-research-reveals-some-interesting-facts-about-amazon-prime-day-shoppers.15394
+(a) 実測: 行き先の来訪は Similarweb（Walmart +14%）と Placer.ai（Best Buy の来店 7/7〜11 に +13.2〜21.9%）だけで、大手のみ。
+→ 比べる・買い回る人は半分以上いるが、行き先として数字に出てくるのは Walmart・Target などの大手。
+  小さな独立店・ブランドの自社サイトで買った人の割合は見つからなかった。
+
+==============================================================
+7. 安い衝動買いの商品・ガジェット・車用品に特有のこと
+==============================================================
+(a) 実測（どれも近いだけで、ぴったりの数字ではない）
+  - Numerator（Amazon の注文）: Prime Day 2025 の1注文 $57.12・注文の 35% が $20 以下／Prime Day 2026 は1注文 $47・売れた品の 70% が $20 未満／
+    Prime Big Deal Days 2025 は1注文 $45.42・注文の 44% が $20 以下・90% が $100 未満。買った種類の一覧に車用品（Automotive）は出てこない。
+  - Adobe（米国の小売全体）: Prime Day は「高いほうへ買い替える」動き。いちばん高い価格帯の品の割合が 2025年 +20%・2026年 +19%（年初来比）。
+    2025年 スマホのアクセサリー +120%（6月の1日平均比）、2026年 モバイルバッテリー +70%・携帯扇風機 +55%。車用品の記載なし。
+    2025年の年末（11/1〜12/1）も、いちばん高い価格帯の品の割合は +19%（家電 +54%）。出どころは 1-2 と 4 の Adobe。
+  - impact.com（Prime Day 2025・Amazon 以外）: 1点の値段 $52 → $43（−19%）・点数 +14%。パソコン・家電は買う率 −14%。
+  - PMG（Amazon の中）: Prime Day 前の落ち込みは、安い種類のほうが小さい（−12% ↔ 高い種類 −27%）。
+  - Lebesgue（BFCM 2025 の週の Meta の CPM・9月比）: Electronics & sporting goods +76%・Other accessories & home goods +23%。
+  - Lebesgue（ふだんの時期の Meta・AOV $50 未満の中央値。セールの時期の数字ではない・車用品の区分は無い）:
+    Electronics & Gaming CPM $6.69・CTR 1.50%・CVR 2.79%・CAC $15.71・ROAS 1.98倍／
+    Home & Lifestyle CPM $9.16・CTR 1.93%・CVR 3.04%・CAC $15.03・ROAS 2.06倍。
+    2026-09-07・開いた  https://lebesgue.io/facebook-ads/meta-ads-benchmarks-by-industry-and-aov
+  - Triple Whale: Meta の ROAS は業種別で automotive が 2.75 でいちばん高い（年間の中央値・抜粋のみ・未確認。
+    どのページの数字かも確かめられていない。候補は https://www.triplewhale.com/blog/whats-a-good-roas ）
+  - （古い）Bluecore 2017年: 家電を売る店で $50 未満の注文が最大 +26%。
+→ $25〜45 の小物や車用品について、セール期間の売上・買う率・Meta の効率を測った数字は見つからなかった。
+
+Singles' Day（11/11）
+  - Awin（英国中心のアフィリエイト網）: 2025年 11/11 の売上は前年比 +31%。2025-12-08・開いた
+    https://www.awin.com/gb/sector-insights/black-friday-results-2025
+  - 独立店の買う率や Meta の広告費を 11/11 で測った数字は見つからなかった。
+
+==============================================================
+8. 実測データが見つからなかったもの（質問の番号ごと）
+==============================================================
+1. Prime Day に「何もしない小さな D2C」を分けた 2023〜2026 年の実測。あるのは Adobe 2018（−18%）・2019（+30%）と、
+   結果で分けた Criteo 2021（−7%・−3%）だけ。Amazon 以外の店の買う率を店の大きさ別に出した数字も無い。
+2. Prime Day の日の Meta の CPM・CVR・CPA・ROAS（D2C の広告主）。Triple Whale に資料はあるが開けなかった。
+   BFCM の週のクリック率を日ごと・週ごとに出した大きな集計（Lebesgue も Billy Grace も Supermetrics もクリック率の数字を出していない）。
+3. 値引きしない店と値引きする店を、Meta の ROAS・買う率・CPM で比べた実測。売上の比べ方は2つあったが向きが違う。
+4. Amazon 以外の店での Prime Day 前の落ち込み（見つかった数字は逆向き）。BFCM 前の「平常比」での買う率の落ち込み（27 ブランドの ROAS だけ）。
+5. Prime Day のあとの D2C サイトの落ち込み。BFCM 2026 の結果（まだほとんど出ていない）。2026年1月の CPM の大きな集計。
+6. セールに来た人のうち、小さな独立店・ブランドの自社サイトで買った人の割合。
+7. $25〜45 の小物・車用品に限った、セール期間の数字。
+ほか: Singles' Day の独立店への影響。日本の数字（英語の資料しか調べていない）。
+
+==============================================================
+9. 資料どうしが食い違うところ
+==============================================================
+- 小さな店の Prime Day: Adobe 2018年 −18% ↔ 2019年 +30%。
+- Amazon 以外の Prime Day の伸び: Salesforce 2025年 米国 前年比 +1% ↔ Criteo 2024年「おこぼれを受けた 28% の小売は前の週比 +73%」。
+  比べ方（前年比 ↔ 前の週比）も対象も違う。Criteo は残り 72% の数字を出していない。
+- 同じ impact.com でも買う率は 2025年7月 −3%・2025年10月 +11%・2026年6月 −31%・2026年10月 −8%。
+- Prime Day のときの Meta の値段: Strike Social「認知目的の費用 +72%」（2025年7月・件数不明）↔ GeistM（7月前半 CPM +5%）・
+  Gupta（2025年7月の月平均は6月とほぼ同じ）。期間の切り方（期間中だけ ↔ 半月・月）と目的が違う。
+- BFCM の1購入の費用: Lebesgue −20%・Billy Grace −18%（9月比で下がる）↔ MHI の 27 ブランド（11月上旬より高い）↔ Triple Whale・Northbeam（前年比で上がる）。
+- BFCM の CPM の上がり幅: +84%（Lebesgue・当日）・+59%（同・週）・+45%（Billy Grace）・+16〜41%（Supermetrics）・+11%（GeistM・半月）。
+  前年比では +7.6%（Triple Whale）・+3.1%（Power Digital）・−7%（Tinuiti・四半期・未確認）。基準と対象が違う。
+- 11月のクリック率: Gupta 2024年は下がり（1.25% → 1.14%）、2025年は上がる（1.22% → 1.55%）。
+- 値引きしない店: Lebesgue「BFCM の週は平常の 1.8倍」↔ Hostinger「準備しない店は 11月の注文 −3.5%」↔ Intelligems「何もしないと +3%」（Labor Day）。
+- BFCM のあと: Awin「買う率 −47%」↔ IMRG「12月第1週の市場は前年比 +20.7%」（どちらも抜粋のみ・未確認。測っているものが違う）。
+- Salesforce の 11月前半: 抜粋「米国 −2%」↔ 開いたページ「10/1〜11/15 は +3%」。
+- eCORN の「BFCM 2025」の表は Triple Whale の 2025年の発表と数字が合わない。
+
+==============================================================
+10. まとめ（証拠が言えること・言えないこと）
+==============================================================
+1. Prime Day: 対抗セールをする大手は平常比で大きく増える。Amazon 以外の全体は、直近の年は前年比でほぼ横ばい〜小幅増
+   （Salesforce 米国 +1%・impact.com 注文 +2%）。買う率は回ごとに上下し、向きは決まっていない。
+   「何もしない小さな D2C が落ちる／伸びる」を示す 2023年以降の実測は見つからなかった（古い数字は −18% と +30% で逆）。
+2. Prime Day のときの Meta: 半月・月の集計では CPM の上昇は見えない（2025年7月前半 +5%・7月の月平均は6月とほぼ同じ・
+   2025年10月はむしろ下がった）。大きく上がったという数字は Strike Social の「認知目的で +72%」（件数不明）だけ。
+   買う率・1購入の費用を D2C で測った数字は無い。「Prime Day で D2C の Meta が崩れる」は、開けた範囲では意見だけ。
+3. BFCM のときの Meta: CPM は9月比 +16〜59%（当日は +84%）。買う率が上がって1購入の費用が約2割下がったという集計が2つ、
+   下がらなかった 27 ブランドのパネルが1つ。前年比ではほぼ同じ。どれも値引きをする店が大半の数字。
+4. クリック率: BFCM の週に下がるという実測は見つからず、2025年は上がった数字が多い。下がるのは BFCM のあと
+   （12月後半 −9%・Gupta の 2025年12月は 11月より低い）。年によって向きが違う（2024年の11月は少し下がった）。
+5. 値引きしない店: Meta の効率で分けた実測は無い。売上は「セールなしでも BFCM の週は平常の約 1.8倍」と
+   「準備しない店は 11月の注文 −3.5%」があり、対象も期間も違うので、どちらとも言えない。
+6. 前後: セール前の落ち込みは Amazon の中では実測がある（−12〜−27%）が、Amazon の外では Prime Day の前はむしろ高い。
+   BFCM の直後（12/2〜5）は ROAS が低く、CPM は2日で9月比 +20% まで下がるが 12月前半は高め、12月後半に −10%、
+   1月は 12月より 2割ほど安い（Gupta の 2023→24 年・2024→25 年）。
+7. 買い回り: Prime Day の客の 5〜6割がほかの店と値段を比べるが、数字に出る行き先は Walmart・Target などの大手。
+   小さな独立店へ流れるかどうかの数字は無い。
+8. $25〜45 の小物・車用品・Singles' Day・日本については、実測は見つからなかった。ここは外の資料では埋まらない。
