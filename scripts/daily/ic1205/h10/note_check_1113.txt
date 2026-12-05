@@ -1,0 +1,4 @@
+note の公開状況（12/05 11:13 JST・公開の API https://note.com/api/v2/creators/looty/contents?kind=note&page=1 と RSS https://note.com/looty/rss）
+  totalCount 54（12/03 と同じ）・いちばん新しい公開は 2026-10-23 12:52「洗車の合間の軽いホコリに。LOOTY伸縮ワックス洗車ブラシの使い方」
+  RSS の先頭も同じ 10/23 の記事
+  ＝ユーザー「noteは投稿した」（12/05 11時台）の分は、公開の一覧にはまだ出ていない。理由は未確認（note のインポートは下書きに入る、と 12/03 に調べた解説にはあった。公式ヘルプはこちらから開けない）
