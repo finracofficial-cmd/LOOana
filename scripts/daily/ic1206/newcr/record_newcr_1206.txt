@@ -1,0 +1,46 @@
+■ ナノガラス脱毛パッド（別の広告セット・同じキャンペーン 6982162094208）
+  広告セット ナノガラス脱毛パッド２冬テスト（52591064840812）日予算 8,000・状態 ENABLED／広告 A 52591064841012・審査 APPROVED・配信 ACTIVE
+  creative 2067580677236208・動画 7709037561615748370 (1).mp4（asset 1148584074734121）・ボタン SHOP_NOW・リンク先 https://looty-japan.com/products/washable-reusable-fuzz-remover
+  見出し 1本・本文 6本・ほかの商品の言葉: なし
+  比べた広告 ナノガラス脱毛パッド２／A（6982375685008）: 動画 0510 (1)(1).mp4・見出し同じ True・本文同じ True・ボタン同じ True
+  設定の違い（新/元）: creative_stickers OPT_IN/OPT_OUT・pac_recomposition None/OPT_OUT
+  商品の拡張 OPT_IN・商品閲覧 OPT_IN・Advantage+ クリエイティブ OPT_OUT
+■ 360°マルチクリップ車載スマホホルダー（今の広告セットに広告を1本・型 E）
+  広告セット 360°マルチクリップ車載スマホホルダー（52585951025812）日予算 8,000・状態 ENABLED／広告 C 52591066737012・審査 IN_REVIEW・配信 IN_PROCESS
+  creative 2168496570458550・動画 1206.mp4（asset 1956613815319661）・ボタン SHOP_NOW・リンク先 https://looty-japan.com/products/car-phone-holder-in-car-dashboard
+  見出し 6本・本文 6本・ほかの商品の言葉: なし
+  比べた広告 360°マルチクリップ車載スマホホルダー／B（52585953590612）: 動画 1116 (1).mp4・見出し同じ True・本文同じ True・ボタン同じ True
+  設定の違い（新/元）: pac_recomposition None/OPT_OUT
+  商品の拡張 OPT_IN・商品閲覧 OPT_IN・Advantage+ クリエイティブ OPT_OUT
+  ナノガラス脱毛パッド２（今の A）の日予算: 21000
+
+■ 変更履歴（新しい2本に関わる行・日本時間）
+  15:13:00 CREATE_AD_SET ナノガラス脱毛パッド２冬テスト 8000
+  15:13:00 UPDATE_AD_SET_BID_STRATEGY ナノガラス脱毛パッド２冬テスト LOWEST_COST_BID_STRATEGY
+  15:13:00 UPDATE_AD_SET_OPTIMIZATION_GOAL ナノガラス脱毛パッド２冬テスト コンバージョン
+  15:13:00 UPDATE_AD_SET_TARGET_SPEC ナノガラス脱毛パッド２冬テスト 
+  15:13:00 UPDATE_CAMPAIGN_BUDGET_SCHEDULING_STATE ナノガラス脱毛パッド２冬テスト False
+  15:13:02 CREATE_AD A 
+  15:13:18 UPDATE_AD_SET_RUN_STATUS ナノガラス脱毛パッド２冬テスト アクティブ
+  15:13:46 UPDATE_AD_RUN_STATUS A 承認待ち
+  15:17:39 UPDATE_AD_RUN_STATUS A アクティブ
+  15:28:09 FIRST_DELIVERY_EVENT A 配信開始
+  15:56:19 CREATE_AD C 
+
+■ Meta 今日（途中・ [4]{ 行）
+[4]{date,adcampaign_name,adset_name,ad_name,cost,impressions,link_clicks,offsite_conversions_fb_pixel_purchase}:
+  2026-12-06,スライド式スティック茶こし,スライド式スティック茶こし,A,716,99,4,1
+  2026-12-06,ナノガラス脱毛パッド,ナノガラス脱毛パッド２,A,15221,11001,194,6
+  2026-12-06,ナノガラス脱毛パッド,ナノガラス脱毛パッド２冬テスト,A,259,89,null,null
+  2026-12-06,360°マルチクリップ車載スマホホルダー,360°マルチクリップ車載スマホホルダー,B,6059,2093,46,2
+■ ナノガラス脱毛パッドの注文の入口（12/01〜12/06 途中・utm_content＝広告のID）
+   6982162094208 6982375685008 50 218900
+   None None 9 39800
+   6982162094208 Facebook_UA 2 7960
+   None Facebook_UA 1 3980
+   None link_in_bio 1 3980
+■ スライド式スティック茶こしの注文
+  #33520 15:22 入口 Instagram utm_campaign 52591062716012 utm_content 52591062769012
+
+日予算の合計: 新しい広告セットを足す前 179,000 → 足したあと 187,000
+事故停止（購入0のまま）: (3980−757)×3 = 9,669円
