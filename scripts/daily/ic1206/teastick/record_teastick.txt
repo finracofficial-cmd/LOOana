@@ -1,0 +1,23 @@
+■ スライド式スティック茶こし（新商品・台所の道具）
+  14:50:12 UPDATE_CAMPAIGN_GROUP_BUDGET_SCHEDULING_STATE（Power Editor）
+  14:50:12 CREATE_CAMPAIGN_GROUP（Power Editor）
+  14:50:13 UPDATE_CAMPAIGN_BUDGET_SCHEDULING_STATE（Power Editor）
+  14:50:13 UPDATE_AD_SET_TARGET_SPEC（Power Editor）
+  14:50:13 UPDATE_AD_SET_OPTIMIZATION_GOAL（Power Editor）
+  14:50:13 UPDATE_AD_SET_BID_STRATEGY（Power Editor）
+  14:50:13 CREATE_AD_SET（Power Editor）
+  14:50:14 CREATE_AD（Power Editor）
+  14:50:30 UPDATE_AD_SET_RUN_STATUS（Power Editor）
+  14:50:33 UPDATE_BUDGET_FLEX_TOGGLE_STATUS（Power Editor）
+  キャンペーン 52591062716012・広告セット 52591062715812・日予算 8,000・広告A 52591062769012（新規）・creative 1534448131864914・動画 7710205418848505096.mp4（asset 1589123896316157）・ボタン SHOP_NOW・審査 IN_REVIEW（14:53 の直読）
+  見出し 6本／本文 6本（ほかの商品の名前: 0）・リンク先 https://looty-japan.com/products/stainless-steel-hanging-tea-strainer
+  商品の拡張 OPT_OUT・商品閲覧 OPT_IN・Advantage+ クリエイティブ OPT_OUT・text_translation OPT_IN
+  Shopify: 商品 15615279661298・2026-12-06T02:55:21Z 登録（UTC）・ACTIVE・バリアント「2個セット」1つ・在庫 8,116・テンプレート tyakoshi・売価 3,980・原価 918（23.1%）・1セット（2個入り）の粗利 3,062（76.9%）
+  見る線: 事故停止 9,186円・広告費1万円あたり 1.25＝4.1セット・1.5＝4.9・1.86＝6.1・1.94＝6.3・利益率 30% に要る倍率 1.64・日予算 8,000 で利益 1万円/日 に要る倍率 2.25
+  2日目の確認 12/08 朝（12/07 の終日まで）・丸2日の通算 12/09 朝・7日 12/13 朝（12/06〜12/12）・3-A は 12/08 朝から毎朝
+■ ワイパーリフレッシュツール 停止
+  14:44:07 UPDATE_CAMPAIGN_RUN_STATUS アクティブ → オフ（Power Editor）
+  日ごと（Meta 広告費・クリック／Shopify 注文）: 12-02 2,573円・25クリック・1注文・12-03 8,561円・57クリック・3注文・12-04 7,117円・49クリック・1注文・12-05 7,417円・39クリック・2注文・12-06 5,612円・39クリック・0注文
+  出してから（12/02 19:35〜12/06 14:44・12/06 は fresh の取得）: 広告費 31,280・表示 5,429・209クリック（クリック率 3.85%・クリック1回 150円）・カート（Meta）16・7注文 9セット・売上 34,228・倍率 0.92・利益 -2,605
+  クリック1回の粗利 137円 ↔ クリック1回 150円。12/06 は 0時〜14:44 に 5,612円・39クリック・注文 0
+■ 配信中 13キャンペーン: スライド式スティック茶こし・ナノガラス爪やすり・2WAY防眩サンバイザー・クリアビューレインガードフィルムv2・360°マルチクリップ車載スマホホルダー・快適マジックインソール v3・スマートノーズEMS美顔器v2・ワイド水切りワイパー・伸縮ガラスクリーナー・4-in-1マルチクリーナー・W固定スマホ車載ホルダー・ナノガラス脱毛パッド・カタログ全部（テスト）
