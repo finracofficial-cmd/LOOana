@@ -1,0 +1,41 @@
+■ 伸縮ワックス洗車ブラシ v2（直読 16:27・16:28）
+  キャンペーン 52591068441212（16:27 は PAUSED → 16:28 は ENABLED・ACTIVE＝作成の途中の一時的な表示）
+  広告セット 52591068441412・日予算 8,000・開始 2026-12-06T16:25:25+0900
+  広告 A 52591068825012（新規）・審査 IN_REVIEW・配信 PENDING_REVIEW・creative 5154404118218066・投稿 122167565127157201
+  動画 7696791785854471476.mp4（asset 1426894606314689）・ボタン SHOP_NOW・リンク先 https://looty-japan.com/products/car-wash-cotton-thread-telescopic-wax-mop
+  見出し 6本・本文 6本・ほかの商品の言葉: なし
+■ 前の広告A（キャンペーン 52579156021612・PAUSED）との比べ
+  動画: 同じ素材（前 7696791785854471476.mp4・asset 1426894606314689）＝型 C1（新しいキャンペーン×同じ動画素材・新しい投稿）
+  投稿: 前 122166572217157201 → 新 122167565127157201
+  見出し 1→6本（1本目「期間限定セール中✨」は同じ: True）・本文 6→6本（1本目が同じ: True・ほかは書き直し）
+  product_extensions: 前 OPT_OUT → 新 OPT_OUT
+  product_browsing: 前 OPT_IN → 新 OPT_OUT
+  advantage_plus_creative: 前 OPT_IN → 新 OPT_OUT
+  creative_stickers: 前 OPT_IN → 新 OPT_IN
+  text_translation: 前 OPT_IN → 新 None
+  ig_video_native_subtitle: 前 OPT_IN → 新 None
+■ 変更履歴（12/06 15:56 以降・日本時間）
+  15:56:19 CREATE_AD C 52591066737012 
+  15:56:59 UPDATE_AD_RUN_STATUS C 52591066737012 承認待ち
+  15:58:14 FIRST_DELIVERY_EVENT A 52591065241812 配信開始
+  15:59:05 FIRST_DELIVERY_EVENT A 52591063017012 配信開始
+  16:00:16 UPDATE_AD_RUN_STATUS C 52591066737012 アクティブ
+  16:07:28 FIRST_DELIVERY_EVENT C 52591066737012 配信開始
+  16:25:25 CREATE_CAMPAIGN_GROUP 伸縮ワックス洗車ブラシv2 52591068441212 
+  16:25:25 UPDATE_CAMPAIGN_GROUP_BUDGET_SCHEDULING_STATE 伸縮ワックス洗車ブラシv2 52591068441212 False
+  16:25:25 CREATE_AD_SET 伸縮ワックス洗車ブラシv2 52591068441412 8000
+  16:25:25 UPDATE_AD_SET_BID_STRATEGY 伸縮ワックス洗車ブラシv2 52591068441412 LOWEST_COST_BID_STRATEGY
+  16:25:25 UPDATE_AD_SET_OPTIMIZATION_GOAL 伸縮ワックス洗車ブラシv2 52591068441412 コンバージョン
+  16:25:25 UPDATE_AD_SET_TARGET_SPEC 伸縮ワックス洗車ブラシv2 52591068441412 
+  16:25:25 UPDATE_CAMPAIGN_BUDGET_SCHEDULING_STATE 伸縮ワックス洗車ブラシv2 52591068441412 False
+  16:25:27 CREATE_AD A 52591068825012 
+  16:25:42 UPDATE_BUDGET_FLEX_TOGGLE_STATUS 伸縮ワックス洗車ブラシv2 52591068441212 True
+  16:25:43 UPDATE_AD_SET_RUN_STATUS 伸縮ワックス洗車ブラシv2 52591068441412 アクティブ
+  16:26:02 UPDATE_AD_RUN_STATUS A 52591068825012 承認待ち
+
+売価 4980・原価 1600（32.1%）・1個の粗利 3,380・事故停止（購入0のまま）10,140円
+  倍率 1.25 ＝ 広告費1万円あたり 3.7個
+  倍率 1.5 ＝ 広告費1万円あたり 4.4個
+  倍率 1.86 ＝ 広告費1万円あたり 5.5個
+  倍率 1.94 ＝ 広告費1万円あたり 5.7個
+日予算の合計: 187,000 → 195,000（配信中 14キャンペーン）
