@@ -1,0 +1,24 @@
+■ 右打ち用グリップトレーナー（新商品・ゴルフ＝LOOTY で初めての種類）
+  15:03:09 UPDATE_CAMPAIGN_GROUP_BUDGET_SCHEDULING_STATE（Power Editor）
+  15:03:09 CREATE_CAMPAIGN_GROUP（Power Editor）
+  15:03:10 UPDATE_CAMPAIGN_BUDGET_SCHEDULING_STATE（Power Editor）
+  15:03:10 UPDATE_AD_SET_TARGET_SPEC（Power Editor）
+  15:03:10 UPDATE_AD_SET_OPTIMIZATION_GOAL（Power Editor）
+  15:03:10 UPDATE_AD_SET_BID_STRATEGY（Power Editor）
+  15:03:10 CREATE_AD_SET（Power Editor）
+  15:03:11 CREATE_AD（Power Editor）
+  15:03:27 UPDATE_BUDGET_FLEX_TOGGLE_STATUS（Power Editor）
+  15:03:28 UPDATE_AD_SET_RUN_STATUS（Power Editor）
+  キャンペーン 52591209486012・広告セット 52591209486412・日予算 8,000・広告A 52591209541212（新規）・creative 902181626287133・動画 AdLibNote_Justvel_2968681013486858_adstart-2026-07-07_creative-01_video.mp4（asset 4671265943152445）・ボタン SHOP_NOW・審査 IN_REVIEW（15:05 の直読）
+  見出し 1本（期間限定セール中✨）／本文 1本（ほかの商品の名前: 0）・リンク先 https://looty-japan.com/products/golf-grip-golf-handstyle-grip
+  商品の拡張 OPT_OUT・商品閲覧 OPT_OUT・Advantage+ クリエイティブ OPT_OUT・creative_stickers OPT_IN・text_translation OPT_IN
+  Shopify: 商品 15617305510130・handle golf-grip-golf-handstyle-grip・2026-12-07T04:18:51Z 登録・2026-12-07T05:50:42Z 公開（UTC）・ACTIVE・テンプレート golfgrip・色 6つ（ブラック／グレー／オレンジ／ブルー／ホワイト／イエロー・全部 販売可）・在庫 49,981
+  売価 3,980（比較 9980）・原価 960（24.1%）・1個の粗利 3,020（75.9%）
+  見る線: 事故停止 9,060円・広告費1万円あたり 1.25＝4.1個・1.5＝5.0・1.86＝6.2・1.94＝6.4・利益率 30% に要る倍率 1.65・日予算 8,000 で利益 1万円/日 に要る倍率 2.25
+  1人呼ぶ値段が 136円（11/25〜12/05 に出した新しい広告の合計）なら、倍率 1.25 は 18人に1個・1.5 は 15人に1個
+  2日目の確認 12/09 朝（12/08 の終日まで）・丸2日の通算 12/10 朝・7日 12/14 朝（12/07〜12/13）・3-A は 12/09 朝から毎朝
+  公開ページ（iPhone 13・計測の通信は止めた・page_golf_text.txt）: ほかの商品の名前 0・3,980円・「カートに追加する」は押せる・「左打ち用ではありません」の質問欄あり
+■ ナノガラス爪やすり（今朝の一覧は 4-2 で 11,000→8,000）
+  10:40:49 11,000 → 9,000（Ads Manager App for iOS）。次に動かせるのは 12/10 から
+■ 配信中 13キャンペーン（15:06 の直読）: 右打ち用グリップトレーナー・ナノガラス爪やすり・2WAY防眩サンバイザー・クリアビューレインガードフィルムv2・360°マルチクリップ車載スマホホルダー・快適マジックインソール v3・スマートノーズEMS美顔器v2・ワイド水切りワイパー・伸縮ガラスクリーナー・4-in-1マルチクリーナー・W固定スマホ車載ホルダー・ナノガラス脱毛パッド・カタログ全部（テスト）
+■ 日予算の合計 177,000（12/07 10:37 の停止のあと）→ 爪やすり −2,000 → 175,000 → 右打ち用グリップトレーナー +8,000 → 183,000
