@@ -1,0 +1,32 @@
+① 2026/1/1〜12/7 の広告の印（utm）別: 来訪・カート・購入
+  facebook/paid: 878,892・59334・27043
+  None/None: 77,669・5023・2998
+  None/paid: 38,188・2844・1245
+  ig/social: 5,987・554・298
+  shopify_email/email: 2,177・113・133
+  facebook/None: 1,581・28・17
+  chatgpt.com/None: 87・10・5
+  shop_app/referral: 64・0・0
+  openai/None: 43・5・4
+  threads/social: 18・2・2
+  tiktok/paid: 11・0・0
+  ig/None: 10・0・0
+  google/product_sync: 8・1・1
+② 11/08〜12/07 の入口別: 来訪・購入・買う率
+  social/instagram: 34,703・1041・3.0%
+  direct/None: 23,448・540・2.3%
+  social/facebook: 12,320・477・3.9%
+  search/google: 712・38・5.3%
+  unknown/threads: 610・8・1.3%
+  search/yahoo!: 261・20・7.7%
+  social/tiktok: 203・0・0.0%
+  unknown/shopify: 53・1・1.9%
+  email/gmail: 53・2・3.8%
+③ 同期間の入口別の注文:  social/instagram 1063件 5,661,800円｜social/facebook 485件 2,575,890円｜None/None 458件 2,397,150円｜None/looty-japan 64件 392,220円｜search/google 43件 266,840円｜search/yahoo! 20件 120,480円
+④ 総務省 令和6年度 利用率（40代・50代・60代・70代）［転記］
+  LINE: 94.8%・94.5%・91.1%・71.8%
+  YouTube: 91.8%・83.0%・71.2%・43.3%
+  Instagram: 67.0%・52.7%・34.7%・10.4%
+  Facebook: 38.6%・32.1%・26.6%・8.1%
+  TikTok: 39.9%・25.5%・18.8%・8.7%
+  X: 48.7%・43.6%・22.1%・8.1%
