@@ -1,0 +1,26 @@
+海外・仕入れ先の今の売れ筋（2026-12-08 取得・調べ係の報告の要約。LOOTY のデータではない）
+
+■ 読めたか
+・Amazon.com の Movers & Shakers・Best Sellers（Automotive）: 503 で読めなかった
+・TikTok Shop US: Kalodata の11月の売上上位10（TT123・12/03 掲載）は US・日本とも車用品0件（日本は折りたたみ足元ヒーターなど防寒が上位）。FindNiche「Trending Automotive US」（12/01）は上位10件だけ読めた。shop.tiktok.com/us の検索ページは通算の販売数（日付なし）
+・TikTok Shop Japan: 車用品のランキングは見つからず（shop.tiktok.com/jp は 404）
+・AliExpress（注文の多い順）: 読めたが日付なし・sold は通算の幅・表示価格は新規客向けの見せ値の可能性
+・CJ のブログ: 12月の一覧（11/25・11/26）は車用品0件。冬の一覧（10/28）は凍結防止カバーだけ。CJ の商品検索は確認画面で開けず、CJ の仕入れ値は1件も見られていない
+・Sell The Trend（12/06・売上は同社の推計）・Dropified（12/02・AliExpress の卸値と注文数）は読めた。AutoDS は 2025年の一覧だけ。Minea・Dropship.io は見つからず
+
+■ 商品（電池・液体のものは条件の外）
+1. フロントガラスの凍結防止カバー（磁石付き）: Sell The Trend 売値 $39.95・仕入れ $3.75〜8.09・推計月商 $66,645／TikTok US 通算 9.0K／AliExpress $3.79・20K+／Dropified 卸値 $5.12・768+。大きさを選ぶ必要あり
+2. 補助ミラー（死角ミラー・2個組）: Dropified 卸値 $2.39・AliExpress 22,762+注文／AliExpress 2個 $1.99・50,000+／TikTok US の検索は0件。日本の保安基準・車検は未確認
+3. 洗車用の大判吸水タオル（1300〜1400GSM）: FindNiche 91×71cm $20.8・7日 446件・通算 27.47K／TikTok US 通算 243.9K・50.4K・32.8K（ブランド別）／AliExpress $7.55・70K+・$2.44・60K+
+4. ホイール・タイヤ用ブラシ: AliExpress 50,000+・$1.33 で 5,000+／TikTok US $17.98・888・柄つきモップ $20.79・3.2K
+5. 伸縮式の車用ダスター: TikTok US $13.11・33.7K／$12.66・33.6K
+6. シートのすき間を埋める PU レザーの帯（2本組）: TikTok US $14.71・156.7K（除外したすき間収納に近い）
+7. 低反発の首・腰クッション（ヘッドレスト用）: AliExpress $6.19・30K+・$5.19・20K+（送料で $6.5 を超えそう）
+8. 手動の雪ブラシ・アイススクレーパー: AliExpress $3.02・10,000+／TikTok US $19.58・2.4K
+9〜13. 電動アイススクレーパー（充電式・TikTok US 週 5,279個）・ジャンプスターター（電池）・内装の艶出し・ヘッドライトの黄ばみ取り・ガラスの油膜取り（液体）＝条件の外
+14. アームレスト用の PU レザーマット: FindNiche 4位（$21.99・7日 658）
+15. 家のすきま風防止テープ（車以外）: TikTok US $11.99・通算 68.3K／CJ の冬の一覧に Door Draft Stoppers
+
+■ 調べ係の上位5: ①補助ミラー2個組 ②大判吸水タオル（2枚）③凍結防止カバー ④ホイールブラシ（2本組）⑤伸縮式の車用ダスター。11/26 の一覧の①②③と同じ種類が、今回も数字つきで出た
+
+出典: https://www.tt123.com/t/n7AV1XNq ・https://findniche.com/tiktok/trending-automotive-and-motorcycle-products-us ・https://www.dropified.com/car-parts-dropshipping/ ・https://www.baijing.cn/article/57424 ・https://www.sellthetrend.com/niche/automotive-accessories ・https://cjdropshipping.com/blogs/winning-products/Best-Winter-Dropshipping-Products ・TikTok US と AliExpress の検索ページ（12/08）

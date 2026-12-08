@@ -1,0 +1,68 @@
+新商品の候補のリンク（2026-12-08 11〜12時台に取得。LOOTY のデータではない）
+日本＝Amazon.co.jp の売れ筋（取得時点・集計日の表示なし）と au PAY マーケットのカー用品 週間（12/01〜12/07）。海外＝調べ係の報告（scripts/daily/ic1208/market/report_overseas_1208.txt）
+
+■ 日本
+
+1. 洗車の大判吸水タオル
+・Amazon 総合7位・外装ケア2位（2枚 2,598円）: https://www.amazon.co.jp/dp/B07XLBV9K8
+・Amazon 外装ケア7位（4,680円）: https://www.amazon.co.jp/dp/B0DTHB5KZP
+・Amazon 外装ケア17位（極厚 2枚 1,680円）: https://www.amazon.co.jp/dp/B0G7Z7FSCD
+
+2. フロントガラス凍結防止カバー
+・Amazon 雪対策1位（2,699円）: https://www.amazon.co.jp/dp/B0HNJJNYVM
+・Amazon 雪対策3位（2,180円）: https://www.amazon.co.jp/dp/B0HHCVWS21
+・Amazon 雪対策8位（ミラーカバー付き 2,280円）: https://www.amazon.co.jp/dp/B0DL6BRKJH
+・Amazon 雪対策11位（2,998円）: https://www.amazon.co.jp/dp/B0HLZB5Y31
+・au PAY 週間2位（2,180円）: https://wowma.jp/item/794032484
+・au PAY 週間4位（1,698円）: https://wowma.jp/item/794531409
+
+3. 伸縮スノーブラシ
+・Amazon 雪対策6位（69cm 2,099円）: https://www.amazon.co.jp/dp/B0CBV6GDCM
+・Amazon 雪対策9位（131〜158cm 3,799円）: https://www.amazon.co.jp/dp/B0F4CNT7YV
+
+4. 低反発シートクッション
+・Amazon 総合8位・カーアクセサリ3位（3,280円）: https://www.amazon.co.jp/dp/B0D1V3Q4DR
+
+5. 車用ゴミ箱
+・Amazon 収納3位（2,180円）: https://www.amazon.co.jp/dp/B0CNR6Q9KF
+・Amazon 収納5位（2,480円）: https://www.amazon.co.jp/dp/B0FVSF34JK
+
+6. 布製タイヤチェーン
+・au PAY 週間3位（2本 3,980円・タイヤのサイズ選びあり）: https://wowma.jp/item/792669346
+
+7. 洗車モップ（参考・伸縮ワックス洗車ブラシと同じ型）
+・Amazon 外装ケア3位（2,980円）: https://www.amazon.co.jp/dp/B0FMJM5QC8
+
+ランキングのページ
+・車＆バイク: https://www.amazon.co.jp/gp/bestsellers/automotive
+・雪対策: https://www.amazon.co.jp/gp/bestsellers/automotive/3891441051
+・外装ケア: https://www.amazon.co.jp/gp/bestsellers/automotive/10498894051
+・収納: https://www.amazon.co.jp/gp/bestsellers/automotive/2278881051
+
+■ 海外・仕入れ先
+
+凍結防止カバー
+・Sell The Trend（売値 $39.95・仕入れ $3.75〜8.09・推計の月商・12/06）: https://www.sellthetrend.com/niche/automotive-accessories
+・Dropified（卸値 $5.12・768件以上・12/02）: https://www.dropified.com/car-parts-dropshipping/
+・CJ の冬の一覧（10/28）: https://cjdropshipping.com/blogs/winning-products/Best-Winter-Dropshipping-Products
+・TikTok Shop US の検索: https://shop.tiktok.com/us/k/windshield-snow-cover
+・AliExpress（注文の多い順）: https://www.aliexpress.com/w/wholesale-car-windshield-snow-cover.html
+
+補助ミラー（死角ミラー・2個組）＝新しい候補。日本の保安基準・車検に合うかは未確認
+・Dropified（卸値 $2.39・AliExpress 22,762件以上・12/02）: https://www.dropified.com/car-parts-dropshipping/
+・AliExpress: https://www.aliexpress.com/w/wholesale-blind-spot-mirror-car.html
+
+洗車の大判吸水タオル
+・FindNiche（TikTok US・7日 446件・12/01）: https://findniche.com/tiktok/trending-automotive-and-motorcycle-products-us
+・TikTok Shop US の検索: https://shop.tiktok.com/us/k/car-drying-towel
+・AliExpress: https://www.aliexpress.com/w/wholesale-car-drying-towel.html
+
+ホイールブラシ
+・TikTok Shop US の検索: https://shop.tiktok.com/us/k/car-wheel-brush
+・AliExpress: https://www.aliexpress.com/w/wholesale-car-wheel-brush.html
+
+伸縮式の車用ダスター
+・TikTok Shop US の検索: https://shop.tiktok.com/us/k/car-duster
+
+TikTok Shop の11月の売上上位10（日本・US。車用品は0件）
+・https://www.tt123.com/t/n7AV1XNq
