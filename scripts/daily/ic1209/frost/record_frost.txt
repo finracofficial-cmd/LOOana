@@ -1,0 +1,21 @@
+■ 車用フロントガラス凍結防止カバー（新商品・車まわり〔冬の朝の窓〕）
+  11:45:13 CAMPAIGN UPDATE_CAMPAIGN_BUDGET_SCHEDULING_STATE（Power Editor）
+  11:45:13 CAMPAIGN UPDATE_AD_SET_TARGET_SPEC（Power Editor）
+  11:45:13 CAMPAIGN UPDATE_AD_SET_OPTIMIZATION_GOAL（Power Editor）
+  11:45:13 CAMPAIGN UPDATE_AD_SET_BID_STRATEGY（Power Editor）
+  11:45:13 CAMPAIGN CREATE_AD_SET（Power Editor）
+  11:45:13 CAMPAIGN_GROUP UPDATE_CAMPAIGN_GROUP_BUDGET_SCHEDULING_STATE（Power Editor）
+  11:45:13 CAMPAIGN_GROUP CREATE_CAMPAIGN_GROUP（Power Editor）
+  11:45:15 ADGROUP CREATE_AD（Power Editor）
+  11:45:30 CAMPAIGN UPDATE_AD_SET_RUN_STATUS（Power Editor）
+  11:45:33 CAMPAIGN_GROUP UPDATE_BUDGET_FLEX_TOGGLE_STATUS（Power Editor）
+  キャンペーン 52591663196212・広告セット 52591663196412・日予算 8,000・配信開始 2026-12-09T11:45:14+0900・広告A 52591663416412（新規）・creative 1989143932269690・動画 1209.mp4（asset 1165004402781248）・ボタン SHOP_NOW
+  審査: 11:50 の直読 IN_REVIEW → 12:0x の直読 APPROVED・配信 ACTIVE
+  見出し 6本／本文 6本（ほかの商品の名前: 0・LOTTY 表記 0）・リンク先 https://looty-japan.com/products/magnetic-anti-frost-and-anti-freeze-snow-cover-for-automobile-snow-gear-in-winter
+  商品の拡張 OPT_IN（カルーセル OPT_OUT）・商品閲覧 OPT_OUT・Advantage+ クリエイティブ OPT_OUT・creative_stickers OPT_IN・text_translation OPT_IN
+  Shopify: 商品 15623061831922・2026-12-08T12:46:23Z 登録・2026-12-09T02:28:13Z 公開（UTC）・ACTIVE・バリアント1つ・在庫 43,649・テンプレート touketsu・売価 4,980・原価 1,499（30.1%＝選ぶ条件の 25%〔1,245円〕を 254円超える）・1個の粗利 3,481（69.9%）
+  公開ページ（iPhone 13・計測の通信は止めた・page_frost_text.txt）: ほかの商品の名前なし・4,980円・2個 8,964／3個 12,699・「カートに追加する」は押せてカートに入った。商品ページの説明と広告の文に「マグネット」の文字は無く、5か所の内蔵マグネット・ミラー部分・左右の耳をドアに挟む固定は商品画像にだけある
+  見る線: 事故停止 10,443円・広告費1万円あたり 1.25＝3.6個・1.5＝4.3・1.86＝5.3・1.94＝5.6・利益率 30% に要る倍率 1.75・日予算 8,000 で利益 1万円/日 に要る倍率 2.25・1人呼ぶ値段 136円なら 1.25 は 20.5人に1個
+  2日目の確認 12/11 朝（12/10 の終日まで）・丸2日の通算 12/12 朝・7日 12/16 朝（12/09〜12/15）・3-A は 12/11 朝から毎朝
+■ 商品紹介記事 70本目: 638275518706・公開 2026-12-09T02:52:06Z（UTC）・https://looty-japan.com/blogs/ニュース/windshield-frost-cover-guide（確かめた結果は verify_frost_article.txt）
+■ 配信中 15キャンペーン: 車用フロントガラス凍結防止カバー・ディスペンサーv3・ナノガラス爪やすり・2WAY防眩サンバイザー・クリアビューレインガードフィルムv2・360°マルチクリップ車載スマホホルダー・快適マジックインソール v3・スマートノーズEMS美顔器v2・ワイド水切りワイパー・伸縮ガラスクリーナー・4-in-1マルチクリーナー・W固定スマホ車載ホルダー・ナノガラス脱毛パッド・カタログ全部（テスト）・姿勢サポートチェア
