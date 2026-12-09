@@ -1,0 +1,40 @@
+■ 枠の数 12
+  https://looty-japan.com/checkouts/cn/hWNK6Mqx1QIGsuX6fYe4AfpJ/ja-jp
+  chrome-error://chromewebdata/
+  https://checkout.pci.shopifyinc.com/build/f128f5f/number-ltr.html
+  https://checkout.pci.shopifyinc.com/build/f128f5f/expiry-ltr.html
+  https://checkout.pci.shopifyinc.com/build/f128f5f/verification_value-ltr.html
+  https://checkout.pci.shopifyinc.com/build/f128f5f/issue_date-ltr.html
+  https://checkout.pci.shopifyinc.com/build/f128f5f/issue_number-ltr.html
+  https://checkout.pci.shopifyinc.com/build/f128f5f/name-ltr.html
+  https://cdn.shopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/load.BBd5OO8u.html
+  https://checkout.shopify.com/79554380018/sandboxes/wallets
+  https://shop.app/accounts/login/embedded
+  https://pay.google.com/gp/p/ui/payframe
+  入力欄: number / name / expiry_month / expiry_year / expiry / verification_value / issue_date / issue_number
+  入力欄: number / name / expiry_month / expiry_year / expiry / verification_value / issue_date / issue_number
+  入力欄: number / name / expiry_month / expiry_year / expiry / verification_value / issue_date / issue_number
+  入力欄: number / name / expiry_month / expiry_year / expiry / verification_value / issue_date / issue_number
+  入力欄: number / name / expiry_month / expiry_year / expiry / verification_value / issue_date / issue_number
+  入力欄: number / name / expiry_month / expiry_year / expiry / verification_value / issue_date / issue_number
+■ 400 以上の応答・エラー（計測を除く） 66
+  console: Failed to load resource: net::ERR_FAILED
+  console: Failed to load resource: net::ERR_FAILED
+  console: Failed to load resource: net::ERR_FAILED
+  console: Failed to load resource: net::ERR_FAILED
+  console: Failed to load resource: net::ERR_FAILED
+  console: Failed to load resource: net::ERR_FAILED
+  console: Failed to load resource: net::ERR_FAILED
+  console: Failed to load resource: net::ERR_FAILED
+  console: Failed to load resource: net::ERR_FAILED
+  console: Failed to load resource: net::ERR_FAILED
+  console: Failed to load resource: net::ERR_FAILED
+  console: Failed to load resource: net::ERR_FAILED
+  console: Failed to load resource: net::ERR_FAILED
+  console: Failed to load resource: net::ERR_FAILED
+  console: Failed to load resource: net::ERR_FAILED
+  console: Failed to load resource: net::ERR_FAILED
+  console: Failed to load resource: net::ERR_FAILED
+  console: Failed to load resource: net::ERR_FAILED
+  console: Failed to load resource: net::ERR_FAILED
+  console: Failed to load resource: net::ERR_FAILED
