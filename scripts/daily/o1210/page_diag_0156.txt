@@ -1,0 +1,4 @@
+01:54:40 status 429 {"pf":false,"btn":false,"title":"Just a moment..."} responses 10 bad 2
+   429 https://looty-japan.com/products/washable-reusable-fuzz-remover
+   401 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/pat/a67dc5aa4bf0b1a9/1796921673639/2d4e1f1675
+  pageerrors 0 
