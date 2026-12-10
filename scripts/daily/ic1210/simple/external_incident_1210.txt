@@ -1,0 +1,65 @@
+決済・Meta 広告の障害や変更の調べ（12/10・調査用の別エージェントの報告そのまま。LOOTY のデータではない）
+
+調査報告（Web 検索・閲覧のみ。2026-12-10 14時台〔日本時間〕までに開けた範囲。店名・社名は検索語に入れていない）
+
+【A 決済まわり 12/9 夜〜12/10 朝】
+事実: Shopify 公式ステータスは 12/10 13:07 時点で全機能「正常」、進行中の障害・予定メンテなし。外部監視2つ（UptimeRobot・StatusGator）でも直近7日の障害 0件（最後は 11/23 のチェックアウトのエラー）。Stripe は 12/8 の PromptPay（タイの決済）のエラーだけ。KOMOJU は 12/7 銀行振込の不具合（10:10〜14:40）と 12/9 00:00〜07:00 の au PAY メンテだけで、PayPay・カードの記載なし。JCB の停止予定表・セゾンのメンテ表に、12/9 夜〜12/10 朝の本人認証・カード利用の停止はなし。時間が近いのは d払いのメンテ（12/9 22:00〜12/10 08:30）だが、対象は d払いのレシートメールと本人確認で、カードの3Dセキュアではない。X（Yahoo!リアルタイム検索で「カード決済 障害」「3Dセキュア エラー」「クレカ 通らない」「Shopify 決済」など）にも、この時間帯の不具合報告のかたまりはなかった（個別の投稿のみ。12/7 午後に店頭のカード端末の「通信障害」の投稿が数件あるが、別の日・店頭）。
+未確認: 楽天カード・三井住友カードの公式お知らせ（403 で開けず）、status.stripe.com 本体、ダウンディテクター（開けず）。
+
+【B 3Dセキュア・失敗の確認方法】
+「夜だけカードが通らない」という日本の Shopify 店の報告は見つからなかった。一般論: 日本は 2025年3月末から EMV 3Dセキュアが原則必須。Adyen（2025-06-02）の集計で、義務化後の成功率は1回あたり −1.6ポイント・注文単位 −0.8ポイント、失敗の内訳は 3DS 未設定のカード 約3%・カード会社の不正判定 4%超。楽天カードは固定パスワードを 2027年2月から廃止（切替期限 2027-01-31・2026-10-29 発表＝今回の時期ではない）。
+確認場所（Shopify ヘルプ）: 管理画面「注文 → チェックアウト離脱（Abandoned checkouts）」→ 各チェックアウトの「タイムライン」の支払いイベントを開き Message を見る（Card was declined／The customer failed 3D Secure authentication／There was an issue processing your payment など）。不正判定で止めた分は同じ画面の「Blocked」ビュー（Blocked due to high risk of fraud）。10分以上未完了で載る・ボット扱いの試行は載らない・3か月で消える。カード会社の認証システム側の不調時は 3DS なしでオーソリに回ることがある、とも書かれている。
+
+【C Meta 広告 12/7〜12/10】
+外部監視では 12/5〜10 に広告配信・レポートの障害なし（12/1〜2 の障害は Meta Admin Center で広告と別。広告配信の確認済み障害は 9/22 が最後）。運用者向けまとめ（admakeai・12/7 付）でも 11/3〜12/7 の広告の確認済み障害は 0件、Reddit の苦情件数は 12/3 101 → 12/6 44 と減少。12/7 以降に「CPM とクリック率が同時に下がった」という報告、Andromeda などの 12月の変更の発表は見つからなかった。X に 12/10 10:51「アルゴリズムが変わった気がする（1つのクリエイティブに寄らなくなった）」という運用者個人の投稿が1件。一般論として「安い枠が増えると CPM とクリック率が一緒に下がる」という解説はある（2026-11-14 のブログ・年単位の話）。
+未確認: metastatus.com 本体（中身が読めず）、Reddit（検索不可）。
+
+【D 時間別レポートの遅れ】
+Meta の文書は「Insights は15分ごとに更新・28日で確定・高負荷時は API を絞ることがある」とだけ書き、時間別の遅れの数字はない。「11/27〜30 は当日の Ads Manager が数時間遅れ、売上の 1/5〜1/4 しか出なかった」というブログの記載（admakeai 12/7・出どころは運用者の投稿で未検証）はあるが、12/7〜10 に悪化したという報告は見つからなかった。Supermetrics・Funnel のステータスにも 12/1〜10 の Facebook Ads の障害なし。
+
+【まとめ（1行ずつ）】
+A: 見つからなかった（広い障害・メンテの形跡なし。楽天カード・三井住友カードの公式ページだけ未確認）
+B: 現象を説明する話題は見つからなかった。失敗の試行があったかは「チェックアウト離脱」のタイムラインと Blocked ビューで確かめられる
+C: 見つからなかった（確認済みの障害・変更の発表なし）
+D: 見つからなかった（ブラックフライデー週末の遅れの記載のみ・未検証）
+
+【推測（事実と分けて）】
+現象1 は、外側の広い障害より「その時間にカードで払おうとした人が少なかった」か「一部のカードだけ通らなかった」のどちらかで、22:16〜07:24 のチェックアウト離脱にカードの失敗イベントがあるかどうかで分けられる。現象2 の CPM の下がりは Amazon のセール終了（12/7）と時期が重なるが、関係を示す資料は無い。クリック率の下がりを説明する外の資料も無い。
+
+【URL 一覧】
+A
+- https://www.shopifystatus.com/api/v2/summary.json （Shopify 公式・12/10 13:07 JST 更新・全機能正常）
+- https://uptimerobot.com/is-it-down/shopify/ （直近7日 0件・最後は 11/23 17:54 UTC のチェックアウト）
+- https://statusgator.com/services/shopify （12月の障害なし・利用者報告は 12/9 レバノン2件）
+- https://uptimerobot.com/is-it-down/stripe/ ／ https://statusgator.com/services/stripe （12/8 05:24 UTC〜約4時間 PromptPay のみ）
+- https://status.komoju.com/ （12/7 銀行振込・12/9 00:00〜07:00 au PAY メンテ・12/15〜18 も au PAY）
+- https://www.jcb.co.jp/jcb_mente/mente_service.html （JCB 停止予定・J/Secure の記載なし）
+- https://www.saisoncard.co.jp/customer-support/maintenance/ （セゾン・12/9〜10 なし）
+- https://service.smt.docomo.ne.jp/keitai_payment/info/info_20261203_1.html （d払いメンテ 12/9 22:00〜12/10 08:30）
+- https://www.cardnet.co.jp/non-login/news/ （12/10 Tap on Mobile 障害発生/回復報＝店頭向け・時刻は要ログイン）
+- https://www.rakuten-card.co.jp/info/rules/maintenance/ ／ https://www.smbc-card.com/memfs/info/info_maintenance.jsp （どちらも 403 で開けず）
+- https://search.yahoo.co.jp/realtime/search?ei=UTF-8&p=%E3%82%AB%E3%83%BC%E3%83%89%E6%B1%BA%E6%B8%88+%E9%9A%9C%E5%AE%B3&rkf=1 （X の検索・ほかの語も同じ形で確認）
+B
+- https://help.shopify.com/en/manual/checkout-settings/troubleshooting-checkout-payments （失敗した決済の見方・3DS 失敗・Blocked ビュー）
+- https://help.shopify.com/en/manual/promoting-marketing/create-marketing/abandoned-checkouts （10分・ボット除外・3か月）
+- https://help.shopify.com/ja/manual/payments/troubleshooting
+- https://www.adyen.com/knowledge-hub/post-3ds-mandate-in-japan （2025-06-02）
+- https://www.forter.com/blog/japan-3ds-mandate-one-year-in/ （3DS 取引の完了率 約75%・検索の抜粋で確認）
+- https://stripe.com/resources/more/3d-secure-authentication-fail-causes-japan （2025-01-14 更新）
+- https://www.rakuten-card.co.jp/info/news/20261029/ ／ https://www.itmedia.co.jp/news/article/2610/29/2000002729/ （楽天カード固定パスワード廃止）
+- https://changelog.shopify.com/ （11/16 ボット検知の改善・12/4 Apple Pay・日本の 3DS の記載なし）
+- https://community.shopify.com/t/700522 （2026-10 英国の店・不正判定ルールで決済が止まった例・参考）
+C
+- https://uptimerobot.com/is-it-down/meta/ （12/5〜10 なし・12/1 20:45 UTC Admin Center）
+- https://statusgator.com/services/meta ／ https://statusgator.com/services/meta/ads-delivery ／ https://statusgator.com/services/meta/ads-management-and-reporting （公式の障害なし・利用者報告は 12/9〜10 にログイン関係が約10件）
+- https://admakeai.com/blog/meta-ads-updates-december-2026 （2026-12-07・第三者のブログ）
+- https://admakeai.com/blog/meta-ads-updates-november-2026
+- https://mojodojo.io/blog/meta-ads-cpm-down-ctr-down-cpc-flat （2026-11-14）
+- https://www.jonloomer.com/blog/ （配信の不具合の記事なし）
+- https://search.yahoo.co.jp/realtime/search?ei=UTF-8&p=Meta%E5%BA%83%E5%91%8A&rkf=1
+- https://metastatus.com/ （中身が読めず）
+D
+- https://developers.facebook.com/docs/marketing-api/insights/best-practices/ （15分ごと・28日）
+- https://status.supermetrics.com/ （12/1〜10 Facebook Ads の障害なし）
+- https://status.funnel.io/ （11/26〜12/10 障害なし）
+- https://weltpixel.com/blogs/news/black-friday-reporting-delays-which-ad-numbers-to-trust-hour-by-hour （Meta は鮮度の数字を公表していない、という解説）
