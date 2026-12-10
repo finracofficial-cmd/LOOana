@@ -1,0 +1,102 @@
+外の知見（改善策）の調べ（12/10・調査用の別エージェントの報告そのまま。LOOTY のデータではない）
+
+Web 検索と閲覧だけで調べました。店名・社名は検索語に入れていません。Shopify・Meta のデータには触れていません。
+開けなかったもの: Meta 公式ヘルプ（学習期間のページは本文が取れず）・Search Engine Land（403）・newsletter.northbeam.io（つながらず）。Meta の 10/21 の記事は ppc.land 経由の二次情報です。
+
+## 1. 配信の仕組みと構成
+- 【事実・Meta 公式】Andromeda（候補を選ぶ段）は 2026/10/28 の技術記事で「対象の全広告を採点」する形に更新。GEM（順位づけ）は 2025/11 公表。どちらも「新しい広告をどう扱うか」は書いていない。
+- 【事実・Meta 公式（2026/10/21）】週50件に届かない広告セットは 1購入が約28%高い（対象・期間は非公開）。広告セット数の上限 ＝ 週予算 ÷（1購入の費用 × 50）。編集はまとめて1回にし、あとは触らず A/B テストで測る、と勧めている。
+- 【計算・仮定つき】1購入を約3,000円と置くと（クリック100円・買う割合3〜4%から）、週126万円で広告セットは8つまで。日予算 8,000円は週 約19件で、50件には約21,000円/日が要る。
+- 【事実】2026/8/26 に広告セットごとの「クリエイティブの多様性」（低・中・高）の列が追加。Meta 自身が「開発中」と表示。
+- 【意見】「まとめる」が多数派（Jon Loomer: 1キャンペーン1広告セットが出発点。ただし固定の決まりではない）。CBO と ABO を比べた実測は見つからず。「似た広告は1つに束ねられる・60%が線」は Meta 非公表の推測。
+- 【事実・反対側】Haus の実測（640件・2025/7・年14億円級の大きな広告主）では、Advantage+ より手動が勝った会社が 58%。
+
+## 2. 広告の疲れ・新しい動画
+- 【事実】既存の広告セットに足した広告に配信が回らないのは、実績のある広告に寄せる通常の動き（Loomer の例では 99.9% が1本）。Meta の公式な説明は見つからず。
+- 【事実】対処の機能が2つある。
+  - クリエイティブテスト: 新規の広告 2〜5本（日本の解説では 2〜7本）に予算の一定割合を均等に配る。Meta の推奨は2割まで。既存の広告は対象外（複製が要る）。
+  - プッシュ配信: 配信の出ない既存の広告に予算の一部を最大7日。2026年春から一部アカウント。
+- 【意見】Loomer は「別キャンペーンに分けず、同じ広告セットの中でテスト機能」。分ける派（RocketShip・Segwise）は「別の広告セットで1日2〜3件買われる予算・2日目に判断」。
+- 【裏づけなし】入れ替えの頻度（週1など）、フック違いと新コンセプトの比較。Loomer は「数か月同じ広告でよい」。
+- 【事実・検索の要約のみ】動画と静止画: 74社の集計（MHI・2026/10）でクリック率は動画 1.98% ↔ 静止画 1.38%、1購入の費用はほぼ同じ。
+
+## 3. 買う割合・客単価
+- 【事実・日本】よく使う決済手段が無いと男性 63.6%・女性 60.4% が離脱（SBペイメントサービス・2025/5〜6・2,455人。クレカ 59.4%・PayPay 32.0%）。
+- 【事実・日本】カゴ落ち率 平均 62.9%。カゴ落ちメールは開封 42.6%・クリック 9.6%・購入 2.3%（イー・エージェンシー・延べ4,374サイト・2025年・自社ツールの利用店）。
+- 【事実・海外】離脱の理由: 追加費用 40%・配送が遅い 20%・カードを預ける不安 19%・決済手段 9%（Baymard・米国）。お届け日の表示で購入 +12〜13%（Loop・Narvar＝売り手の事例）。
+- 【弱い】レビュー0→5件で +270%（二次引用）、5件で 1.2倍（NaviPlus・2017）。LINE のカゴ落ち配信はメールとの比較なし。まとめ買い・購入後のおすすめは売り手の数字だけ（客単価 +7.5〜9.7%）。日本の単品 EC の A/B は見つからず。
+
+## 4. Meta 以外
+- 【事実】LINE広告は 2026/10/26 に終了し「LINEヤフー広告 ディスプレイ広告」に統合。小物 EC・中高年男性の実績は見つからず。
+- 【事実】TikTok Shop 日本（公式・2026/7/28）: 利用者の約6割が35歳以上。GMV の7割超がコンテンツ経由で、その約6割がライブ。Kalodata 推計（12/5）: 週 50.08億円・2万819店・平均 3,194円・車とバイクは動画中心。出店は国内法人が条件との解説あり（未確認）。
+- 【事実】YouTube は管理画面の 3.4倍の実効果、デマンドジェネレーションは従来型より +7〜27%（Haus・190件・2025/3）。Google の推奨は日予算が目標 CPA の 10〜20倍・1グループ 日100ドル以上。
+- 【二次引用】P-MAX の売上÷広告費 2.57 ↔ 検索 5.17（Triple Whale・2025）。
+- 楽天・Amazon: 男性がよく使うモールは Amazon 66.0%・楽天 56.7%（上の SB 調査）。無在庫・海外直送の可否は公式規約を確認できず（未確認）。
+
+## 5. 年末年始
+- 日本の新しいデータは見つからず。
+- 米国では「Q5（12月末〜1月）」に予算を移す動き（Marketing Brew・2026/10）。
+- 2026年は Facebook の CPM が前年比 Q3 +40%（Gupta）。一方 Meta の広告単価は APAC +1%（WARC・12/4）。
+- Northbeam は 2026/1 から CPM +10〜20%・買う割合の低下を報告。「1月は安い」は保証されない。
+
+## すぐ試せて裏づけが比較的強いもの
+1. 新しい動画は「クリエイティブテスト」か「プッシュ配信」で既存の広告セットに入れる（(b) への直接の手段。機能の存在は確か、効果の集計はなし）
+2. 8,000円/日の広告セットの数を減らし、編集をまとめる（Meta 公式の 28%）
+3. 決済手段を商品ページに出す（日本の調査）
+4. お届け日の目安を出す（海外の A/B・売り手発）
+5. カゴ落ちメール（日本の実数。対象者が少ない店では小さい）
+
+## 裏づけが弱い・この規模には合わなそうなもの
+- 全商品を1キャンペーンにまとめる（実測なし。新商品が埋もれる恐れ）
+- フック違いの量産・週次の入れ替え
+- 「束ねられる・60%」など内部仕様の話
+- YouTube・P-MAX（必要な予算が大きく、効果が遅れて出るので日70件では測りにくい）
+- LINE（統合直後・事例なし）
+- TikTok Shop（ライブと紹介者が中心・出店条件は未確認）
+- 「1月は必ず安い」
+
+## URL 一覧
+Meta の仕組み・構成
+- https://engineering.fb.com/2026/10/28/ml-applications/meta-andromeda-next-gen-ads-retrieval-gpu-co-design/ （2026/10/28）
+- https://engineering.fb.com/2025/11/10/ml-applications/metas-generative-ads-model-gem-the-central-brain-accelerating-ads-recommen （2025/11/10・検索結果のみ）
+- https://ppc.land/meta-says-ad-sets-under-50-weekly-conversions-cost-28-more-per-purchase/ （2026/10/25）
+- https://commonthreadco.com/blogs/coachs-corner/metas-new-creative-diversity-score-is-live-in-ads-manager-what-ecommerce-brands-must-act-on-now （2026/9/9）
+- https://www.adexchanger.com/data-driven-thinking/what-metas-andromeda-update-actually-changes-and-what-it-doesnt/ （2026/1/28・意見）
+- https://www.jonloomer.com/meta-ads-master-brief/ （検索結果のみ）
+- https://haus.io/blog/the-meta-report-lessons-from-640-haus-incrementality-experiments （2025/7/28）
+- https://www.commercepick.com/?p=93162 （2026/5/20・企業PR・裏づけなし）
+
+広告の疲れ・新しい広告
+- https://www.jonloomer.com/one-ad-gets-all-the-budget/ （2025/11/24・2026/4/4 更新）
+- https://www.jonloomer.com/meta-creative-testing/ （2025/10/13・2026/1/3 更新）
+- https://www.jonloomer.com/push-delivery-to-this-ad/ （2026/3/26）
+- https://pubcast.jonloomer.com/stack-creative-diversity-in-phases/ （2026/1/20）
+- https://www.jonloomer.com/creative-fatigue-meta-ads/ （2025/9/15）
+- https://www.kwm.co.jp/blog/meta-ad-creative-testing/ （日本語・3機能の仕様）
+- https://www.rocketshiphq.com/50-conversions-per-week-meta-learning-phase/ （2026/9/22）
+- https://segwise.ai/blog/where-to-test-new-creatives-meta-ads （2026/6/10）
+- https://segwise.ai/blog/static-video-ratio-meta-ads （2026/3/23）
+- https://mhigrowthengine.com/blog/meta-ads-video-vs-image-benchmarks-2026/ （検索結果のみ）
+
+買う割合・客単価
+- https://netshop.impress.co.jp/node/14387 （SBペイメントサービス・2025/7 公表）
+- https://netshop.impress.co.jp/n/2026/02/27/15656 （イー・エージェンシー・2026/2/27）
+- https://baymard.com/lists/cart-abandonment-rate
+- https://www.loopreturns.com/case-studies/case-study-maude/ （検索結果のみ）
+- https://corp.narvar.com/blog/how-harry-rosen-drove-13-conversion-lift-with-intelligent-estimated-delivery-dates （検索結果のみ）
+- https://netshop.impress.co.jp/n/2026/03/17/15761 （レビュー・二次引用）
+- https://webtan.impress.co.jp/u/2018/05/16/29248 （NaviPlus・2018）
+
+Meta 以外
+- https://www.lycbiz.com/jp/news/line-ads/20261026/ （LINE広告の終了）
+- https://newsroom.tiktok.com/tiktok-shop-japan-1st-year-anniversary?lang=ja-JP （2026/7/28）
+- https://www.gamebusiness.jp/article/2026/12/05/29009.html （Kalodata・2026/12/5）
+- https://stock-sun.com/column/how-to-access-tiktokshop/ （出店条件・未確認）
+- https://haus.io/blog/do-youtube-ads-perform-lessons-from-190-incrementality-tests （2025/3/6）
+- https://support.google.com/google-ads/answer/14718973 （デマンドジェネレーションの予算・検索結果のみ）
+
+年末年始・相場
+- https://marketingbrew.com/stories/media-buyers-navigating-higher-ad-prices-on-meta （2026/10/8）
+- https://www.medianews4u.com/meta-ad-costs-rise-unevenly-across-markets-as-performance-campaigns-face-greater-inflation-warc-media/ （2026/12/4）
+- https://themediabuyer.northbeam.io/p/h1-2026-meta-cvrs-are-tanking-as-cacs-skyrocket （2026/8/6）
+- https://www.jonloomer.com/qvt/holiday-competition-and-cpm/ （検索結果のみ）
