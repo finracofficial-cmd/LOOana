@@ -1,0 +1,116 @@
+店の外の理由（市場・セール・天気など）の調べ（12/10・調査用の別エージェントの報告そのまま。LOOTY のデータではない）
+
+## 店の外の理由の調べ（2026-12-10 時点・Web のみ）
+
+**結論**: 12/9〜10 の注文の少なさを、数字の裏づけつきで説明できる店の外の理由は見つかりませんでした。時期が重なるものは3つあります（楽天スーパーSALE の最終盤、天気の急変、ブラックフライデー明けの週）。どれも因果は言えません。
+
+### 1. セール（12/7〜12/10 に重なるもの）
+| セール | 期間 | 12/7〜10 |
+|---|---|---|
+| 楽天スーパーSALE | 12/4 20:00〜12/11 01:59 | 全日。12/10 は「5と0のつく日」で実質の最終日 |
+| Amazon ブラックフライデー | 11/27〜12/7 23:59 | 12/7 まで |
+| 超メルカリ市 | 11/26〜12/15 | 全日 |
+| PayPay の超PayPay祭（全体） | 11/20〜12/27 | 全日 |
+
+- 楽天の公式ページに「ラスト◯時間」のような最終日の企画は見当たりませんでした。
+- Amazon は 12/8 以降の大型セールが未発表です（2025年は 12/16〜25）。
+- Yahoo!ショッピングの本開催は 12/18〜20 です（12/7 発表）。
+- Qoo10 メガ割は 12/2 に、ZOZOWEEK は 11/8 に終了しています（どちらも検索の要約のみ）。
+- 楽天大感謝祭の 2026年の日程は確認できませんでした。
+
+### 2. ボーナス
+- 国家公務員は 12/10 に支給され、平均 約78万3,600円、前年比 約+5% です（12/10 の各社報道、要約のみ）。
+- 民間の見通しは一人当たり +3.0〜+5.0% です（11月の各研究所、要約のみ）。
+- 「ボーナス前は買い控え」「12月第2週は谷」を日本の日別データで示した資料は見つかりませんでした。
+- 過去の年の例（2018年・自社EC 約2,400店）: 12/1 から伸び、山は 12/16 前後の週末でした。第2週の記述はありません。
+
+### 3. 消費の動き
+- 家計調査 10月分（12/8 公表）: 実質 −1.4% で 11か月連続の減少、名目は +1.3% です。
+- 消費者態度指数 11月: 34.5（−0.5）で 3か月連続の低下です。
+- 景気ウォッチャー 11月: 現状 45.7（−0.4）で 2か月連続の低下、判断は「持ち直しの動きがこのところ緩やか」です。
+- Shopify の 11/27〜30: 日本の事業者から買った人は前年比 +34% でした。
+- 12月に入ってからの日本の EC の売上の速報や、「年末商戦が弱い／強い」という報道は見つかりませんでした。
+
+### 4. Meta 広告
+- 2026年12月の日本の数字は見つかりませんでした。
+- 過去の年の例（米国・2025年・消費財、BiddyCo）: 12/8〜14 は CPM が 10月比 +6% まで下がる一方、購入率 −13%、1購入の費用 +39%、ROAS −27% で「シーズンで最も効率の悪い週」でした。12/1〜7 は CPM +27%、1購入の費用 −8% でした。
+- つまり「CPM は下がるが購入率も下がる」形は米国の1社の集計にはあります。日本で同じかは未確認です。
+- Gupta Media（2025年）: CPM は 12月第1週 $12.48 → 12/15 の週 $9.63 → 12/29 の週 $4.93 でした。
+
+### 5. 天気
+- 12/1〜8 は記録的な暖かさでした。関東甲信は 12/8 までの5日間が平年 +5.2℃、東京は 12/8 に最高 21.9℃、大阪と福岡は 12/7 の最低気温が 12月の1位です。
+- 12/9 は関東で冷たい雨になり、東京の最高は 12℃ の予想でした（前日より約10℃低い）。
+- 12/10 は関東で今季一番の寒さ（東京の正午 8.5℃）で、午後から雨です。西日本は暖かめです（福岡 16.7℃）。
+- 12/14 から強い寒気の予想です。
+- 車用品の売れ方との関係を示すデータはありません。
+
+### 6. その他
+- 12/7〜10 に震度4以上の地震はありません（最大震度2。気象庁の一覧は新しい側だけ読みました）。
+- 通信4社、Instagram、Shopify の障害の報告は 12/8〜10 には見つかりませんでした。Instagram は 12/4 に障害の報告があります（要約のみ）。
+- 12/9 に北朝鮮のミサイル発射の報道がありました（Jアラートは確認できず）。
+- 食料品の消費税 1% の法案は 2027年4月からで、食料品だけが対象です。
+
+### まとめ
+**根拠つきで言えそうなもの**: ありません。背景としては、消費の指標が弱いこと（実質消費 11か月連続減、態度指数 3か月連続低下）だけが言えます。
+
+**時期は重なるが因果は言えないもの**
+- 楽天スーパーSALE の最終盤と 12/10 の「5と0のつく日」。
+- 12/8 までの記録的な暖かさから、12/9〜10 の関東の冷たい雨と急な寒さへの変化。
+- ブラックフライデー明けの週（米国の 2025年の集計では最も効率の悪い週）。
+- 12/10 の公務員のボーナス支給日。
+
+**見つからなかったもの**
+- 日本の「12月第2週の谷」やボーナス前の買い控えを示す日別データ。
+- 2026年12月の日本の EC の売上の速報。
+- 2026年12月の Meta の CPM の実績。
+- 12/9〜10 の障害や災害。
+
+### URL
+1. セール
+- https://netshop.impress.co.jp/n/2026/12/04/17142 （楽天、12/4）
+- https://dengekionline.com/article/202612/96079 （楽天、12/3 更新）
+- https://event.rakuten.co.jp/campaign/supersale/ （楽天公式）
+- https://ecnomikata.com/ecnews/52226/ （Amazon ブラックフライデー、11/27）
+- https://appllio.com/amazon-best-sale-information （Amazon、12/1 更新）
+- https://www.lycorp.co.jp/ja/news/release/021038/ （Yahoo!ショッピング、12/7）
+- https://ecnomikata.com/ecnews/52228/ （メルカリ、11/19 発表）
+- https://ecnomikata.com/ecnews/52215/ （Qoo10）
+- https://www.pricey.jp/web/articles/2090 （ZOZO）
+
+2. ボーナス
+- https://www.nikkei.com/article/DGXZQOUA095G00Z01C26A2000000/
+- https://limo.media/articles/-/152014
+- https://www.murc.jp/wp-content/uploads/2026/11/news_release_261109_01.pdf
+- https://www.dlri.co.jp/report/macro/672476.html
+- https://www.future-shop.jp/magazine/2018_sale_final_result （2018年の例）
+
+3. 消費
+- https://www.stat.go.jp/data/kakei/sokuhou/tsuki/pdf/fies_mr.pdf
+- https://www.esri.cao.go.jp/jp/stat/shouhi/honbun.pdf
+- https://www5.cao.go.jp/keizai3/2026/1208watcher/bassui.html
+- https://senken.co.jp/posts/shopify-261207
+- https://www.dir.co.jp/report/research/economics/japan/20261203_026230.html
+- https://ecnomikata.com/ecnews/52154/
+- https://www.fashionsnap.com/article/2026-12-07/monthly-achievement-26-11/
+
+4. Meta
+- https://www.biddyco.com/blog-posts/meta-ads-black-friday-cpm
+- https://www.guptamedia.com/insights/q5-marketing-holiday-advertising
+- https://www.guptamedia.com/social-media-ads-cost
+- https://www.medianews4u.com/meta-ad-costs-rise-unevenly-across-markets-as-performance-campaigns-face-greater-inflation-warc-media/ （12/4）
+
+5. 天気
+- https://tenki.jp/forecaster/gureweather/2026/12/09/41586.html
+- https://tenki.jp/forecaster/gureweather/2026/12/09/41590.html
+- https://tenki.jp/forecaster/gureweather/2026/12/10/41601.html
+- https://weathernews.jp/news/202612/100201/
+- https://weathernews.jp/news/202612/070161/
+- https://weathernews.jp/news/202612/070061/
+
+6. その他
+- https://www.jma.go.jp/bosai/quake/data/list.json
+- https://gigazine.net/news/20261209-headline/
+- https://gvwire.com/2026/12/04/instagram-down-for-thousands-downdetector-reports/
+- https://taxlabor.com/shouhizei-genzei-2026-takaichi-itsu/
+
+開けなかったページ（403）: w2solution の EC 季節性調査、Triple Whale の BFCM 2026、AdScale、minkabu のオートバックス月次、oricon の Qoo10。
