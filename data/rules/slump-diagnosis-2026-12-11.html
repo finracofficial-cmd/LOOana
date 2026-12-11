@@ -1,0 +1,181 @@
+<title>不調の原因と打ち手</title>
+<meta name="claude:search" content="ネットショップの利益が落ちた理由を、本当に起きている原因・理由がまだ分からない異変・偶然のぶれの3つに分けてまとめた振り返りのページ。違うと確かめたもの、打ち手の順番、やらないこと、これから分かる日付を1枚で見られる。2026年12月11日時点の診断メモ。">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600;800&family=Noto+Sans+JP:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* LAYOUT 上の帯に結論と利益の流れ、その下に「本当・未確認・偶然」の3列、表、打ち手、日付 */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#070f26);--band:light-dark(#0b1f4b,#0d1a3d);--bandink:#ffffff;--ink:light-dark(#10223a,#e6ecf7);--mute:light-dark(#516079,#9fb0cc);--line:light-dark(#d6dde9,#243457);--panel:light-dark(#f4f6fa,#0e1b3a);--hot:#e0115f;--ok:light-dark(#0b7a53,#3fcf95);--warn:light-dark(#b45309,#f2a54a);--blue:light-dark(#1f4fb8,#8fb2ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+.num{font-family:"Red Hat Display","Noto Sans JP",sans-serif;font-variant-numeric:tabular-nums}
+.band{padding-block:clamp(28px,4vw,52px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+.top{background:var(--band);color:var(--bandink);margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + clamp(28px,4vw,52px))}
+.date{font:600 13px "Red Hat Display","Noto Sans JP",sans-serif;letter-spacing:.06em;color:#b9c6e2;margin:0 0 8px}
+h1{font:800 clamp(30px,4.4vw,44px)/1.15 "Noto Sans JP",sans-serif;letter-spacing:-.02em;margin:0 0 12px;text-wrap:balance}
+.lede{font-size:17px;max-width:64ch;margin:0;color:#d7e0f2}
+.lede b{color:#fff;background:var(--hot);padding:0 6px;border-radius:3px}
+.trail{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:26px}
+.stop{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);border-radius:10px;padding:12px 14px}
+.stop small{display:block;font-size:13px;color:#b9c6e2}
+.stop .num{display:block;font-size:clamp(24px,3.2vw,34px);font-weight:800;line-height:1.15}
+.stop span{display:block;font-size:13px;color:#d7e0f2;margin-top:4px}
+.stop.now{background:#fff;color:#0b1f4b;border-color:#fff}.stop.now small,.stop.now span{color:#516079}.stop.now .num{color:var(--hot)}
+h2{font:800 clamp(22px,2.6vw,28px)/1.3 "Noto Sans JP",sans-serif;letter-spacing:-.01em;margin:0 0 6px;text-wrap:balance}
+.sub{color:var(--mute);margin:0 0 20px;max-width:70ch}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.col{border-top:5px solid;padding-top:12px}
+.col.real{border-color:var(--hot)}.col.open{border-color:var(--warn)}.col.luck{border-color:var(--mute)}
+.col h3{margin:0 0 2px;font-size:19px}
+.col .kind{font-size:13px;color:var(--mute);margin:0 0 12px}
+.item{padding:12px 0;border-top:1px solid var(--line)}
+.item b{display:block;font-size:16px}
+.item p{margin:4px 0 0;font-size:14.5px}
+.item .num{font-weight:800}
+.alt{background:var(--panel)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{font-size:13px;color:var(--mute);font-weight:600}
+td.k{font:800 15px "Red Hat Display","Noto Sans JP",sans-serif;white-space:nowrap}
+td.n{font-family:"Red Hat Display","Noto Sans JP",sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.cur td{background:color-mix(in srgb,var(--hot) 8%,var(--bg))}
+.ifs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:18px}
+.ifs div{border:1px solid var(--line);border-radius:10px;padding:12px 14px;background:var(--bg)}
+.ifs small{display:block;font-size:13px;color:var(--mute)}
+.ifs .num{display:block;font-size:24px;font-weight:800;line-height:1.3}
+.ruled{display:grid;grid-template-columns:repeat(auto-fit,minmax(17em,1fr));gap:10px}
+.ruled div{border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.ruled b{display:block;margin-bottom:2px}
+.ruled span{font-size:14px;color:var(--mute)}
+.rank{font:800 22px "Red Hat Display",sans-serif;color:var(--hot)}
+.cal{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:12px}
+.cal div{border-top:3px solid var(--band);padding-top:8px;font-size:14px}
+.cal b{display:block;font:800 18px "Red Hat Display","Noto Sans JP",sans-serif}
+.ask{margin:0;padding-left:1.2em}
+.ask li{margin-bottom:6px}
+.note{font-size:13px;color:var(--mute);margin-top:14px}
+@media(max-width:900px){.three{grid-template-columns:minmax(0,1fr)}.trail{grid-template-columns:repeat(2,minmax(0,1fr))}.ifs{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}}
+</style>
+
+<section class="band top"><div class="wrap">
+  <p class="date">2026-12-11 17時時点の診断</p>
+  <h1>不調の原因と打ち手</h1>
+  <p class="lede">全部が偶然ではありません。<b>本当に起きている原因が3つ</b>、理由がまだ分からない異変が3つ、偶然のぶれが1つです。打ち手は「当たりの新商品を増やす」と「主力に新しい動画」の2つに絞れます。</p>
+  <div class="trail" aria-label="1日あたりの利益の流れ">
+    <div class="stop"><small>7月後半</small><span class="num">40.3万円</span><span>2万円/日以上の商品が7本</span></div>
+    <div class="stop"><small>11月前半</small><span class="num">10.2万円</span><span>同 1本</span></div>
+    <div class="stop"><small>11/27〜12/07</small><span class="num">8.1万円</span><span>セールで購入率が高かった</span></div>
+    <div class="stop now"><small>12/08〜12/10</small><span class="num">5.2万円</span><span>同 0本</span></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>偶然か、本当か</h2>
+  <p class="sub">毎日の上下に理由を探すと堂々巡りになります。見るべきものを3つに分けます。</p>
+  <div class="three">
+    <div class="col real">
+      <h3>本当に起きている</h3>
+      <p class="kind">数字で確かめた原因</p>
+      <div class="item"><b>1. お客さん1人を呼ぶ値段が高い</b><p><span class="num">72円</span>（7月）→ <span class="num">81円</span>（11月前半）→ <span class="num">101円</span>（今）。上がった分の約8割は「広告を見て押す人が減った」こと、約2割は広告を見せる値段（相場）です。</p></div>
+      <div class="item"><b>2. 大きく儲かる商品がない</b><p>1日2万円以上もうかる商品が、夏は7本、今は0本。主力4本はどれも9月までに出した商品で、10月以降に新しい主力が育っていません。</p></div>
+      <div class="item"><b>3. セール中の高い購入率が終わった</b><p>広告から来た人の購入率は <span class="num">2.87%</span> → <span class="num">3.22%</span>（11/27〜12/07）→ <span class="num">2.90%</span>。冷えたのではなく、上乗せが消えて11月中旬に戻りました。1 を隠していた分がなくなった形です。</p></div>
+    </div>
+    <div class="col open">
+      <h3>理由がまだ分からない</h3>
+      <p class="kind">偶然では起きにくいが、原因は未確認</p>
+      <div class="item"><b>夜の注文が少ない</b><p>22時〜朝8時の注文が2晩続けて <span class="num">13件・9件</span>（ふだん 15〜36件）。夜だけカートに入れる人が減り、14本中10本の広告で同時に起きています。</p></div>
+      <div class="item"><b>検索・直接から来た人の注文が止まった</b><p>ふだん1日 <span class="num">6.4件</span> が、12/10 は1件、12/11 は17時台まで0件。ページは正常でした。</p></div>
+      <div class="item"><b>予算を上げた4本に落ち込みが集まった</b><p>伸縮ガラスクリーナー（主・sabu）、ナノガラス脱毛パッド２、4-in-1マルチクリーナーで1日 <span class="num">−2.7万円</span>。良かった直後に上げたので、ふだんに戻っただけの分と分けられません。予算はもう下げてあります。</p></div>
+    </div>
+    <div class="col luck">
+      <h3>偶然のぶれ</h3>
+      <p class="kind">理由を探しても出てこないもの</p>
+      <div class="item"><b>1日ごとの上下</b><p>1日の注文は約70件なので、偶然だけで <span class="num">±12%</span> 動きます。利益はその約3倍（<span class="num">±35%</span>）揺れます。</p></div>
+      <div class="item"><b>どの広告が良いか悪いかの入れ替わり</b><p>商品1つは1日 5〜10件。±30〜45% ぶれるので、1日単位の勝ち負けに意味はありません。</p></div>
+      <div class="item"><b>朝だけ・昼だけ悪い</b><p>悪い時間帯は次の時間や次の日に続きませんでした。日中の数字で予算は動かしません。</p></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+  <h2>利益はこの式で決まる</h2>
+  <p class="sub">利益 ＝（来た1人から残る粗利 − 1人呼ぶ値段）× 呼んだ人数。残る粗利は夏と同じで、落ちたのは「呼ぶ値段」と「人数」です。</p>
+  <div class="scroll"><table>
+    <thead><tr><th>時期</th><th>来た1人から残る粗利</th><th>1人呼ぶ値段</th><th>1人あたりの儲け</th><th>呼んだ人数/日</th><th>利益/日</th></tr></thead>
+    <tbody>
+      <tr><td class="k">7月後半</td><td class="n">128円</td><td class="n">74円</td><td class="n">54円</td><td class="n">約7,350人</td><td class="n">40.3万円</td></tr>
+      <tr><td class="k">11月前半</td><td class="n">124円</td><td class="n">81円</td><td class="n">43円</td><td class="n">約2,400人</td><td class="n">10.2万円</td></tr>
+      <tr><td class="k">11/26〜12/06</td><td class="n">143円</td><td class="n">99円</td><td class="n">44円</td><td class="n">約1,930人</td><td class="n">8.5万円</td></tr>
+      <tr class="cur"><td class="k">12/07〜12/09</td><td class="n">134円</td><td class="n">102円</td><td class="n">32円</td><td class="n">約1,830人</td><td class="n">5.9万円</td></tr>
+    </tbody>
+  </table></div>
+  <div class="ifs">
+    <div><small>呼ぶ値段が 81円に戻ったら</small><span class="num">約10.4万円/日</span>今の買われ方のままで</div>
+    <div><small>購入率がセール中に戻ったら</small><span class="num">約6.9万円/日</span>呼ぶ値段は今のままで</div>
+    <div><small>当たりの新商品が1本出たら</small><span class="num">+1.7〜2.9万円/日</span>最初の1〜2週の実績</div>
+  </div>
+  <p class="note">3つの金額は計算上の目安です。今（12/08〜12/10）の利益は1日 約5.2万円。</p>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>違うと確かめたもの</h2>
+  <p class="sub">原因として疑い、データで外したものです。同じところを二度調べないための一覧です。</p>
+  <div class="ruled">
+    <div><b>動画や配信先が急に悪くなった</b><span>同じ広告どうしで、見せる値段 ×0.99、押す割合 ×0.95。12/08 の前後でほぼ同じ。</span></div>
+    <div><b>届く相手が変わった</b><span>年代・性別・配置の割合は同じ（買う見込みへの影響 ×0.95〜1.02）。</span></div>
+    <div><b>同じ人に見せすぎている</b><span>7日で1人あたり 1.1〜1.7回。外の目安（2〜3回）の半分ほど。</span></div>
+    <div><b>特定の広告が1本壊れた</b><span>広告ごとのばらつきは偶然の範囲内。落ちた広告と上がった広告が半々。</span></div>
+    <div><b>ページが壊れている</b><span>広告の入口、トップページの入口とも、カートに入ることを確認。</span></div>
+    <div><b>決済が止まっている</b><span>カードは通っている。カード注文が0件だったのは 12/09 の夜の約9時間だけ。</span></div>
+    <div><b>数え方がずれている</b><span>Shopify と Meta の両方で同じ動き。</span></div>
+    <div><b>配信先を絞れば安くなる</b><span>年代・性別・配置のどこでも、1件売る広告費は 約2,300〜3,100円でそろう。</span></div>
+    <div><b>予算の上げ下げで利益が増える</b><span>上げた32件のうち、利益が増えたのは7件。2割を超える上げは11件中1件。</span></div>
+    <div><b>同じ広告セットに動画を足す</b><span>足した動画はほとんど配信されず、比べられる量にならなかった。</span></div>
+  </div>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+  <h2>打ち手（効く順）</h2>
+  <p class="sub">手を「1回試してどうだったか」で並べました。上の2つで結果のほとんどが決まります。</p>
+  <div class="scroll"><table>
+    <thead><tr><th></th><th>やること</th><th>これまでの実績</th><th>当たったとき</th><th>見る線</th></tr></thead>
+    <tbody>
+      <tr><td class="rank">1</td><td><b>車まわりの新商品を毎週2〜3本</b><br>洗う・拭く・見えやすくする物／1人が2個以上使う物／原価は売値の25%以下</td><td>10月以降 7本中4本が当たり。全部の23本で見ると、1本試すごとに平均 約+5.6万円</td><td>1本で +1.7〜2.9万円/日</td><td>日予算 8,000円。2日目までの通算の倍率が 1.5 未満なら止める（案）</td></tr>
+      <tr><td class="rank">2</td><td><b>主力に新しい動画を、別の広告セットで</b><br>伸縮ガラスクリーナー（主）→ 360°マルチクリップ車載スマホホルダー</td><td>別の広告セット・別の動画は、押す人が落ちなかった（伸縮ガラスクリーナー sabu）</td><td>1商品で +2,000〜3,500円/日</td><td>日予算 4,000円。約150クリックで、1人呼ぶ値段が今より1割以上安ければ続ける（伸縮ガラスクリーナーは 92円以下）</td></tr>
+      <tr><td class="rank">3</td><td><b>予算は毎朝の一覧だけ動かす</b></td><td>増やす手ではなく、損を広げない手</td><td>—</td><td>1回2割まで・動かしたら2日あける・日中の数字では動かさない</td></tr>
+      <tr><td class="rank">4</td><td><b>時期を使う</b><br>12/26 以降は当たりへ寄せる／3月に夏物の動画と在庫を用意</td><td>夏物は、見た人がよく押した商品（押す割合 12〜19%）</td><td>夏は利益 40万円/日</td><td>相場が下がったかは毎朝の1行で追う</td></tr>
+      <tr><td class="rank">5</td><td><b>小さい手</b><br>支払い方法の表示／Google の商品名と画像／レビューの依頼メール</td><td>効くかは未確認</td><td>数千円/日</td><td>入れたら7日後に前後を比べる</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">やらないこと: 日中の数字で予算を動かす／配信先を絞る／同じ広告セットに動画を足す／2割を超えて上げる／値引きを深くする／表示回数に上限をかける。</p>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>これから分かること</h2>
+  <p class="sub">「理由がまだ分からない」3つと、試している広告の答えが出る日です。この日以外は、朝の一覧だけ見れば足ります。</p>
+  <div class="cal">
+    <div><b>12/12 朝</b>夜の注文と、検索・直接の注文が戻ったか。続けば Shopify サポートへ</div>
+    <div><b>12/13 朝</b>予算を上げた4本が戻ったか。ナノガラス脱毛パッド２冬テストの判定</div>
+    <div><b>12/15 朝</b>姿勢サポートチェアの7日判定。出し直した2本の合否</div>
+    <div><b>12/18 朝</b>セールのない1週間で、購入率と押す人が戻ったか</div>
+    <div><b>12/24 朝</b>予算の基準の答え合わせ</div>
+    <div><b>12/26〜</b>広告を見せる値段が下がったか。下がれば当たりへ寄せる</div>
+    <div><b>1/5 の週</b>押す人の減りは季節か、広告の側か</div>
+  </div>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+  <h2>決めてほしいこと・お願いしていること</h2>
+  <ol class="ask">
+    <li>車まわりの候補を3つ、CJ の仕入れ値（送料込み）付きで送る（洗車の大判吸水タオル、ホイールブラシ、ヘッドライトの着雪防止フィルムなど）</li>
+    <li>伸縮ガラスクリーナー（主）の新しい動画を作る（出だしの3秒と、押したくなる理由の両方を変える）</li>
+    <li>新商品を「2日目までの通算の倍率 1.5 未満で止める」にするか</li>
+    <li>出して10日以内の上げ幅を「+2割まで」にするか</li>
+    <li>12/10 の夕方以降に、お店の側（テーマ・アプリ・まとめ買いの枠など）で変えたものがあるか</li>
+  </ol>
+  <p class="note">数字は Shopify の売上・原価と Meta の広告費から出したものです。「1人呼ぶ値段」は広告費 ÷ リンクのクリック数、「倍率」は粗利 ÷ 広告費。もとの計算は scripts/daily/ic1211/adlevel/ にあります。</p>
+</div></section>
