@@ -61,6 +61,20 @@ for r in rows:
         if r['utm_content'] not in ('', 'Facebook_UA', 'link_in_bio', 'sag_organic'): lost += int(r['orders'])
         continue
     x = U[k][r['date']]; x[0] += int(r['orders']); x[1] += int(r['gross']) - int(r['disc'])
+HIST = collections.defaultdict(lambda: collections.defaultdict(lambda: [0, 0]))
+for r in csv.DictReader(open('data/daily/daily_ad_video.csv', encoding='utf-8')):
+    if r['date'] > END: continue
+    x = HIST[(r['campaign'], r['adset'])][r['date']]; x[0] += int(r['imp']); x[1] += int(r['link_clicks'])
+def best_ctr(k, n=14, minclk=300):
+    ds = sorted(HIST[k]); b = None
+    if not ds: return None
+    d0, d1 = datetime.date.fromisoformat(ds[0]), datetime.date.fromisoformat(ds[-1])
+    while d0 + datetime.timedelta(days=n - 1) <= d1:
+        w = [(d0 + datetime.timedelta(days=i)).isoformat() for i in range(n)]
+        i_ = sum(HIST[k].get(d, [0, 0])[0] for d in w); c_ = sum(HIST[k].get(d, [0, 0])[1] for d in w)
+        if c_ >= minclk and i_ and (b is None or c_ / i_ > b[0]): b = (c_ / i_, w[0], w[-1])
+        d0 += datetime.timedelta(days=1)
+    return b
 BUD = collections.OrderedDict()
 for r in csv.DictReader(open('data/budget-snapshots.csv', encoding='utf-8')): BUD[r['adset']] = int(r['daily_budget'])
 def tot(dd, days, n): return [sum(dd.get(d, [0] * n)[i] for d in days) for i in range(n)]
@@ -120,7 +134,7 @@ def P(s=''): out.append(s)
 P(f'■ どこから手をつけるか（{END} の時点・今 {CUR[0][5:]}〜{CUR[-1][5:]} の14日 ↔ その前の28日 {PREV[0][5:]}〜{PREV[-1][5:]}）')
 P('  式: 倍率 ＝ 来た1人から残る粗利 ÷ 1人呼ぶ値段／1人呼ぶ値段 ＝ 見せる値段 ÷（クリック率×10）／残る粗利 ＝ 来た100人の注文 × 1注文の粗利 ÷ 100')
 P('  広告セット｜日予算｜倍率｜見せる値段｜クリック率｜1人呼ぶ値段｜来た100人の注文｜1注文の粗利｜残る粗利｜目標の1人呼ぶ値段（1.5／1.69）｜前の28日から｜手をつける所')
-lines = []
+lines = []; TGT = []
 for (p, k), x in CURS.items():
     q = PREVS.get((p, k)); y = x.get('late') or x
     cpm = x['cost'] / x['imp'] * 1000 if x['imp'] else 0; ctr = x['clk'] / x['imp'] * 100 if x['imp'] else 0; cpc = x['cost'] / x['clk'] if x['clk'] else 0
@@ -152,8 +166,18 @@ for (p, k), x in CURS.items():
         else: act = '前から届いていない → 予算の基準で（下げる・止める）'
     else:
         act = ('出して7日以内 → 新商品の基準で' if young else '数が少なく比べられない → 予算の基準で') if m < 1.5 else '予算: 上げてよい側（数は少ない）'
+    TGT.append((cpc / t169 if t169 else 9, (p, k), cpm, ctr, x['gpc']))
     lines.append((cpc / t169 if t169 else 9, f"  {name(p, k)}｜{BUD.get(k[1], 0):,}円｜{m:.2f}｜{cpm:,.0f}円｜{ctr:.2f}%｜{cpc:.0f}円｜{pr:.2f}件（{x['o']}件）｜{x['gpo']:,.0f}円｜{x['gpc']:.0f}円｜{t15:.0f}円／{t169:.0f}円｜{move}｜{act}", act))
 for _, l, _a in sorted(lines): P(l)
+P('')
+P('■ 見せる値段を今のまま（固定）としたときの目標のクリック率')
+P('  目標のクリック率(%) ＝ 見せる値段 × 目標の倍率 ÷（来た1人から残る粗利 × 10）。来た人の買い方と1注文の粗利も今のまま、と置いた目安')
+P('  広告セット｜見せる値段（固定）｜残る粗利｜いまのクリック率｜目標 1.5｜目標 1.69｜いまの何倍（1.69）｜この広告セットがいちばん押された14日')
+for sk, (p, k), cpm, ctr, gpc in sorted(TGT):
+    n15, n169 = cpm * 1.5 / (gpc * 10), cpm * 1.69 / (gpc * 10); b = best_ctr(k)
+    bb = f"{b[0]*100:.2f}%（{b[1][5:]}〜{b[2][5:]}）" if b else '—（14日分の数がない）'
+    reach = '' if not b else ('＝届いたことがある' if b[0] * 100 >= n169 else '＝届いたことがない')
+    P(f"  {name(p, k)}｜{cpm:,.0f}円｜{gpc:.0f}円｜{ctr:.2f}%｜{n15:.2f}%｜{n169:.2f}%｜×{n169/ctr:.2f}｜{bb}{reach}")
 P('')
 P('■ 手をつける所ごと（目標に近い順）')
 grp = collections.OrderedDict((h, []) for h in ('予算: 上げてよい側', '動画', 'ページ・決済', 'まとめ買い', '相場', '前から届いていない', '様子見', '出して7日以内', '数が少なく'))
