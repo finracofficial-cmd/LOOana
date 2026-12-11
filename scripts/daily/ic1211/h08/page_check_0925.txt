@@ -1,0 +1,3 @@
+vacuum-adsorption-car-mobile-phone-foldi status 200 button true false cart [1,398000] errors 6
+nano-fine-fiber-defogging-and-windproof- status 200 button true false cart [1,398000] errors 6
+washable-reusable-fuzz-remover status 200 button true false cart [1,398000] errors 6
