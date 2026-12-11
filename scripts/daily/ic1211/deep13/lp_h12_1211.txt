@@ -1,0 +1,14 @@
+■ 着いたページ別・0〜12時台（今日 ↔ 11/27〜12/10 の14日）
+ページ｜今日 来訪｜カート｜カート率｜14日のカート率｜14日の割合なら｜この数以下
+washable-reusable-fuzz-remover｜193｜11｜5.7%｜5.8%｜11.1｜56%
+vacuum-adsorption-car-mobile-phone-folding-36｜129｜3｜2.3%｜6.0%｜7.8｜5%
+portable-small-wireless-mini-dust-blower｜107｜6｜5.6%｜5.7%｜6.1｜60%
+nano-fine-fiber-defogging-and-windproof-windo｜98｜3｜3.1%｜6.5%｜6.4｜12%
+car-day-and-night-sun-goggles｜58｜6｜10.3%｜11.4%｜6.6｜51%
+high-end-nose-massager-white｜57｜4｜7.0%｜6.6%｜3.7｜68%
+soft-silicone-car-squeegee-integrated-windshi｜43｜3｜7.0%｜6.6%｜2.8｜68%
+waterproof-film-for-car-rearview-mirror｜32｜0｜0.0%｜6.3%｜2.0｜13%
+soft-super-sports-shock-absorption-sweat-abso｜31｜0｜0.0%｜6.6%｜2.1｜13%
+car-phone-holder-in-car-dashboard｜27｜2｜7.4%｜7.7%｜2.1｜66%
+全体｜952｜46｜4.83%｜6.32%｜60.1｜3.5%
+着いたページの割合が変わった分だけなら、カートは 60.0（今日の実際 46）
