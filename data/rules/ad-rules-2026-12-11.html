@@ -1,0 +1,220 @@
+<title>広告運用ルール</title>
+<meta name="claude:search" content="ネットショップのMeta広告を毎朝どう動かすかを1枚にまとめたルールブック。儲けの式、倍率の線、広告セットを5つに分ける流れ、予算の基準、新しい動画と新商品の試し方、やらないことを、図と表で並べている。運用マニュアル、判断フロー、チェックリストの類。">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600;800&family=Noto+Sans+JP:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work — 毎朝ひらく運用の手引き
+   IDEA 研究所の掲示ポスター：上に式、下に判断の流れ
+   PICTURE 儲けの式（いまと7月後半を並べる）と倍率の物差し
+   COLOUR oxford blue の帯・白い面・マゼンタは「いまの位置」と結論だけ
+   TYPE Red Hat Display（数字）+ Noto Sans JP（本文）
+   LAYOUT PC: 帯に題と式、その下に物差し／スマホ: 縦に積む */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#070f26);--band:light-dark(#0b1f4b,#0d1a3d);--bandink:#ffffff;--ink:light-dark(#10223a,#e6ecf7);--mute:light-dark(#516079,#9fb0cc);--line:light-dark(#d6dde9,#243457);--panel:light-dark(#f4f6fa,#0e1b3a);--hot:#e0115f;--ok:light-dark(#0b7a53,#3fcf95);--warn:light-dark(#b45309,#f2a54a);--blue:light-dark(#1f4fb8,#8fb2ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+.num,.big{font-family:"Red Hat Display","Noto Sans JP",sans-serif;font-variant-numeric:tabular-nums}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.top{background:var(--band);color:var(--bandink);margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + clamp(28px,4vw,56px))}
+h1{font:800 clamp(30px,4.4vw,46px)/1.1 "Noto Sans JP",sans-serif;letter-spacing:-.02em;margin:0 0 10px}
+.lede{font-size:17px;max-width:62ch;margin:0;color:#d7e0f2}
+.lede b{color:#fff;background:var(--hot);padding:0 6px;border-radius:3px}
+.eq{display:grid;grid-template-columns:repeat(5,auto);align-items:stretch;gap:10px;margin-top:26px}
+.term{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);border-radius:10px;padding:12px 14px}
+.term small{display:block;font-size:13px;color:#b9c6e2}
+.term .big{font-size:clamp(26px,3.4vw,38px);font-weight:800;line-height:1.1}
+.term em{display:block;font-style:normal;font-size:13px;margin-top:6px;padding:2px 8px;border-radius:99px;width:max-content;max-width:100%}
+.fixed{background:rgba(255,255,255,.14)}.move{background:var(--hot)}
+.op{align-self:center;font:800 30px "Red Hat Display",sans-serif;color:#9fb3dc;text-align:center}
+.res{background:#fff;color:#0b1f4b;border-color:#fff}.res small{color:#516079}.res .big{color:var(--hot)}
+.then{margin:14px 0 0;font-size:14px;color:#b9c6e2}
+.then .num{color:#fff;font-weight:600}
+h2{font:800 clamp(22px,2.6vw,28px)/1.25 "Noto Sans JP",sans-serif;letter-spacing:-.01em;margin:0 0 6px}
+.sub{color:var(--mute);margin:0 0 18px;max-width:70ch}
+.ruler{position:relative;height:120px;margin:10px 6px 0}
+.axis{position:absolute;left:0;right:0;top:58px;height:10px;border-radius:5px;background:linear-gradient(90deg,#c2c9d6 0%,#c2c9d6 16.7%,var(--warn) 16.7%,var(--warn) 37.5%,var(--blue) 37.5%,var(--blue) 58.3%,var(--ok) 58.3%,var(--ok) 100%)}
+.tick{position:absolute;top:44px;transform:translateX(-50%);text-align:center;font-size:13px;width:7.5em}
+.tick::before{content:"";display:block;width:2px;height:38px;margin:0 auto 4px;background:var(--ink)}
+.tick b{display:block;font:800 16px "Red Hat Display",sans-serif}
+.pin{position:absolute;top:0;transform:translateX(-50%);text-align:center;font-size:13px;white-space:nowrap}
+.pin b{font:800 15px "Red Hat Display",sans-serif}
+.pin::after{content:"";display:block;width:0;height:0;margin:2px auto 0;border:7px solid transparent;border-top-color:currentColor}
+.pin.now{color:var(--hot)}.pin.sum{color:var(--mute)}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+.flow{display:grid;gap:10px}
+.q{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:10px;align-items:stretch}
+.ask{border:1px solid var(--line);border-radius:10px;padding:12px 14px;background:var(--panel)}
+.ask .n{font:800 13px "Red Hat Display",sans-serif;color:var(--mute)}
+.cls{border-radius:10px;padding:12px 14px;border-left:6px solid}
+.c1{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 10%,var(--bg))}
+.c2{border-color:var(--blue);background:color-mix(in srgb,var(--blue) 10%,var(--bg))}
+.c3{border-color:var(--hot);background:color-mix(in srgb,var(--hot) 9%,var(--bg))}
+.c4{border-color:var(--warn);background:color-mix(in srgb,var(--warn) 11%,var(--bg))}
+.c5{border-color:#8a94a6;background:color-mix(in srgb,#8a94a6 12%,var(--bg))}
+.cls h3{margin:0 0 4px;font-size:16px}
+.cls p{margin:0 0 6px;font-size:14px}
+.cls ul{margin:0;padding-left:1.1em;font-size:14px}
+.cls li .num{white-space:nowrap;color:var(--mute)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{font-size:13px;color:var(--mute);font-weight:600}
+td.k{font:800 15px "Red Hat Display",sans-serif;white-space:nowrap}
+.tag{display:inline-block;font-size:12px;padding:1px 8px;border-radius:99px;background:var(--panel);border:1px solid var(--line);margin-left:6px;white-space:nowrap}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;counter-reset:s}
+.step{border:1px solid var(--line);border-radius:10px;padding:14px;background:var(--panel)}
+.step h3{margin:0 0 6px;font-size:16px}
+.step p{margin:0;font-size:14px}
+.gate{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px}
+.gate div{border-radius:8px;padding:8px 10px;font-size:14px}
+.go{background:color-mix(in srgb,var(--ok) 16%,var(--bg))}.mid{background:color-mix(in srgb,var(--blue) 14%,var(--bg))}.stop{background:color-mix(in srgb,var(--hot) 14%,var(--bg))}
+.dont{display:grid;grid-template-columns:repeat(auto-fit,minmax(16em,1fr));gap:10px}
+.dont div{border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.dont b{display:block;margin-bottom:2px}
+.dont span{font-size:14px;color:var(--mute)}
+.cal{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:10px}
+.cal div{border-top:3px solid var(--band);padding-top:8px;font-size:14px}
+.cal b{display:block;font:800 18px "Red Hat Display",sans-serif}
+.alt{background:var(--panel)}
+.note{font-size:13px;color:var(--mute);margin-top:10px}
+@media(max-width:900px){.grid2{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.eq{grid-template-columns:minmax(0,1fr)}.op{display:none}.q{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr)}.gate{grid-template-columns:minmax(0,1fr)}.tick{font-size:12px;width:4.4em}.ruler{height:140px}table{font-size:13px}th,td{padding:6px 4px}}
+</style>
+
+<section class="band top"><div class="wrap">
+  <h1>広告運用ルール</h1>
+  <p class="lede">儲けは「来た1人から残る粗利 ÷ 1人呼ぶ値段」で決まる。夏から落ちたのは<b>押す人の数</b>。動かせるのは お金の置き場所・動画・商品 の3つだけ。</p>
+  <div class="eq" aria-label="儲けの式">
+    <div class="term"><small>1,000回見せる値段（CPM）</small><div class="big">2,717円</div><em class="fixed">相場・動かせない</em></div>
+    <div class="op">÷</div>
+    <div class="term"><small>1,000回で押す人（CTR×10）</small><div class="big">24.6人</div><em class="move">動画で動く</em></div>
+    <div class="op">=</div>
+    <div class="term"><small>1人呼ぶ値段</small><div class="big">110円</div><em class="fixed">結果</em></div>
+  </div>
+  <div class="eq" style="margin-top:10px">
+    <div class="term"><small>来た1人から残る粗利</small><div class="big">144円</div><em class="move">商品・ページで動く</em></div>
+    <div class="op">÷</div>
+    <div class="term"><small>1人呼ぶ値段</small><div class="big">110円</div><em class="fixed">上の結果</em></div>
+    <div class="op">=</div>
+    <div class="term res"><small>倍率（粗利 ÷ 広告費）</small><div class="big">1.31</div><em class="fixed" style="color:#0b1f4b;background:#e8edf7">12/10 の1日</em></div>
+  </div>
+  <p class="then">7月後半: 1人呼ぶ値段 <span class="num">74円</span>・残る粗利 <span class="num">128円</span>・倍率 <span class="num">1.74</span>（1,000回で押す人 <span class="num">34.8人</span>）。残る粗利はいまのほうが多い。差は押す人。</p>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>倍率の線</h2>
+  <p class="sub">倍率 ＝ 来た1人から残る粗利 ÷ 1人呼ぶ値段。利益 ＝（倍率 − 1）× 広告費。決めるのはこの数字だけで、CPM・クリック率・買う割合は「どこで落ちたか」を探す用。</p>
+  <div class="ruler" id="ruler"></div>
+  <p class="note">目盛りは 0.8〜2.0。いま＝店の直近7日（12/04〜10）。決済手数料を入れると損益ゼロは約 1.05。</p>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+  <h2>広告セットを5つに分ける（毎朝の「どこから手をつけるか」）</h2>
+  <p class="sub">上から順に問う。数字は14日／7日の倍率（12/10 時点）。予算を実際に動かすのは下の「予算の基準」だけで、この分け方は手を入れる先を決める用。</p>
+  <div class="flow">
+    <div class="q"><div class="ask"><span class="n">問1</span><br>出して7日以内？ または注文が少なくぶれの範囲？</div>
+      <div class="cls c5"><h3>⑤ 判定待ち</h3><p>新商品・試しの基準で見る</p><ul><li>ナノガラス爪やすり <span class="num">1.32／1.35</span></li><li>姿勢サポートチェア <span class="num">1.16</span>・ナノガラス脱毛パッド２冬テスト（12/13 判定）</li><li>防風あったか裏起毛パンツ v2・むくみ取りかっさ v2（12/11〜）</li></ul></div></div>
+    <div class="q"><div class="ask"><span class="n">問2</span><br>14日の倍率が 1.5 以上？ → 7日も 1.5 以上なら①、7日が下なら②</div>
+      <div class="grid2" style="gap:10px">
+        <div class="cls c1"><h3>① 伸ばす</h3><p>予算を寄せる先（2割ずつ）</p><ul><li>W固定スマホ車載ホルダー -sab <span class="num">1.66／1.57</span></li><li>伸縮ガラスクリーナー sabu <span class="num">1.63／2.02</span></li><li>ナノガラス脱毛パッド２ <span class="num">1.54／1.57</span></li></ul></div>
+        <div class="cls c2"><h3>② 置いておく</h3><p>7日が 1.5 に戻るまで上げない</p><ul><li>スマートノーズEMS美顔器 v2 <span class="num">1.64／1.49</span></li><li>4-in-1マルチクリーナー <span class="num">1.52／1.39</span></li><li>クリアビューレインガードフィルム v2 <span class="num">1.51／1.36</span></li></ul></div>
+      </div></div>
+    <div class="q"><div class="ask"><span class="n">問3</span><br>押す人が減った？（クリック率がぶれの外で下がった、またはいちばん押された14日の 0.85倍以下）<br>かつ、目標のクリック率を出したことがある？</div>
+      <div class="cls c3"><h3>③ 新しい動画を別の広告セットで</h3><p>動画で戻せる見込みがある</p><ul><li>伸縮ガラスクリーナー（主） <span class="num">1.31／1.43</span>（9月 4.95% → 3.52%）</li><li>360°マルチクリップ車載スマホホルダー <span class="num">1.45／1.27</span></li></ul></div></div>
+    <div class="q"><div class="ask"><span class="n">それ以外</span><br>1.5 未満で、動画では届きにくい</div>
+      <div class="cls c4"><h3>④ 予算の基準で絞る</h3><p>同じ商品に①があれば、そちらへ寄せる（基準8）</p><ul><li>W固定スマホ車載ホルダー（主） <span class="num">1.17／1.34</span> → -sab へ</li><li>2WAY防眩サンバイザー <span class="num">1.35／1.13</span>・ワイド水切りワイパー <span class="num">1.22／1.35</span>・快適マジックインソール v3 <span class="num">1.21／1.01</span></li></ul></div></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap grid2">
+  <div>
+    <h2>予算の基準</h2>
+    <p class="sub">終日の数字だけで決める。実行はユーザー、一覧は毎朝こちらが出す。</p>
+    <div class="scroll"><table>
+      <tr><th>基準</th><th>いつ</th><th>動かし方</th></tr>
+      <tr><td class="k">2</td><td>2日続けて 1.25 未満</td><td>−20%（1回2割まで）</td></tr>
+      <tr><td class="k">3-A</td><td>出して10日以内・前日と通算が 1.86 以上・消化 95% 以上</td><td>+4,000円まで（毎日可）</td></tr>
+      <tr><td class="k">3-B</td><td>7日の倍率 1.5 以上・7日の消化 95% 以上（7日以内は初日を除く）</td><td>+20%</td></tr>
+      <tr><td class="k">4</td><td>同じ商品は動かした日の3日後から</td><td>上げも下げも</td></tr>
+      <tr><td class="k">4-2</td><td>上げたあと最初の終日が 1.25 以下</td><td>上げる前に戻す</td></tr>
+      <tr><td class="k">6</td><td>購入0のまま（売価−原価）×3 使った</td><td>止める</td></tr>
+      <tr><td class="k">8</td><td>同じ商品の広告セットで、7週の売上÷広告費が 15% 以上違い、直近14日も同じ向き</td><td>低い方の2割を高い方へ</td></tr>
+    </table></div>
+    <p class="note">返事待ちの案: 新商品を「2日目までの通算 1.5 未満」で止める／3-A を「+2割まで」にそろえる。</p>
+  </div>
+  <div>
+    <h2>やらないこと</h2>
+    <p class="sub">どれもデータで効かないと分かったもの。</p>
+    <div class="dont">
+      <div><b>日中の数字で予算を動かす</b><span>来訪が数百の時間帯の買う率は ±50% 動く</span></div>
+      <div><b>年代・配置で絞る</b><span>12区分で1件の広告費は 2,283〜3,055円にそろう</span></div>
+      <div><b>フリークエンシーの上限</b><span>7日で 1.08〜1.69回。外の目安（2〜3回）の半分</span></div>
+      <div><b>同じ広告セットに動画を足す</b><span>取り分 0.1〜25% → 3%。試されずに終わる</span></div>
+      <div><b>古い広告セットを増額して広げる</b><span>届く人は増えたが、クリック率 3.01% → 1.33%</span></div>
+      <div><b>2割を超える上げ</b><span>答え合わせ2回で 11件中 1件しか利益が増えていない</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+  <h2>新しい動画の試し方（③の広告セット・止めた商品の出し直し）</h2>
+  <p class="sub">出し続けると、どの広告セットも2〜3か月で新しく届く人が約6割に減る。別の広告セットは、その商品で初めての人に 39〜54% 届いた。同じ動画を別の広告セットに入れるのは「量を足す」だけで、押す人は戻らない。</p>
+  <div class="steps">
+    <div class="step"><h3>1. 作る</h3><p>② 3秒まで見た割合が落ちた → 出だしを変える。③ 見た人が押す割合（目安 8%）が低い → 中身（押したくなる理由・使う場面）を変える。</p></div>
+    <div class="step"><h3>2. 出す</h3><p>同じキャンペーンに広告セットを1つ足す・日予算 4,000円・広告は新規・動画以外は元の広告と同じ・元の広告セットは触らない・同時に2本まで。</p></div>
+    <div class="step"><h3>3. 約150クリックで判定</h3><p>約1.5万円・約4日。同じ日の元の広告の1人呼ぶ値段と比べる（出し直しは「前回の残る粗利 ÷ 1.25」と比べる）。</p></div>
+    <div class="step"><h3>4. 通ったら</h3><p>ふつうの予算の基準へ。倍率は注文が要るので、7日でも粗い。</p></div>
+  </div>
+  <div class="gate"><div class="go"><b>1割以上安い</b><br>続けて予算を寄せる</div><div class="mid"><b>差が1割以内</b><br>もう150クリック見る</div><div class="stop"><b>1割以上高い</b><br>止める</div></div>
+  <p class="note">いまの順: 伸縮ガラスクリーナー（主）＝元の主は 7日 102円 → 92円以下で続け・112円超で止め／次に 360°マルチクリップ車載スマホホルダー。目安の線: 新しく届く人/1,000回が出した頃の半分近く かつ クリック率が2割以上落ちた広告（仮）。</p>
+</div></section>
+
+<section class="band"><div class="wrap grid2">
+  <div>
+    <h2>新商品の選び方</h2>
+    <p class="sub">大きく動かせると数字で言えるのは新商品だけ（10/1 以降 23本で当たり6本 +131.5万円・外れの赤字 −3.2万円）。</p>
+    <div class="scroll"><table>
+      <tr><th>条件</th><th>根拠</th></tr>
+      <tr><td>車まわり（洗う・拭く・見えやすくする）</td><td>車まわり 4/7 当たり・身につける防寒 0/7</td></tr>
+      <tr><td>来た100人で5〜6個売れる（残る粗利 170円以上）</td><td>いまの新しい広告は1人 約136円</td></tr>
+      <tr><td>1人が2個以上使う物</td><td>残る粗利は「1個の粗利」より「100人あたりの個数」とつながる（相関 +0.81）</td></tr>
+      <tr><td>原価は売値の25%以下</td><td>利益率 30% に届いた4本は全部 原価 26% 以下</td></tr>
+    </table></div>
+    <p class="note">出し方: 8,000円で開始 → 事故停止 → 2日目にクリック率（4.5%超で延長／2.5%未満かつカート0で停止）→ 7日で 1.25 以上なら継続。当たり6本は2日目までの通算が全部 1.94 以上だった。</p>
+  </div>
+  <div>
+    <h2>12/11 に出した出し直し2本</h2>
+    <p class="sub">約150クリック（5,000円/日で約3日）の1人呼ぶ値段を、前回の残る粗利から出した線と比べる。</p>
+    <div class="scroll"><table>
+      <tr><th>広告</th><th>動画</th><th>前回</th><th>合格の線（1.25）</th><th>事故停止</th></tr>
+      <tr><td>防風あったか裏起毛パンツ v2<span class="tag">5,000円</span></td><td>同じ（C1）</td><td>1人 71円・残る粗利 79円・1.11</td><td class="num">63円以下</td><td class="num">7,926円</td></tr>
+      <tr><td>むくみ取りかっさ v2<span class="tag">5,000円</span></td><td>新しい（D）</td><td>1人 97円・残る粗利 92〜124円・1.28</td><td class="num">74〜99円</td><td class="num">8,382円</td></tr>
+    </table></div>
+    <p class="note">新しい動画での出し直しで当たったのは、これまで9本中1本（スマートノーズEMS美顔器 v2）。</p>
+  </div>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+  <h2>これからの判定日</h2>
+  <div class="cal">
+    <div><b>12/12</b>W固定スマホ車載ホルダー 主→-sab へ2割・2WAY防眩サンバイザー 基準2</div>
+    <div><b>12/13</b>ナノガラス脱毛パッド２冬テスト 判定・①の3本の上げ判定</div>
+    <div><b>12/14〜15</b>出し直し2本が約150クリック・姿勢サポートチェア 7日</div>
+    <div><b>12/18</b>押す人がセール前に戻ったか・出し直し2本の7日</div>
+    <div><b>12/24</b>予算の基準の答え合わせ</div>
+    <div><b>12/26〜</b>相場が下がったら当たりへ寄せる</div>
+    <div><b>1/5 の週</b>押す人が戻れば季節、戻らなければ広告の側</div>
+  </div>
+</div></section>
+
+<script>
+{
+  const lo=0.8,hi=2.0,pos=v=>((v-lo)/(hi-lo)*100).toFixed(2)+'%';
+  const ticks=[[1.0,'損益ゼロ'],[1.25,'下げる線'],[1.5,'上げる線'],[1.69,'利益率30%']];
+  const pins=[[1.39,'いま 1.39','now'],[1.74,'7月後半 1.74','sum']];
+  const el=document.getElementById('ruler');
+  el.innerHTML='<div class="axis"></div>'+ticks.map(([v,t])=>`<div class="tick" style="left:${pos(v)}"><b>${v.toFixed(2)}</b>${t}</div>`).join('')+pins.map(([v,t,c])=>`<div class="pin ${c}" style="left:${pos(v)}"><b>${t}</b></div>`).join('');
+}
+</script>
