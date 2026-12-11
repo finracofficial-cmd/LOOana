@@ -168,7 +168,8 @@ for (p, k), x in CURS.items():
         act = ('出して7日以内 → 新商品の基準で' if young else '数が少なく比べられない → 予算の基準で') if m < 1.5 else '予算: 上げてよい側（数は少ない）'
     TGT.append((cpc / t169 if t169 else 9, (p, k), cpm, ctr, x['gpc']))
     z = W7.get((p, k)); m7 = (z['gpc'] / (z['cost'] / z['clk'])) if z and z['clk'] and z['cost'] else 0
-    ROWS.append(dict(p=p, k=k, name=name(p, k), m=m, m7=m7, cpm=cpm, ctr=ctr, cpc=cpc, pr=pr, o=x['o'], t15=t15, t169=t169, move=move, act=act, young=young, gpc=x['gpc']))
+    cpm7 = z['cost'] / z['imp'] * 1000 if z and z['imp'] else 0; ctr7 = z['clk'] / z['imp'] * 100 if z and z['imp'] else 0; cpc7 = z['cost'] / z['clk'] if z and z['clk'] else 0
+    ROWS.append(dict(cpm7=cpm7, ctr7=ctr7, cpc7=cpc7, p=p, k=k, name=name(p, k), m=m, m7=m7, cpm=cpm, ctr=ctr, cpc=cpc, pr=pr, o=x['o'], t15=t15, t169=t169, move=move, act=act, young=young, gpc=x['gpc']))
     lines.append((cpc / t169 if t169 else 9, f"  {name(p, k)}｜{BUD.get(k[1], 0):,}円｜{m:.2f}｜{cpm:,.0f}円｜{ctr:.2f}%｜{cpc:.0f}円｜{pr:.2f}件（{x['o']}件）｜{x['gpo']:,.0f}円｜{x['gpc']:.0f}円｜{t15:.0f}円／{t169:.0f}円｜{move}｜{act}", act))
 for _, l, _a in sorted(lines): P(l)
 P('')
@@ -190,7 +191,7 @@ for h, v in grp.items():
     if v: P(f'  {h}: ' + '・'.join(v))
 P('')
 P('■ 広告セットごとの戦略（倍率は来た人の買い方込み。安く呼べるかでは決めない）')
-P('  広告セット｜倍率 14日／7日｜見せる値段｜クリック率｜1人呼ぶ値段（目標 1.5）｜来た100人の注文｜前の28日から｜根拠')
+P('  広告セット｜倍率 14日／7日｜見せる値段 14日／7日｜クリック率 14日／7日｜1人呼ぶ値段 14日／7日（目標 1.5）｜来た100人の注文｜前の28日から｜根拠')
 ST = collections.OrderedDict((h, []) for h in ('① 伸ばす（予算を寄せる先）', '② 置いておく', '③ 新しい動画を別の広告セットで', '④ 予算の基準で絞る', '⑤ 判定待ち・様子見'))
 grow = {r['p'] for r in ROWS if r['m'] >= 1.5 and r['m7'] >= 1.5 and not r['young']}
 for r in sorted(ROWS, key=lambda r: -r['m']):
@@ -212,7 +213,7 @@ for r in sorted(ROWS, key=lambda r: -r['m']):
             why = (a_.split('→')[0].strip() if '→' in a_ else a_) + ('' if reach else f"｜目標のクリック率 {n169:.2f}% に届いたことがない（いちばん押された14日 {b[0]*100:.2f}%）" if b else '')
             other = [o['name'] for o in ROWS if o['p'] == r['p'] and o['k'] != r['k'] and o['m'] >= 1.5]
             if other: why += f"｜同じ商品の {other[0]} へ寄せる（基準8）"
-    ST[h].append(f"  {r['name']}｜{r['m']:.2f}／{r['m7']:.2f}｜{r['cpm']:,.0f}円｜{r['ctr']:.2f}%｜{r['cpc']:.0f}円（{r['t15']:.0f}円）｜{r['pr']:.2f}件（{r['o']}件）｜{r['move'].replace('出してから前半→後半: ', '前半→後半 ')}｜{why}")
+    ST[h].append(f"  {r['name']}｜{r['m']:.2f}／{r['m7']:.2f}｜{r['cpm']:,.0f}／{r['cpm7']:,.0f}円｜{r['ctr']:.2f}／{r['ctr7']:.2f}%｜{r['cpc']:.0f}／{r['cpc7']:.0f}円（{r['t15']:.0f}円）｜{r['pr']:.2f}件（{r['o']}件）｜{r['move'].replace('出してから前半→後半: ', '前半→後半 ')}｜{why}")
 for h, v in ST.items():
     if v:
         P(f'  {h}')
