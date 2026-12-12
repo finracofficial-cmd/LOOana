@@ -1,0 +1,26 @@
+12/12 20時台 外の出来事の洗い出し（調べ物の担当に頼んだ結果の要約・出どころのURLつき）。LOOTY のデータではない。
+対象の時間: ①12/09 22:16〜12/10 07:24（カードの注文 0件）②12/10 22:00〜12/11 08:59（カートに入れる割合が約半分）③12/11 12〜17時台（決済の完了が低い）
+
+■ その時間に合う公式の障害・メンテナンス: 見つからなかった
+  Shopify（https://www.shopifystatus.com/ ・12/07〜12/12 障害なし。ただし一部の店だけの問題は載らないことがある、と本文にある）
+  KOMOJU（https://status.komoju.com/ ・au PAY 12/09 00:00〜07:00・楽天ペイ 12/10 16:56〜17:35 だけ。PayPay・メルペイ・カードは対象外）
+  Paidy（https://status.paidy.com/ ・5月より後は記載なし）・Stripe（12/08 のタイの決済手段だけ）
+  カード会社（楽天・三井住友・JCB・セゾン・イオン・dカード・PayPayカード）・Visa/Mastercard/AMEX・本人認証（3Dセキュア）・PayPay・AWS 東京・携帯会社: 該当なし
+  三井住友カードの定例メンテ（火 22:00〜水 02:00・水 03:00〜07:00＝2025年の記事・今も同じかは不明）は①の時間（水の夜〜木の朝）と合わない
+  JCB 12/10 23:50〜翌 08:10 はポイント照会だけ（決済・J/Secure は載っていない）
+
+■ 時間が一部重なるもの
+  Cloudflare 東京（NRT）拠点の定期メンテナンス 12/11 01:00〜09:30（通信がほかの拠点に回り遅延がわずかに増える可能性）＝②と一部重なる
+    https://www.cloudflarestatus.com/incidents/etvwjy7ijqak
+  Shopify のボット対策の誤判定（2026年8〜9月の開発者フォーラム。本物の客のカート追加が 429・接続確認で止められる。Shopify の担当者が 8/17 に「Meta のアプリ内ブラウザからの通信の一部を誤って判定していた」と認めた。12月の新しい報告は見つからず）
+    https://community.shopify.dev/t/urgent-fix-your-platform-merchants-this-affects-you-too/36538
+    https://community.shopify.dev/t/aggressive-bot-detection-with-429-errors-ajax-cart-api/28900
+    → こちらの確認（12/11 01:51）でも 2WAY防眩サンバイザーの /cart/add.js が1回目に 429「Verifying your connection」だった（②の時間の中）。こちらの確認用ブラウザはボットに見えやすいので、お客さんにも起きていたかは未確認
+
+■ 時期は合うが、日の良し悪しと合わないもの
+  アプリ・OS: Instagram（iOS）458.0.0 12/07 22:47・Facebook（iOS）590.1.0 12/11 06:26・Android System WebView v160 12/09・Chrome Android 12/08〜09 → 12/10（Android の購入÷クリック ×1.24）と 12/12 は良い日
+  天気: 12/09 関東は一日冷たい雨・12/10 東京は今季一番の寒さ（夕方は本降り）・12/11 太平洋側は晴れて暖か → 12/10 の昼は良い日（天気はルールでも使わない）
+  Instagram・Facebook の利用者の不具合報告の急増 12/10 15時台（公式発表なし）→ その時間（12〜17時台）はむしろ ×1.41
+  12/10 国家公務員の冬のボーナス・12/09 夜 FNS歌謡祭・12/10〜11 夜 フィギュアのグランプリファイナル・12/11 01:59 楽天スーパーSALE 終了 → 決め手なし（セールは 166日で関係が見えなかった）
+
+■ 一般論（出どころつき）: 1日の量が少ないと偶然で大きく動く・当日の数字は見張るだけで7日で評価する（Jon Loomer 2026/3/9 https://pubcast.jonloomer.com/why-your-ads-arent-working-today/）。米国の大口アカウントでは 12/8〜14 の週が「購入率 −13%・いちばん効率の悪い週」（Biddy & Co・2025年・日本は未確認 https://www.biddyco.com/blog-posts/meta-ads-black-friday-cpm）
