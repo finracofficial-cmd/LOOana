@@ -235,7 +235,7 @@ for r in ROWS:
         long_ = f"いちばん押された14日（{b[1][5:]}〜{b[2][5:]}）→ いま: クリック率 {b[0]*100:.2f}% → {r['ctr']:.2f}%（×{r['ctr']/(b[0]*100):.2f}）・見せる値段 {cb:,.0f} → {r['cpm']:,.0f}円（×{r['cpm']/cb:.2f}）" if cb else ''
     if h.startswith('①'): do = f"予算を寄せる先。毎朝の一覧で条件がそろえば +2割（+{0.2*bud:,.0f}円）"; est = 0.2 * bud * (m - 1); note = '効率が同じなら'
     elif h.startswith('②'): do = 'そのまま（上げ下げは毎朝の一覧で）'; est = 0
-    elif h.startswith('③'): do = '新しい動画を別の広告セット（4,000円/日）で。今の広告セットは触らない'; est = bud * m * (b[0] * 100 / r['ctr'] - 1); note = 'クリック率が戻りきった場合の上限'
+    elif h.startswith('③'): do = '新しい動画を別の広告セット（8,000円/日・約150クリック＝約2日で判定）で。今の広告セットは触らない'; est = bud * m * (b[0] * 100 / r['ctr'] - 1); note = 'クリック率が戻りきった場合の上限'
     elif h.startswith('④'):
         oth = [o for o in ROWS if o['p'] == r['p'] and o['k'] != r['k'] and o['m'] >= 1.5]
         if oth: do = f"予算の2割（{0.2*bud:,.0f}円）を {oth[0]['name']} へ寄せる（基準8 の条件は毎朝の配分の計算で確かめる）"; est = 0.2 * bud * (oth[0]['m'] - m)
