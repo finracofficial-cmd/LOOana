@@ -61,10 +61,10 @@ for r in rows:
         if r['utm_content'] not in ('', 'Facebook_UA', 'link_in_bio', 'sag_organic'): lost += int(r['orders'])
         continue
     x = U[k][r['date']]; x[0] += int(r['orders']); x[1] += int(r['gross']) - int(r['disc'])
-HIST = collections.defaultdict(lambda: collections.defaultdict(lambda: [0, 0]))
+HIST = collections.defaultdict(lambda: collections.defaultdict(lambda: [0, 0, 0]))
 for r in csv.DictReader(open('data/daily/daily_ad_video.csv', encoding='utf-8')):
     if r['date'] > END: continue
-    x = HIST[(r['campaign'], r['adset'])][r['date']]; x[0] += int(r['imp']); x[1] += int(r['link_clicks'])
+    x = HIST[(r['campaign'], r['adset'])][r['date']]; x[0] += int(r['imp']); x[1] += int(r['link_clicks']); x[2] += int(r['cost'])
 def best_ctr(k, n=14, minclk=300):
     ds = sorted(HIST[k]); b = None
     if not ds: return None
@@ -75,6 +75,9 @@ def best_ctr(k, n=14, minclk=300):
         if c_ >= minclk and i_ and (b is None or c_ / i_ > b[0]): b = (c_ / i_, w[0], w[-1])
         d0 += datetime.timedelta(days=1)
     return b
+def win_cpm(k, d0, d1):
+    w = [d for d in HIST[k] if d0 <= d <= d1]; i_ = sum(HIST[k][d][0] for d in w); c_ = sum(HIST[k][d][2] for d in w)
+    return 1000 * c_ / i_ if i_ else 0
 BUD = collections.OrderedDict()
 for r in csv.DictReader(open('data/budget-snapshots.csv', encoding='utf-8')): BUD[r['adset']] = int(r['daily_budget'])
 def tot(dd, days, n): return [sum(dd.get(d, [0] * n)[i] for d in days) for i in range(n)]
@@ -213,11 +216,35 @@ for r in sorted(ROWS, key=lambda r: -r['m']):
             why = (a_.split('→')[0].strip() if '→' in a_ else a_) + ('' if reach else f"｜目標のクリック率 {n169:.2f}% に届いたことがない（いちばん押された14日 {b[0]*100:.2f}%）" if b else '')
             other = [o['name'] for o in ROWS if o['p'] == r['p'] and o['k'] != r['k'] and o['m'] >= 1.5]
             if other: why += f"｜同じ商品の {other[0]} へ寄せる（基準8）"
+    r['h'] = h; r['why'] = why; r['b'] = b
     ST[h].append(f"  {r['name']}｜{r['m']:.2f}／{r['m7']:.2f}｜{r['cpm']:,.0f}／{r['cpm7']:,.0f}円｜{r['ctr']:.2f}／{r['ctr7']:.2f}%｜{r['cpc']:.0f}／{r['cpc7']:.0f}円（{r['t15']:.0f}円）｜{r['pr']:.2f}件（{r['o']}件）｜{r['move'].replace('出してから前半→後半: ', '前半→後半 ')}｜{why}")
 for h, v in ST.items():
     if v:
         P(f'  {h}')
         for l in v: P(l)
+P('')
+P('■ 広告セットごとの案内（こうだから → こうする｜見込みは計算上の目安〔円/日〕・大きい順）（2026-12-12 ユーザー「広告セット毎に詳細にこうだからこうするべきという案内」）')
+P('  見込みの式: 新しい動画＝日予算 × 倍率 ×（いちばん押されたクリック率 ÷ いまのクリック率 − 1）〔クリック率が戻りきった場合の上限〕／寄せる＝動かす額 ×（寄せる先の倍率 − この広告セットの倍率）／上げる・下げる＝動かす額 ×（倍率 − 1）〔効率が同じと置いた場合〕')
+G = []
+for r in ROWS:
+    bud = BUD.get(r['k'][1], 0); b = r.get('b'); h = r['h']; m = r['m']; note = ''
+    state = f"倍率 {m:.2f}（7日 {r['m7']:.2f}）・1人呼ぶ値段 {r['cpc']:.0f}円（倍率 1.5 の目標 {r['t15']:.0f}円）・来た100人の注文 {r['pr']:.2f}件"
+    long_ = ''
+    if b:
+        cb = win_cpm(r['k'], b[1], b[2])
+        long_ = f"いちばん押された14日（{b[1][5:]}〜{b[2][5:]}）→ いま: クリック率 {b[0]*100:.2f}% → {r['ctr']:.2f}%（×{r['ctr']/(b[0]*100):.2f}）・見せる値段 {cb:,.0f} → {r['cpm']:,.0f}円（×{r['cpm']/cb:.2f}）" if cb else ''
+    if h.startswith('①'): do = f"予算を寄せる先。毎朝の一覧で条件がそろえば +2割（+{0.2*bud:,.0f}円）"; est = 0.2 * bud * (m - 1); note = '効率が同じなら'
+    elif h.startswith('②'): do = 'そのまま（上げ下げは毎朝の一覧で）'; est = 0
+    elif h.startswith('③'): do = '新しい動画を別の広告セット（4,000円/日）で。今の広告セットは触らない'; est = bud * m * (b[0] * 100 / r['ctr'] - 1); note = 'クリック率が戻りきった場合の上限'
+    elif h.startswith('④'):
+        oth = [o for o in ROWS if o['p'] == r['p'] and o['k'] != r['k'] and o['m'] >= 1.5]
+        if oth: do = f"予算の2割（{0.2*bud:,.0f}円）を {oth[0]['name']} へ寄せる（基準8 の条件は毎朝の配分の計算で確かめる）"; est = 0.2 * bud * (oth[0]['m'] - m)
+        else:
+            do = '毎朝の一覧で下げる・止める（2日続けて 1.25 未満で −2割）'; est = -0.2 * bud * (m - 1)
+            note = '赤字の分が減る' if m < 1 else '黒字のうちは下げても利益は増えない＝悪い日が続いたときの赤字を小さくする手'
+    else: do = '判定日まで触らない'; est = 0
+    G.append((-est, f"  {r['name']}（日予算 {bud:,}円）｜こうだから: {state}｜{long_ + '｜' if long_ else ''}前の28日から {r['move']}｜{r['why']}｜→ こうする: {do}｜見込み {est:+,.0f}円/日{'（' + note + '）' if note else ''}"))
+for _, l in sorted(G): P(l)
 P('  ※ 予算を上げる・下げるは、これまでどおり毎朝の一覧（7日・基準）で決める。この表は「どこに手を入れるか」を見る用（14日・広告セットごと）')
 P(f'  ※ 倍率は広告セットごとの割り戻し（印の無い注文の分を商品ごとに足した）。注文 20件未満の広告セットは商品の平均の残る粗利で置いた。印が広告セットに結びつかなかった注文 {lost}件（28＋14日）')
 open(OUT, 'w', encoding='utf-8').write('\n'.join(out) + '\n')
