@@ -36,7 +36,7 @@
   広告 A 52592577642612・ACTIVE・審査 IN_REVIEW・配信 IN_PROCESS・creative 4682376745351338
   動画 7716856649280949510.mp4（asset 1174924095057097）・ボタン SHOP_NOW・リンク先 thickened-magic-cleaning-cloth-microfiber-surface-instant-po
   見出し 6本・本文 6本・設定 {'product_extensions': 'OPT_OUT', 'product_browsing': 'OPT_IN', 'advantage_plus_creative': 'OPT_OUT', 'text_translation': 'OPT_IN', 'creative_stickers': 'OPT_IN'}
-  11:24 の直読: キャンペーン PAUSED・配信 PAUSED
+  11:22 の直読: キャンペーン PAUSED・配信 PAUSED
 ■ 前のクリア仕上げガラスクロス（direct_cloth_2156_raw.json）: キャンペーン クリア仕上げガラスクロス（52589070241212・ENABLED）／広告セット クリア仕上げガラスクロス（52589070241412・8,000円・開始 None）
   広告 A 52589070334012・ACTIVE・審査 IN_REVIEW・配信 IN_PROCESS・creative 1481536843950206
   動画 7708486741509852434.mp4（asset 2751775005281126）・ボタン SHOP_NOW・リンク先 thickened-magic-cleaning-cloth-microfiber-surface-instant-po

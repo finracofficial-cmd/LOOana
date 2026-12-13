@@ -36,8 +36,8 @@ print('  本文が v4 と同じ:', [h in old['descriptions'] for h in new['descr
 print('  動画が v4 と同じ:', old.get('asset_id') == new.get('asset_id'))
 (cc, gc, ac), = ads('direct_cloth_v2_1121_raw.json')
 newc = show('クリア仕上げガラスクロス v2（12/13 11:21 の直読）', cc, gc, ac)
-camp = json.load(open('direct_cloth_v2_campaign_1124_raw.json', encoding='utf-8'))['data']['data']['results'][0]
-print(f"  11:24 の直読: キャンペーン {camp['status']}・配信 {camp['platform_details']['delivery_status']}")
+camp = json.load(open('direct_cloth_v2_campaign_1122_raw.json', encoding='utf-8'))['data']['data']['results'][0]
+print(f"  11:22 の直読: キャンペーン {camp['status']}・配信 {camp['platform_details']['delivery_status']}")
 for p in sorted(glob.glob('../../ic1127/cloth/*direct*raw.json')):
     try: o = ads(p)
     except Exception: continue
