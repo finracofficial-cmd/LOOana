@@ -1,0 +1,66 @@
+■ 変更履歴（このキャンペーンの分）
+  12/13 16:17:16 ユーザー Power Editor UPDATE_CAMPAIGN_BUDGET_SCHEDULING_STATE 車用ヒートシートクッション False
+  12/13 16:17:16 ユーザー Power Editor UPDATE_AD_SET_TARGET_SPEC 車用ヒートシートクッション 
+  12/13 16:17:16 ユーザー Power Editor UPDATE_AD_SET_OPTIMIZATION_GOAL 車用ヒートシートクッション コンバージョン
+  12/13 16:17:16 ユーザー Power Editor UPDATE_AD_SET_BID_STRATEGY 車用ヒートシートクッション LOWEST_COST_BID_STRATEGY
+  12/13 16:17:16 ユーザー Power Editor CREATE_AD_SET 車用ヒートシートクッション 8000
+  12/13 16:17:16 ユーザー Power Editor UPDATE_CAMPAIGN_GROUP_BUDGET_SCHEDULING_STATE 車用ヒートシートクッション False
+  12/13 16:17:16 ユーザー Power Editor CREATE_CAMPAIGN_GROUP 車用ヒートシートクッション 
+  12/13 16:17:18 ユーザー Power Editor CREATE_AD A 
+  12/13 16:17:35 ユーザー Power Editor UPDATE_AD_SET_RUN_STATUS 車用ヒートシートクッション アクティブ
+  12/13 16:17:36 ユーザー Power Editor UPDATE_BUDGET_FLEX_TOGGLE_STATUS 車用ヒートシートクッション True
+
+■ 直読（キャンペーン・広告セット・広告）
+  キャンペーン 52592597437612 車用ヒートシートクッション ENABLED 配信 ACTIVE
+  広告セット 52592597438012 車用ヒートシートクッション ENABLED 日予算 8000 開始 2026-12-13T16:17:16+0900 最適化 OFFSITE_CONVERSIONS
+  広告 52592597754212 A ACTIVE 審査 IN_REVIEW 配信 IN_PROCESS
+    creative 2355949658572191 動画 7704617512104742164.mp4（asset 1165944609521955）ボタン SHOP_NOW
+    リンク先 https://looty-japan.com/products/heated-car-seat-cushion-with-usb-port-for-home-use
+    見出し 6本／本文 5本
+      見出し: 期間限定セール中✨
+      見出し: 3段階の温度調節とタイマー付き✨
+      見出し: 温度調節と滑り止め付きの本格仕様✨
+      見出し: 3段階の温度調節と滑り止め付き✨
+      見出し: モバイルバッテリーでオフィスの椅子もポカポカに✨
+      見出し: モバイルバッテリーで自宅のソファも特等席に✨
+    product_extensions: OPT_IN
+    product_browsing: OPT_OUT
+    advantage_plus_creative: OPT_OUT
+    site_extensions: OPT_OUT
+    ads_with_benefits: OPT_IN
+    creative_stickers: OPT_IN
+    ほかの商品の名前: なし
+    「LOOTY」表記 5 回・「LOTTY」0 回
+
+■ Shopify の商品
+  商品 15645290037490 ACTIVE 登録 12/13 15:46 公開 12/13 16:01 テンプレート ketsuseat 在庫 29366
+    ベージュ 5980 円・原価 1614.0・在庫 8422・販売可 True
+    ブラック 5980 円・原価 1614.0・在庫 7645・販売可 True
+    ブラウン 5980 円・原価 1614.0・在庫 5045・販売可 True
+    グレー 5980 円・原価 1614.0・在庫 8254・販売可 True
+  売価 5980・原価 1614（27.0%）・1個の粗利 4366（73.0%）
+  選ぶ条件の原価 25% の線 1495 円 → 119 円超える
+
+■ 見る線
+  事故停止（今の基準6＝購入0のまま 1個の粗利×3）: 13,098 円／返事待ちの案（×1.5）: 6,549 円
+  倍率 1.25: 広告費1万円あたり 2.86 個
+  倍率 1.5: 広告費1万円あたり 3.44 個
+  倍率 1.86: 広告費1万円あたり 4.26 個
+  倍率 1.94: 広告費1万円あたり 4.44 個
+  利益率 30% に要る倍率 1.70・日予算 8000 で利益 1万円/日 に要る倍率 2.25
+  来た1人から残る粗利 170 円（12/13 の当たりの線）＝ 来た 25.7 人に 1 個
+
+■ 公開ページ（iPhone 13・計測の通信は止めた・page_check.js）
+  「ヒートシートクッション」 5 回
+  「カートに追加する」 1 回
+  「USB」 17 回
+  「モバイルバッテリー」 4 回
+  「5V」 0 回
+  「12V」 0 回
+  「シガー」 0 回
+  「PSE」 0 回
+  「充電」 0 回
+  ほかの商品の名前: なし（「チェア」はオフィスチェアなどの使い方の文）
+
+■ 日予算の合計（budget-snapshots の最後の行の日付＋この広告セット）
+  2026-12-13b の合計 163,800 ＋ 8,000 ＝ 171,800
