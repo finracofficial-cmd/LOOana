@@ -1,0 +1,47 @@
+■ 変更履歴（12/13・日本時間）
+  10:57:59 ユーザー UPDATE_AD_RUN_STATUS A（52592441284412） {"old_value": "アクティブ", "new_value": "削除済み", "campaign_id": 52592440552612, "run_status": {"old_value": 1, "new_value": 3
+  10:57:59 ユーザー UPDATE_AD_SET_RUN_STATUS 快適マジックインソール v4（52592440552612） {"old_value": "アクティブ", "new_value": "削除済み", "run_status": {"old_value": 1, "new_value": 3}, "type": "run_status"}
+  11:00:53 ユーザー UPDATE_CAMPAIGN_BUDGET_SCHEDULING_STATE 快適マジックインソール v4-2（52592575453612） {"new_value": false, "old_value": null, "type": "update_budget_schedule_state"}
+  11:00:53 ユーザー UPDATE_AD_SET_TARGET_SPEC 快適マジックインソール v4-2（52592575453612） {"old_value": [], "new_value": [{"content": "地域:", "children": ["日本"]}, {"content": "最低年齢:", "children": ["18"]}, {"cont
+  11:00:53 ユーザー UPDATE_AD_SET_OPTIMIZATION_GOAL 快適マジックインソール v4-2（52592575453612） {"new_value": "コンバージョン", "old_value": null, "type": "optimization_goal"}
+  11:00:53 ユーザー UPDATE_AD_SET_BID_STRATEGY 快適マジックインソール v4-2（52592575453612） {"old_value": null, "new_value": "LOWEST_COST_BID_STRATEGY", "additional_value": {"old_value": null, "new_value": null, 
+  11:00:53 ユーザー CREATE_AD_SET 快適マジックインソール v4-2（52592575453612） {"new_value": {"type": "payment_amount", "currency": "JPY", "new_value": 8000, "additional_type": "status_string", "addi
+  11:00:55 ユーザー CREATE_AD A（52592575454012） {"campaign_id": {"mutation_input": 52592575453612, "new": 52592575453612}}
+  11:01:11 ユーザー UPDATE_AD_SET_RUN_STATUS 快適マジックインソール v4-2（52592575453612） {"old_value": "処理待ち", "new_value": "アクティブ", "run_status": {"old_value": 17, "new_value": 1}, "type": "run_status"}
+  11:01:42 ユーザー UPDATE_AD_RUN_STATUS A（52592575454012） {"old_value": "処理待ち", "new_value": "承認待ち", "campaign_id": 52592575453612, "run_status": {"old_value": 17, "new_value": 9
+  11:05:41 Meta UPDATE_AD_RUN_STATUS A（52592575454012） {"old_value": "承認待ち", "new_value": "アクティブ", "campaign_id": 52592575453612, "run_status": {"old_value": 9, "new_value": 1
+  11:16:35 ユーザー UPDATE_CAMPAIGN_RUN_STATUS 快適マジックインソール v4（52592440552412） {"run_status": {"old_value": 15, "new_value": 1}, "old_value": "オフ", "new_value": "アクティブ", "type": "run_status"}
+  11:19:21 ユーザー UPDATE_CAMPAIGN_BUDGET_SCHEDULING_STATE クリア仕上げガラスクロスv2（52592577642812） {"new_value": false, "old_value": null, "type": "update_budget_schedule_state"}
+  11:19:21 ユーザー UPDATE_AD_SET_TARGET_SPEC クリア仕上げガラスクロスv2（52592577642812） {"old_value": [], "new_value": [{"content": "地域:", "children": ["日本"]}, {"content": "最低年齢:", "children": ["18"]}, {"cont
+  11:19:21 ユーザー UPDATE_AD_SET_OPTIMIZATION_GOAL クリア仕上げガラスクロスv2（52592577642812） {"new_value": "コンバージョン", "old_value": null, "type": "optimization_goal"}
+  11:19:21 ユーザー UPDATE_AD_SET_BID_STRATEGY クリア仕上げガラスクロスv2（52592577642812） {"old_value": null, "new_value": "LOWEST_COST_BID_STRATEGY", "additional_value": {"old_value": null, "new_value": null, 
+  11:19:21 ユーザー CREATE_AD_SET クリア仕上げガラスクロスv2（52592577642812） {"new_value": {"type": "payment_amount", "currency": "JPY", "new_value": 8000, "additional_type": "status_string", "addi
+  11:19:21 ユーザー UPDATE_CAMPAIGN_GROUP_BUDGET_SCHEDULING_STATE クリア仕上げガラスクロス v2（52592577642412） {"new_value": false, "old_value": null, "type": "update_budget_schedule_state"}
+  11:19:21 ユーザー CREATE_CAMPAIGN_GROUP クリア仕上げガラスクロス v2（52592577642412） {"type": "composite_data"}
+  11:19:23 ユーザー CREATE_AD A（52592577642612） {"campaign_id": {"mutation_input": 52592577642812, "new": 52592577642812}}
+  11:19:38 ユーザー UPDATE_BUDGET_FLEX_TOGGLE_STATUS クリア仕上げガラスクロス v2（52592577642412） {"new_value": true, "old_value": null, "type": "update_budget_flex_toggle_status"}
+  11:19:39 ユーザー UPDATE_AD_SET_RUN_STATUS クリア仕上げガラスクロスv2（52592577642812） {"old_value": "処理待ち", "new_value": "アクティブ", "run_status": {"old_value": 17, "new_value": 1}, "type": "run_status"}
+■ 快適マジックインソール v4（12/12 18:20 の直読）: キャンペーン 快適マジックインソール v4（52592440552412・ENABLED）／広告セット 快適マジックインソール v4（52592440552612・8,000円・開始 2026-12-12T18:05:27+0900）
+  広告 A 52592441284412・ACTIVE・審査 APPROVED・配信 ACTIVE・creative 1171804325435157
+  動画 1212.mp4（asset 1161924413505234）・ボタン SHOP_NOW・リンク先 soft-super-sports-shock-absorption-sweat-absorbent-sockliner
+  見出し 6本・本文 5本・設定 {'product_extensions': 'OPT_IN', 'product_browsing': 'OPT_OUT', 'advantage_plus_creative': 'OPT_OUT', 'text_translation': 'OPT_IN', 'creative_stickers': 'OPT_IN'}
+■ 快適マジックインソール v4-2（12/13 11:21 の直読）: キャンペーン 快適マジックインソール v4（52592440552412・ENABLED）／広告セット 快適マジックインソール v4-2（52592575453612・8,000円・開始 2026-12-13T11:00:53+0900）
+  広告 A 52592575454012・ACTIVE・審査 APPROVED・配信 ACTIVE・creative 1774925433572808
+  動画 20260330_oinarisama999_7623033998746406165_これマジできもちい 安すぎるから左下から見てみて.mp4（asset 1175906444927630）・ボタン SHOP_NOW・リンク先 soft-super-sports-shock-absorption-sweat-absorbent-sockliner
+  見出し 6本・本文 6本・設定 {'product_extensions': 'OPT_IN', 'product_browsing': 'OPT_OUT', 'advantage_plus_creative': 'OPT_OUT', 'text_translation': 'OPT_IN', 'creative_stickers': 'OPT_IN'}
+  見出しが v4 と同じ: [True, True, True, True, True, True]
+  本文が v4 と同じ: [True, True, True, True, True, False]
+  動画が v4 と同じ: False
+■ クリア仕上げガラスクロス v2（12/13 11:21 の直読）: キャンペーン クリア仕上げガラスクロス v2（52592577642412・PAUSED）／広告セット クリア仕上げガラスクロスv2（52592577642812・8,000円・開始 2026-12-13T11:19:21+0900）
+  広告 A 52592577642612・ACTIVE・審査 IN_REVIEW・配信 IN_PROCESS・creative 4682376745351338
+  動画 7716856649280949510.mp4（asset 1174924095057097）・ボタン SHOP_NOW・リンク先 thickened-magic-cleaning-cloth-microfiber-surface-instant-po
+  見出し 6本・本文 6本・設定 {'product_extensions': 'OPT_OUT', 'product_browsing': 'OPT_IN', 'advantage_plus_creative': 'OPT_OUT', 'text_translation': 'OPT_IN', 'creative_stickers': 'OPT_IN'}
+  11:24 の直読: キャンペーン PAUSED・配信 PAUSED
+■ 前のクリア仕上げガラスクロス（direct_cloth_2156_raw.json）: キャンペーン クリア仕上げガラスクロス（52589070241212・ENABLED）／広告セット クリア仕上げガラスクロス（52589070241412・8,000円・開始 None）
+  広告 A 52589070334012・ACTIVE・審査 IN_REVIEW・配信 IN_PROCESS・creative 1481536843950206
+  動画 7708486741509852434.mp4（asset 2751775005281126）・ボタン SHOP_NOW・リンク先 thickened-magic-cleaning-cloth-microfiber-surface-instant-po
+  見出し 6本・本文 6本・設定 {'product_extensions': 'OPT_OUT', 'product_browsing': 'OPT_IN', 'advantage_plus_creative': 'OPT_OUT', 'text_translation': 'OPT_IN', 'creative_stickers': 'OPT_IN'}
+  見出しが前と同じ: [True, True, True, True, True, True]
+  本文が前と同じ: [True, True, True, True, True, True]
+  動画が前と同じ: False
+  本文・見出しの言葉（v2）: {'車': 0, 'フロント': 0, 'ミラー': 0, '窓': 0, 'キッチン': 0, '鏡': 0}
