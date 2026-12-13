@@ -1,0 +1,19 @@
+■ 直読（15:48）: キャンペーン 快適マジックインソール v4（52592440552412・ENABLED）
+  広告セット 快適マジックインソール v4-2（52592575453612・日予算 8,000円・開始 2026-12-13）
+  広告 B 52592594340212・ACTIVE・審査 APPROVED・配信 ACTIVE・creative 2371885363351301
+    動画 1213.mp4（asset 4790290631207352）・ボタン SHOP_NOW・リンク先 soft-super-sports-shock-absorption-sweat-absorbent-sockliner-with-massage-function
+    見出し 6本・本文 6本
+  広告 A 52592575454012・ACTIVE・審査 APPROVED・配信 ACTIVE・creative 1774925433572808
+    動画 20260330_oinarisama999_7623033998746406165_これマジできもちい 安すぎるから左下から見てみて.mp4（asset 1175906444927630）・ボタン SHOP_NOW・リンク先 soft-super-sports-shock-absorption-sweat-absorbent-sockliner-with-massage-function
+    見出し 6本・本文 6本
+■ A と B の違い: 見出しが同じ True・本文が同じ True・動画が同じ False
+  設定が違う: ads_with_benefits A OPT_OUT ↔ B OPT_IN
+  設定が違う: site_extensions A OPT_OUT ↔ B OPT_IN
+■ 変更履歴（広告B・日本時間）
+  15:33:33 ユーザー CREATE_AD 
+  15:34:23 ユーザー UPDATE_AD_RUN_STATUS 承認待ち
+  15:39:03 Meta UPDATE_AD_RUN_STATUS アクティブ
+  15:47:19 Meta FIRST_DELIVERY_EVENT 配信開始
+■ 12/13 の数字（15:48 の取得・途中）
+  快適マジックインソール v4 / 広告 A: 広告費 1,162・表示 226・クリック 6・1人呼ぶ値段 194円・クリック率 2.65%・3秒まで見た 31.4%・見た人が押す 8.5%
+  快適マジックインソール v4-2 / 広告 A: 広告費 1,993・表示 588・クリック 9・1人呼ぶ値段 221円・クリック率 1.53%・3秒まで見た 30.1%・見た人が押す 5.1%
