@@ -1,0 +1,3 @@
+wide: 1600x900（2倍で保存）・フォント Noto Sans JP,Noto Sans JP,Noto Sans JP,Noto Sans JP,Noto Sans JP,Noto Sans JP,Noto Sans JP,Noto Sans JP,Noto Sans JP,Noto Sans JP,Noto Sans JP,Noto Sans JP,Noto Sans JP,Noto Sans JP,Noto Sans JP,Noto Sans JP・枠に収まる true → /home/user/LOOana/data/drafts/payment-methods-wide-2026-12-15.png
+square: 1080x1080（2倍で保存）・フォント Noto Sans JP,Noto Sans JP,Noto Sans JP,Noto Sans JP,Noto Sans JP,Noto Sans JP,Noto Sans JP,Noto Sans JP,Noto Sans JP,Noto Sans JP,Noto Sans JP,Noto Sans JP,Noto Sans JP,Noto Sans JP,Noto Sans JP,Noto Sans JP・枠に収まる true → /home/user/LOOana/data/drafts/payment-methods-square-2026-12-15.png
+使ったマーク: クレジットカード＝Visa・Mastercard・JCB・American Express／スマホ決済＝PayPay・Merpay・Apple Pay・Google Pay・Shop Pay／あと払い＝Paidy

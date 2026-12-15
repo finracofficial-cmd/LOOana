@@ -30,6 +30,8 @@ const BLOCK = /google-analytics|googletagmanager|facebook|fbevents|doubleclick|c
       const ov0 = await p.evaluate(() => { const w = innerWidth; const wide = [...document.querySelectorAll('body *')].filter(e => e.getBoundingClientRect().right > w + 1).slice(0, 3).map(e => e.tagName + '.' + [...e.classList].slice(0, 2).join('.')); return { over: document.documentElement.scrollWidth > w, wide }; });
       const btnTop0 = await p.evaluate(() => { const e = document.querySelector('product-form button[name="add"]'); return e && Math.round(e.getBoundingClientRect().top + scrollY); });
       const r = await p.evaluate(html => {
+        // お店に入っている版があれば先に外す（12/15 16:07 に本番に入った。新しい文言を確かめるとき用）
+        document.querySelectorAll('.looty-trust, #looty-trust-tpl, #looty-pay-extra, [data-looty-pay]').forEach(e => e.remove());
         const box = document.createElement('div'); box.innerHTML = html;
         // template・style はそのまま、script は動かすために作り直す
         [...box.childNodes].forEach(n => {
