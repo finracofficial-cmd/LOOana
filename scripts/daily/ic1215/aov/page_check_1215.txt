@@ -1,0 +1,1 @@
+washable-reusable-fuzz-remover {"bar":{"tag":"DIV","cls":"looty-jump","pos":"fixed","h":63,"w":390,"parts":["全国送料無料・30日返品OK","¥3,980","1個購入","商品を選ぶ ▼"],"visible":true},"topBadge":{"pos":"3%","text":" 13件のレビュー","avg":"4.92","n":"13"},"widget":{"pos":"84%","id":"judgeme_product_reviews"},"shownReviews":5,"verified":0,"btn":"13%","pageH":16229}
