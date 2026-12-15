@@ -7,7 +7,10 @@ let src = fs.readFileSync(snip, 'utf8')
   .replace(/\{%-? comment -?%\}[\s\S]*?\{%-? endcomment -?%\}/g, '')
   .replace(/\{%-? if template\.name == 'product' -?%\}/, '')
   .replace(/\{%-? endif -?%\}\s*$/, '')
-  .replace(/\{%-? for type in shop\.enabled_payment_types -?%\}[\s\S]*?\{%-? endfor -?%\}/, '<span data-fill-pay></span>');
+  .replace(/\{%-? for type in shop\.enabled_payment_types -?%\}[\s\S]*?\{%-? endfor -?%\}/, '<span data-fill-pay></span>')
+  // Shopify の支払いアイコン（payment_type_svg_tag）: 同じアイコン集の SVG（PAYICONS のフォルダ）を、class を付けてそのまま入れる
+  .replace(/\{%-? unless shop\.enabled_payment_types contains '(\w+)' -?%\}\{\{ '\1' \| payment_type_svg_tag: class: '([^']+)' \}\}\{%-? endunless -?%\}/g,
+    (_, name, cls) => fs.readFileSync(`${process.env.PAYICONS}/${name}.svg`, 'utf8').trim().replace('<svg ', `<svg class="${cls}" `));
 if (/\{%|\{\{/.test(src)) throw new Error('Liquid が残っている');
 const BLOCK = /google-analytics|googletagmanager|facebook|fbevents|doubleclick|clarity\.ms|tiktok|pinterest|monorail|\/api\/collect|web-pixels|trekkie|shopify-perf-kit|analytics/i;
 (async () => {
@@ -43,7 +46,7 @@ const BLOCK = /google-analytics|googletagmanager|facebook|fbevents|doubleclick|c
       await p.evaluate(() => {
         const blk = document.querySelector('.looty-trust');
         const slot = blk && blk.querySelector('[data-fill-pay]');
-        const icons = [...document.querySelectorAll('.list-payment svg, .footer__payment svg')];
+        const icons = [...document.querySelectorAll('.list-payment svg, .footer__payment svg')].filter(x => !x.closest('[data-looty-pay]'));
         if (slot) { icons.forEach(s => { const c = s.cloneNode(true); c.setAttribute('class', 'looty-trust__payicon'); slot.parentNode.insertBefore(c, slot); }); slot.remove(); }
       });
       await p.evaluate(() => { const t = document.getElementById('looty-trust-tpl'); /* もう一度入れようとしても増えない */ const n = document.querySelectorAll('.looty-trust').length; window.__n1 = n; });
@@ -70,7 +73,7 @@ const BLOCK = /google-analytics|googletagmanager|facebook|fbevents|doubleclick|c
         const bb = await blk.boundingBox();
         await p.screenshot({ path: `${outDir}/trust_${i}_${dev.replace(/\s/g, '')}.png`, clip: { x: 0, y: Math.max(0, bb.y - 140), width: p.viewportSize().width, height: Math.min(bb.height + 220, 900) } });
       }
-      const foot = await p.evaluate(() => { const ul = document.querySelector('.footer .list-payment') || document.querySelector('.list-payment'); if (!ul) return null; const r = ul.getBoundingClientRect(); return { items: ul.children.length, chips: ul.querySelectorAll('.looty-paychip').length, h: Math.round(r.height), w: Math.round(r.width), svgH: (ul.querySelector('svg') || {}).getBoundingClientRect ? Math.round(ul.querySelector('svg').getBoundingClientRect().height) : null }; });
+      const foot = await p.evaluate(() => { const ul = document.querySelector('.footer .list-payment') || document.querySelector('.list-payment'); if (!ul) return null; const r = ul.getBoundingClientRect(); return { items: ul.children.length, added: ul.querySelectorAll('[data-looty-pay]').length, names: [...ul.querySelectorAll('svg title')].map(t => t.textContent), h: Math.round(r.height), w: Math.round(r.width), svgH: (ul.querySelector('svg') || {}).getBoundingClientRect ? Math.round(ul.querySelector('svg').getBoundingClientRect().height) : null }; });
       fs.appendFileSync(__dirname + '/inject_check_1215.txt', '');
       out.push('  フッター: ' + JSON.stringify(foot));
       if (foot) { const r2 = await p.evaluate(() => { const ul = document.querySelector('.footer .list-payment') || document.querySelector('.list-payment'); const r = ul.getBoundingClientRect(); return { y: r.top + scrollY, h: r.height }; }); await p.screenshot({ fullPage: true, path: `${outDir}/footer_${i}_${dev.replace(/\s/g, '')}.png`, clip: { x: 0, y: Math.max(0, r2.y - 60), width: p.viewportSize().width, height: r2.h + 140 } }); }
