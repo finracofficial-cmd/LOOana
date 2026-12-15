@@ -1,0 +1,149 @@
+https://looty-japan.com/products/nano-fine-fiber-defogging-and-windproof-window-cleaning-brush
+{
+ "H": 13631,
+ "addY": 2047,
+ "hits": [
+  {
+   "w": "支払い方法",
+   "y": 2158,
+   "pct": 16,
+   "text": "別のお支払い方法",
+   "tag": "A",
+   "cls": "shopify-payment-button__more-options"
+  },
+  {
+   "w": "お支払い",
+   "y": 2158,
+   "pct": 16,
+   "text": "別のお支払い方法",
+   "tag": "A",
+   "cls": "shopify-payment-button__more-options"
+  },
+  {
+   "w": "Apple Pay",
+   "y": 0,
+   "pct": 0,
+   "text": "Apple Pay",
+   "tag": "title",
+   "cls": "[object SVGAnimatedString]"
+  },
+  {
+   "w": "Google Pay",
+   "y": 0,
+   "pct": 0,
+   "text": "Google Pay",
+   "tag": "title",
+   "cls": "[object SVGAnimatedString]"
+  },
+  {
+   "w": "Shop Pay",
+   "y": 0,
+   "pct": 0,
+   "text": "Shop Pay",
+   "tag": "title",
+   "cls": "[object SVGAnimatedString]"
+  }
+ ],
+ "imgs": [
+  {
+   "lab": "Apple Pay",
+   "y": 13375
+  },
+  {
+   "lab": "Google Pay",
+   "y": 13375
+  },
+  {
+   "lab": "JCB",
+   "y": 13375
+  },
+  {
+   "lab": "Mastercard",
+   "y": 13375
+  },
+  {
+   "lab": "Shop Pay",
+   "y": 13375
+  },
+  {
+   "lab": "Visa",
+   "y": 13409
+  }
+ ],
+ "looty_pay": false
+}
+
+https://looty-japan.com/products/car-day-and-night-sun-goggles
+{
+ "H": 13968,
+ "addY": 1929,
+ "hits": [
+  {
+   "w": "支払い方法",
+   "y": 2040,
+   "pct": 15,
+   "text": "別のお支払い方法",
+   "tag": "A",
+   "cls": "shopify-payment-button__more-options"
+  },
+  {
+   "w": "お支払い",
+   "y": 2040,
+   "pct": 15,
+   "text": "別のお支払い方法",
+   "tag": "A",
+   "cls": "shopify-payment-button__more-options"
+  },
+  {
+   "w": "Apple Pay",
+   "y": 0,
+   "pct": 0,
+   "text": "Apple Pay",
+   "tag": "title",
+   "cls": "[object SVGAnimatedString]"
+  },
+  {
+   "w": "Google Pay",
+   "y": 0,
+   "pct": 0,
+   "text": "Google Pay",
+   "tag": "title",
+   "cls": "[object SVGAnimatedString]"
+  },
+  {
+   "w": "Shop Pay",
+   "y": 0,
+   "pct": 0,
+   "text": "Shop Pay",
+   "tag": "title",
+   "cls": "[object SVGAnimatedString]"
+  }
+ ],
+ "imgs": [
+  {
+   "lab": "Apple Pay",
+   "y": 13712
+  },
+  {
+   "lab": "Google Pay",
+   "y": 13712
+  },
+  {
+   "lab": "JCB",
+   "y": 13712
+  },
+  {
+   "lab": "Mastercard",
+   "y": 13712
+  },
+  {
+   "lab": "Shop Pay",
+   "y": 13712
+  },
+  {
+   "lab": "Visa",
+   "y": 13746
+  }
+ ],
+ "looty_pay": false
+}
