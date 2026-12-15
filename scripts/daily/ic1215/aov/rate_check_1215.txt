@@ -1,0 +1,6 @@
+==== iPhone 13 washable-reusable-fuzz-remover
+  {"count":1,"text":"★\n4.9\n口コミ13件\n›","badge":"4.92・13件","barH":68,"infoW":143,"rateW":143,"fits":true}
+  バーの高さ 入れる前 63px → 後 68px・押したあと口コミ欄の上端は画面の上から 12px・エラー 前 5 → 後 10（増えた分: ["Cannot set properties of null (setting 'textContent')"]）
+==== iPhone SE washable-reusable-fuzz-remover
+  {"count":1,"text":"★\n4.9\n口コミ13件\n›","badge":"4.92・13件","barH":68,"infoW":143,"rateW":143,"fits":true}
+  バーの高さ 入れる前 63px → 後 68px・押したあと口コミ欄の上端は画面の上から 12px・エラー 前 5 → 後 10（増えた分: ["Cannot set properties of null (setting 'textContent')"]）
