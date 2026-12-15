@@ -1,0 +1,104 @@
+{%- comment -%} LOOTY 安心の4項目と支払い方法の表示（2026-12-15）。中身はお店のポリシーと決済の設定に合わせた事実だけ {%- endcomment -%}
+{%- comment -%} ① すべてのページ: いちばん下の支払いマークの並びに PayPay・メルペイ・ペイディ を足す（カードのマークはテーマのものをそのまま使う） {%- endcomment -%}
+<style>
+  .looty-paychip { display: inline-flex; align-items: center; justify-content: center; gap: .2rem; height: 2.4rem; min-width: 3.8rem; padding: 0 .5rem; border-radius: 3px; background: #fff; font-size: 1rem; font-weight: 700; line-height: 1; white-space: nowrap; }
+  .looty-paychip small { font-size: .85rem; font-weight: 400; }
+  .looty-paychip--paypay { color: #ff0033; }
+  .looty-paychip--merpay { color: #e60012; }
+  .looty-paychip--paidy { color: #a6006b; }
+</style>
+<script>
+  (function () {
+    function put() {
+      var ul = document.querySelector('.footer .list-payment') || document.querySelector('.list-payment');
+      if (!ul || ul.querySelector('.looty-paychip')) return;
+      [['paypay', 'PayPay'], ['merpay', 'メルペイ'], ['paidy', 'ペイディ<small>あと払い</small>']].forEach(function (x) {
+        var li = document.createElement('li');
+        li.className = 'list-payment__item';
+        li.innerHTML = '<span class="looty-paychip looty-paychip--' + x[0] + '">' + x[1] + '</span>';
+        ul.appendChild(li);
+      });
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', put); else put();
+  })();
+</script>
+{%- comment -%} ② 商品ページだけ: 「まとめ買いの案内」と質問欄のあいだに、安心の4項目と支払い方法の一覧 {%- endcomment -%}
+{%- if template.name == 'product' -%}
+<template id="looty-trust-tpl">
+  <div class="looty-trust">
+    <p class="looty-trust__head">安心してお買い物いただくために</p>
+    <div class="looty-trust__grid">
+      <div class="looty-trust__card">
+        <span class="looty-trust__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="13" width="4" height="6" rx="1.5"/><rect x="17" y="13" width="4" height="6" rx="1.5"/><path d="M19 19c0 1.5-1.5 2.5-4 2.5h-2"/></svg></span>
+        <p class="looty-trust__title">安心のサポート</p>
+        <p class="looty-trust__text">ご質問はお問い合わせフォームへ。メールでお返事します。</p>
+      </div>
+      <div class="looty-trust__card">
+        <span class="looty-trust__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2.5" y="5" width="15" height="11" rx="2"/><path d="M2.5 9h15"/><rect x="14" y="14" width="7.5" height="6" rx="1.2"/><path d="M15.7 14v-1.6a2.05 2.05 0 0 1 4.1 0V14"/></svg></span>
+        <p class="looty-trust__title">安全な決済</p>
+        <p class="looty-trust__text">お支払いは、暗号化された決済画面で行います。</p>
+      </div>
+      <div class="looty-trust__card">
+        <span class="looty-trust__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2.5 6.5h11v9h-11z"/><path d="M13.5 9.5h4l3 3v3h-7z"/><circle cx="6.5" cy="17" r="1.8"/><circle cx="17" cy="17" r="1.8"/></svg></span>
+        <p class="looty-trust__title">追跡つき配送</p>
+        <p class="looty-trust__text">全国送料無料。すべてのご注文に追跡番号が付きます。</p>
+      </div>
+      <div class="looty-trust__card">
+        <span class="looty-trust__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.5l7.5 3v5.5c0 4.6-3.2 8.6-7.5 10-4.3-1.4-7.5-5.4-7.5-10V5.5z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span>
+        <p class="looty-trust__title">不良・破損の対応</p>
+        <p class="looty-trust__text">届いた商品に不良・破損があれば、ご購入から30日以内にご連絡ください。</p>
+      </div>
+    </div>
+    <div class="looty-trust__paybox">
+      <p class="looty-trust__paylabel">ご利用いただけるお支払い方法</p>
+      <div class="looty-trust__pay">
+        {%- for type in shop.enabled_payment_types -%}{{ type | payment_type_svg_tag: class: 'looty-trust__payicon' }}{%- endfor -%}
+      </div>
+      <div class="looty-trust__pay">
+        <span class="looty-trust__chip looty-trust__chip--paypay">PayPay</span>
+        <span class="looty-trust__chip looty-trust__chip--merpay">メルペイ</span>
+        <span class="looty-trust__chip looty-trust__chip--paidy">ペイディ<small>あと払い</small></span>
+      </div>
+    </div>
+  </div>
+</template>
+<style>
+  .looty-trust { margin: 1.6rem 0 2rem; }
+  .looty-trust__head { margin: 0 0 1rem; text-align: center; font-size: 1.5rem; font-weight: 700; color: rgb(18, 18, 18); letter-spacing: .02em; }
+  .looty-trust__grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: .8rem; }
+  @media screen and (min-width: 750px) { .looty-trust__grid { grid-template-columns: repeat(4, 1fr); } }
+  .looty-trust__card { border: 1px solid rgba(222, 178, 109, .6); border-radius: 10px; background: #fff; padding: 1.1rem .8rem 1rem; text-align: center; }
+  .looty-trust__icon { display: inline-flex; align-items: center; justify-content: center; width: 4.2rem; height: 4.2rem; border-radius: 50%; background: rgba(222, 178, 109, .14); margin-bottom: .5rem; }
+  .looty-trust__icon svg { width: 2.4rem; height: 2.4rem; fill: none; stroke: rgb(184, 140, 72); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+  .looty-trust__title { margin: 0 0 .3rem; font-size: 1.35rem; font-weight: 700; color: rgb(18, 18, 18); line-height: 1.35; }
+  .looty-trust__text { margin: 0; font-size: 1.15rem; line-height: 1.55; color: rgba(18, 18, 18, .7); }
+  .looty-trust__paybox { margin-top: 1.2rem; padding: 1rem .8rem; border-radius: 10px; background: rgba(222, 178, 109, .08); }
+  .looty-trust__paylabel { margin: 0 0 .7rem; text-align: center; font-size: 1.25rem; font-weight: 700; color: rgb(18, 18, 18); }
+  .looty-trust__pay { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .5rem; }
+  .looty-trust__pay + .looty-trust__pay { margin-top: .6rem; }
+  .looty-trust__payicon { width: 3.4rem; height: 2.2rem; }
+  .looty-trust__chip { display: inline-flex; align-items: center; gap: .3rem; height: 2.2rem; padding: 0 .8rem; border-radius: 4px; border: 1px solid; background: #fff; font-size: 1.15rem; font-weight: 700; line-height: 1; white-space: nowrap; }
+  .looty-trust__chip small { font-size: .95rem; font-weight: 400; }
+  .looty-trust__chip--paypay { color: #ff0033; }
+  .looty-trust__chip--merpay { color: #e60012; }
+  .looty-trust__chip--paidy { color: #a6006b; }
+</style>
+<script>
+  (function () {
+    function put() {
+      if (document.querySelector('.looty-trust')) return;
+      var tpl = document.getElementById('looty-trust-tpl');
+      var cont = document.querySelector('.product__info-container');
+      var form = cont && cont.querySelector('product-form');
+      if (!tpl || !cont || !form) return;
+      var blk = form;
+      while (blk.parentElement && blk.parentElement !== cont) blk = blk.parentElement;
+      var anchor = blk.nextElementSibling;
+      while (anchor && !anchor.classList.contains('product__accordion')) anchor = anchor.nextElementSibling;
+      if (!anchor) return;
+      cont.insertBefore(tpl.content.cloneNode(true), anchor);
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', put); else put();
+  })();
+</script>
+{%- endif -%}

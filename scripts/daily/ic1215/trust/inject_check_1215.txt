@@ -1,0 +1,9 @@
+==== iPhone 13 soft-silicone-car-squeegee-integrated-wi
+{"count":1,"top":2237,"h":446,"w":360,"prev":"product__text inline-richtext｜ 🛒 まとめ買いがおトク！2本で10%OFF・3本で15%","next":"product__accordion accordion quick-add-hidden｜✅ 洗車後の水垢・水シミ対策に使えますか","btnTop":1873,"cards":[145,145,145,145],"pay":7,"pageH":13029,"overflowX":false,"btnTop0":1873,"overflowBefore":{"over":false,"wide":["DIV.announcement-marquee-track","SPAN.marquee-item","SPAN.marquee-item"]},"errsBefore":4,"errsAfter":4,"errs":["Cannot set properties of null (setting 'textContent')"]}
+  フッター: {"items":10,"chips":3,"h":78,"w":320,"svgH":24}
+==== iPhone SE soft-silicone-car-squeegee-integrated-wi
+{"count":1,"top":2466,"h":464,"w":290,"prev":"product__text inline-richtext｜ 🛒 まとめ買いがおトク！2本で10%OFF・3本で15%","next":"product__accordion accordion quick-add-hidden｜✅ 洗車後の水垢・水シミ対策に使えますか","btnTop":2048,"cards":[145,145,162,162],"pay":7,"pageH":13985,"overflowX":true,"btnTop0":2048,"overflowBefore":{"over":true,"wide":["DIV.announcement-marquee-track","SPAN.marquee-item","SPAN.marquee-item"]},"errsBefore":4,"errsAfter":4,"errs":["Cannot set properties of null (setting 'textContent')"]}
+  フッター: {"items":10,"chips":3,"h":112,"w":250,"svgH":24}
+==== iPhone 13 washable-reusable-fuzz-remover
+{"count":1,"top":2413,"h":446,"w":360,"prev":"product__text inline-richtext｜🛒 まとめ買いがおトク！2個で10%OFF・3個で15%O","next":"product__accordion accordion quick-add-hidden｜✅ 本当に10秒でツルスベになりますか？","btnTop":2049,"cards":[145,145,145,145],"pay":7,"pageH":16199,"overflowX":false,"btnTop0":2049,"overflowBefore":{"over":false,"wide":["DIV.announcement-marquee-track","SPAN.marquee-item","SPAN.marquee-item"]},"errsBefore":4,"errsAfter":4,"errs":["Cannot set properties of null (setting 'textContent')"]}
+  フッター: {"items":10,"chips":3,"h":78,"w":320,"svgH":24}
