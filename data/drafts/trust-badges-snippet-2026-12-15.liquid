@@ -95,25 +95,37 @@
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', put); else put();
   })();
 </script>
-{%- comment -%} ③ 商品ページだけ: 下の追従バー（.looty-jump）の左上に「★4.9 口コミ13件 ›」を出し、押すと口コミ欄（#judgeme_product_reviews）へ移る。数字はページの上の Judge.me の★と同じもの。口コミが0件のページには出さない（2026-12-15） {%- endcomment -%}
+{%- comment -%} ③ 商品ページだけ（2026-12-15・第2版）: 下の追従バー（.looty-jump・11/19 にフッターのカスタムLiquidで入れたもの）の左上に「★4.9 口コミ13件 ›」を出し、押すと口コミ欄（#judgeme_product_reviews）へ移る。口コミ欄が画面に入っている間はバーを隠す（それ以外の出る・隠れるはバーの元の動きのまま）。数字はページの上の Judge.me の★と同じもの。口コミが0件のページには★を出さない。バーの元のコードは触らない {%- endcomment -%}
 <style>
   .looty-jump__rate { display: inline-flex; align-items: center; gap: 3px; font-size: 11px; line-height: 1.3; color: #555; text-decoration: none; white-space: nowrap; }
   .looty-jump__rate b { color: #e8a317; font-weight: 700; }
   .looty-jump__rate span { color: #111; font-weight: 700; }
   .looty-jump__rate u { text-underline-offset: 2px; }
+  @media screen and (max-width: 749px) {
+    body .looty-jump.looty-jump--rv { transform: translateY(110%); }
+  }
 </style>
 <script>
   (function () {
-    var tries = 0;
+    var tries = 0, watching = false;
     function put() {
-      var info = document.querySelector('.looty-jump .looty-jump__info');
+      var bar = document.getElementById('looty-jump');
+      var info = bar && bar.querySelector('.looty-jump__info');
+      var target = document.getElementById('judgeme_product_reviews');
+      if (!info || !target) { if (++tries < 20) setTimeout(put, 500); return; }
+      // 口コミ欄が画面の上7割に入っている間は、バーを下へ隠す
+      if (!watching && 'IntersectionObserver' in window) {
+        watching = true;
+        new IntersectionObserver(function (entries) {
+          bar.classList.toggle('looty-jump--rv', entries[0].isIntersecting);
+        }, { rootMargin: '0px 0px -30% 0px' }).observe(target);
+      }
       var badge = document.querySelector('.jdgm-prev-badge[data-average-rating]');
-      if (!info || !badge) { if (++tries < 20) setTimeout(put, 500); return; }
+      if (!badge) { if (++tries < 20) setTimeout(put, 500); return; }
       if (info.querySelector('.looty-jump__rate')) return;
       var avg = parseFloat(badge.getAttribute('data-average-rating'));
       var n = parseInt(badge.getAttribute('data-number-of-reviews'), 10);
-      var target = document.getElementById('judgeme_product_reviews');
-      if (!(n > 0) || !(avg > 0) || !target) return;
+      if (!(n > 0) || !(avg > 0)) return;
       var a = document.createElement('a');
       a.className = 'looty-jump__rate';
       a.href = '#judgeme_product_reviews';
