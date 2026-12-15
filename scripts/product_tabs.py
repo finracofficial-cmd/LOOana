@@ -415,8 +415,15 @@ for r in csv.DictReader(open(SALES, encoding='utf-8')):
 A = collections.defaultdict(lambda: collections.defaultdict(float))            # [campaign][date] = cost
 # 同じ商品を別キャンペーン（v2）で出し直したものは、元のキャンペーン名にまとめる（2026-11-14〜）
 ALIAS = {'スマートノーズEMS美顔器v2':'スマートノーズEMS美顔器', '携帯電動シェーバーv2':'携帯電動シェーバー', '高見えレザーヘッドレストフックv2':'高見えレザーヘッドレストフック', '高見えレザーヘッドレストフックv3':'高見えレザーヘッドレストフック', '高見えレザーヘッドレストフックv4':'高見えレザーヘッドレストフック', '快適マジックインソールv2':'快適マジックインソール', '快適マジックインソール v3':'快適マジックインソール'}
+def _camp(c):
+    # 出し直し（末尾が v2・V2・v3… のキャンペーン）は元の名前にまとめる（2026-12-15: ALIAS に無い v2 が商品の広告費から漏れていたのを直した）
+    if c in ALIAS: return ALIAS[c]
+    t = c.rstrip(); i = len(t)
+    while i > 0 and t[i - 1] in '0123456789': i -= 1
+    if 0 < i < len(t) and t[i - 1] in 'vV': return t[:i - 1].rstrip()
+    return c
 for r in csv.DictReader(open(AD, encoding='utf-8')):
-    A[ALIAS.get(r['campaign'], r['campaign'])][r['date']] += float(r['cost'])
+    A[_camp(r['campaign'])][r['date']] += float(r['cost'])
 B = collections.defaultdict(lambda: collections.defaultdict(int))              # [campaign][date] = daily budget
 for r in csv.DictReader(open(SNAP, encoding='utf-8')):
     B[ALIAS.get(r['campaign'], r['campaign'])][r['snapshot_date']] += int(r['daily_budget'])
