@@ -12,6 +12,7 @@
    `{ blog(id: "gid://shopify/Blog/102255919346") { articles(first: 100) { nodes { title handle tags } pageInfo { hasNextPage endCursor } } } }`（hasNextPage が true なら after で続きを取る）
 2. 直近30日に売れた商品を数える（ShopifyQL）:
    `FROM sales SHOW net_items_sold GROUP BY product_title SINCE -30d UNTIL -1d ORDER BY net_items_sold DESC LIMIT 25`
+   - 「VIP特典」「優先配送」は商品ではないので外す。商品の handle は `products(first: 5, query: "title:*<【】と LOOTY を除いた名前>*") { nodes { title handle status totalInventory } }` で引く
 3. 選び方: 売れた上位から、**タグ aeo-qa の記事がまだ少ない商品**を優先して5商品（1日に同じ商品は1本まで）。在庫が0・ACTIVE でない商品は外す。季節（12〜2月なら冬・年末の掃除・結露・帰省の運転・寒さ）に合う悩みがある商品を先にする。
 4. 優先する悩みの例（まだ記事が無ければ）: 冬の朝の内窓のくもり（伸縮ガラスクリーナー）・洗車後の水滴（ワイド水切りワイパー）・雨の日のミラーの見えにくさ（クリアビューレインガードフィルム）・西日と対向車のまぶしさ（2WAY防眩サンバイザー）・スマホホルダーが落ちる（W固定スマホ車載ホルダー／360°マルチクリップ車載スマホホルダー）・年末の車内掃除（4-in-1マルチクリーナー）・ドアを隣の車に当てない（マグネットドアクッション）・拭き跡が残る（クリア仕上げガラスクロス）・ドアポケットが散らかる（高見えレザードアポケット）・立ち仕事の足の疲れ（快適マジックインソール）
 
