@@ -1,0 +1,25 @@
+■ 静電気ペット毛取りグローブ（新商品・12/16）
+Meta: キャンペーン 52593243969412（ENABLED・ACTIVE）・広告セット 52593243969612・日予算 8000・開始 2026-12-16T22:38:52+0900
+広告A 52593244358012（ACTIVE・審査 IN_REVIEW・配信 IN_PROCESS）・creative 1134406516251632・動画 1216 (1).mp4（asset 1176990261482066）
+投稿 122168716845157201・ボタン SHOP_NOW・リンク先 https://looty-japan.com/products/pet-hair-remover-mitt-pet-hair-remover-gloves-deshedding-brush-glove-for-dog-cat-rabbit-with-long-short-curly-hair
+見出し 6本・本文 6本（1本目の見出し: 期間限定セール中✨）
+  product_extensions: OPT_OUT
+  product_browsing: OPT_IN
+  advantage_plus_creative: OPT_OUT
+  ads_with_benefits: OPT_IN
+  site_extensions: OPT_OUT
+  creative_stickers: OPT_IN
+  text_translation: OPT_IN
+Shopify: 商品 15661589954802・作成 2026-12-16T05:56:17Z（UTC）・公開 2026-12-16T08:28:21Z（UTC）・ACTIVE・テンプレート petcleaner・在庫 7686
+  1個入り: 3,980円（比較価格 9980）・原価 582・在庫 7686
+1個の粗利 3,398円（粗利率 85.4%・原価率 14.6%・選ぶ条件の 25% は 995円）
+公開ページ（iPhone 13・計測の通信は止めた・カートは押していない）: HTTP 200・3,980円・「カートに追加する」は押せる状態・ほかの商品の名前 なし・広告の文の数字（5mm・約24×18cm・水洗い・替えテープ代0円）はページにある
+■ 見る線
+事故停止（基準6・粗利×1.5・12/16 から）5,097円
+  倍率 1.25: 広告費1万円あたり 3.68個
+  倍率 1.5: 広告費1万円あたり 4.41個
+  倍率 1.86: 広告費1万円あたり 5.47個
+  倍率 1.94: 広告費1万円あたり 5.71個
+利益率30% に要る倍率 1.54・日予算 8,000 で利益 1万円/日に要る倍率 2.25
+来た1人から残る粗利 170円なら 来た 20.0人に1個／1人呼ぶ値段 110円（新しい広告のふつう）なら倍率 1.25 に来た 24.7人に1個
+2日目の確認 12/18 朝（12/17 の終日まで。12/16 の配信は1時間ほど）・丸2日 12/19 朝・7日 12/23 朝（12/16〜12/22）・3-A は 12/18 朝から
