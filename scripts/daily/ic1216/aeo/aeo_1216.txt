@@ -1,0 +1,23 @@
+# 2026-12-16 ユーザー「aiの推薦にさ、うちの商品が出るようにaeoしたい」 — 今の状態の確認（読み取りだけ・お店は変えていない）
+
+## お店の側（12/16 01時台に公開ページを取得）
+- robots.txt: AI のクローラーを止める行なし（User-agent: * と adsbot-google のふつうの決まりだけ）
+- GPTBot・OAI-SearchBot・PerplexityBot・ClaudeBot・Google-Extended の名前で商品ページを開くと、どれも 200（止められていない）
+- /llms.txt・/.well-known/ucp は Shopify が自動で出している（AI の買い物代理が商品を探す・カートを作る入口。UCP 2026-08-25 版・MCP の窓口あり）
+- 販売チャネル（publications）: オンラインストア・Shop・POS・Google・TikTok・Facebook。Agentic storefronts のチャネル名は一覧に出ない（管理画面で確かめる）
+- 商品ページの構造化データ（ワイド水切りワイパー）: Product（name・brand LOOTY・offers 3,980円 在庫あり・sku・image・description）＋ Organization。aggregateRating（星の数）・配送・返品の項目は無い
+  - name は「【本日終了⏰】【累計15万台突破🏆】LOOTY ワイド水切りワイパー 【顧客満足度No.1獲得商品🥇】【全国送料無料🚗】」＝<title>・og:title も同じ
+  - description は「毎日のカーケアが生まれ変わる✨ ❌ その洗車後に残る水滴と…」から始まる（何の商品か・寸法・素材が先頭に無い）
+  - 商品の SEO タイトル・SEO 説明は空・商品カテゴリーは「カテゴリーなし」・商品タイプ「車水吹き」
+
+## AI から来た人（Shopify の sessions・utm_source）
+- 9/15〜12/15（3か月）: chatgpt.com 45来訪・購入 2／openai 19来訪・購入 3（来訪全体の約 0.02%）
+- 月ごと（chatgpt.com＋openai）: 6月 8来訪・購入1／7月 19・1／8月 21・0／9月 36・3／10月 18・3／11月 21・1／12/1〜15 8・0
+- 着いたページ: ナノガラス脱毛パッド 10（購入2）・トップ 10（2）・お問い合わせ 8・360°マルチクリップ車載スマホホルダー 5・ブログ「ファスナー修理キット」4・ほかブログ記事3本 各1
+- 検索（参考・同じ3か月）: google 2,569来訪・購入139／yahoo! 973・67／bing 98・6。perplexity・gemini・copilot・claude の名前の入口は 0
+- お問い合わせ・利用規約に直接着いた来訪がある＝AI に店のことを聞いた人が確かめに来た形かもしれない（未確認）
+
+## 外の情報（Web・LOOTY のデータではない）
+- Shopify の Agentic storefronts: ChatGPT・Google AI Mode／Gemini・Microsoft Copilot・Meta で見つけて買えるしくみ。条件を満たす店は既定でオン。チャット内で決済まで終わる形は 11か国の買い手向け（日本が入っているかは未確認・日本は時間がかかるという国内の記事あり）。ChatGPT は見つけてもらってお店のサイトで買う形
+- Google の AI モード・Gemini の商品は Merchant Center の商品データ（Shopping Graph）から。Merchant Center に AI 経由の表示のインサイトが入り始めている（2026-05 の公式ヘルプ）
+- ChatGPT の商品の並びは Google の検索の商品の上位と多く重なるという調査がある（国内の解説記事の引用・1件）
