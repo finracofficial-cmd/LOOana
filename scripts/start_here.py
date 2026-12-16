@@ -127,6 +127,11 @@ for p, ks in byp.items():
                 CURS[(p, k)]['late'] = y
             else:
                 PREVS.pop((p, k), None)
+# サイト平均の1人呼ぶ値段（今の14日・全部の広告の 広告費 ÷ クリック。2026-12-16 ユーザー「サイト全体の平均という指標も大事」→ クリック率ではなく1人呼ぶ値段で比べる）
+_sc = sum(M[kk].get(d, [0, 0, 0, 0])[0] for kk in M for d in CUR); _sk = sum(M[kk].get(d, [0, 0, 0, 0])[2] for kk in M for d in CUR)
+_si = sum(M[kk].get(d, [0, 0, 0, 0])[1] for kk in M for d in CUR)
+SITE = _sc / _sk if _sk else 0; SITE_CPM = _sc / _si * 1000 if _si else 0; SITE_CTR = _sk / _si * 100 if _si else 0
+HIGH = 1.2   # サイト平均のこの倍以上＝新しい動画で安く呼べる見込みがある側（直前の広告が平均の ×1.2 以上だった27本は 18本が安くなった・真ん中 ×0.87／平均並み以下の28本は 6本・ic1216/avg/avg_benchmark_1216.txt）
 import re
 def name(p, k):
     c = k[0]
@@ -138,7 +143,8 @@ out = []
 def P(s=''): out.append(s)
 P(f'■ どこから手をつけるか（{END} の時点・今 {CUR[0][5:]}〜{CUR[-1][5:]} の14日 ↔ その前の28日 {PREV[0][5:]}〜{PREV[-1][5:]}）')
 P('  式: 倍率 ＝ 来た1人から残る粗利 ÷ 1人呼ぶ値段／1人呼ぶ値段 ＝ 見せる値段 ÷（クリック率×10）／残る粗利 ＝ 来た100人の注文 × 1注文の粗利 ÷ 100')
-P('  広告セット｜日予算｜倍率｜見せる値段｜クリック率｜1人呼ぶ値段｜来た100人の注文｜1注文の粗利｜残る粗利｜目標の1人呼ぶ値段（1.5／1.69）｜前の28日から｜手をつける所')
+P(f'  サイト平均（今の14日・全部の広告）: 見せる値段 {SITE_CPM:,.0f}円・クリック率 {SITE_CTR:.2f}%・1人呼ぶ値段 {SITE:.0f}円。比べるのは1人呼ぶ値段（クリック率の平均は、見せる値段の高い相手ほど高く出るので物差しにしない）')
+P('  広告セット｜日予算｜倍率｜見せる値段｜クリック率｜1人呼ぶ値段（サイト平均比）｜来た100人の注文｜1注文の粗利｜残る粗利｜目標の1人呼ぶ値段（1.5／1.69）｜前の28日から｜手をつける所')
 lines = []; TGT = []; ROWS = []
 for (p, k), x in CURS.items():
     q = PREVS.get((p, k)); y = x.get('late') or x
@@ -174,8 +180,8 @@ for (p, k), x in CURS.items():
     TGT.append((cpc / t169 if t169 else 9, (p, k), cpm, ctr, x['gpc']))
     z = W7.get((p, k)); m7 = (z['gpc'] / (z['cost'] / z['clk'])) if z and z['clk'] and z['cost'] else 0
     cpm7 = z['cost'] / z['imp'] * 1000 if z and z['imp'] else 0; ctr7 = z['clk'] / z['imp'] * 100 if z and z['imp'] else 0; cpc7 = z['cost'] / z['clk'] if z and z['clk'] else 0
-    ROWS.append(dict(cpm7=cpm7, ctr7=ctr7, cpc7=cpc7, p=p, k=k, name=name(p, k), m=m, m7=m7, cpm=cpm, ctr=ctr, cpc=cpc, pr=pr, o=x['o'], t15=t15, t169=t169, move=move, act=act, young=young, gpc=x['gpc']))
-    lines.append((cpc / t169 if t169 else 9, f"  {name(p, k)}｜{BUD.get(k[1], 0):,}円｜{m:.2f}｜{cpm:,.0f}円｜{ctr:.2f}%｜{cpc:.0f}円｜{pr:.2f}件（{x['o']}件）｜{x['gpo']:,.0f}円｜{x['gpc']:.0f}円｜{t15:.0f}円／{t169:.0f}円｜{move}｜{act}", act))
+    ROWS.append(dict(rel=(cpc / SITE if SITE and cpc else 0), cpm7=cpm7, ctr7=ctr7, cpc7=cpc7, p=p, k=k, name=name(p, k), m=m, m7=m7, cpm=cpm, ctr=ctr, cpc=cpc, pr=pr, o=x['o'], t15=t15, t169=t169, move=move, act=act, young=young, gpc=x['gpc']))
+    lines.append((cpc / t169 if t169 else 9, f"  {name(p, k)}｜{BUD.get(k[1], 0):,}円｜{m:.2f}｜{cpm:,.0f}円｜{ctr:.2f}%｜{cpc:.0f}円（×{(cpc / SITE if SITE else 0):.2f}）｜{pr:.2f}件（{x['o']}件）｜{x['gpo']:,.0f}円｜{x['gpc']:.0f}円｜{t15:.0f}円／{t169:.0f}円｜{move}｜{act}", act))
 for _, l, _a in sorted(lines): P(l)
 P('')
 P('■ 見せる値段を今のまま（固定）としたときの目標のクリック率')
@@ -197,7 +203,8 @@ for h, v in grp.items():
     if v: P(f'  {h}: ' + '・'.join(v))
 P('')
 P('■ 広告セットごとの戦略（倍率は来た人の買い方込み。安く呼べるかでは決めない）')
-P('  広告セット｜倍率 14日／7日｜見せる値段 14日／7日｜クリック率 14日／7日｜1人呼ぶ値段 14日／7日（目標 1.5）｜来た100人の注文｜前の28日から｜根拠')
+P(f'  ③（新しい動画）は 2026-12-17 から「倍率 1.5 未満 かつ 1人呼ぶ値段がサイト平均（{SITE:.0f}円）の ×{HIGH} 以上」。いちばん押された14日は上限として添えるだけ（後から出した広告 52本で9割まで届いたのは 4本）')
+P('  広告セット｜倍率 14日／7日｜見せる値段 14日／7日｜クリック率 14日／7日｜1人呼ぶ値段 14日／7日（目標 1.5）｜サイト平均比｜来た100人の注文｜前の28日から｜根拠')
 ST = collections.OrderedDict((h, []) for h in ('① 伸ばす（予算を寄せる先）', '② 置いておく', '③ 新しい動画を別の広告セットで', '④ 予算の基準で絞る', '⑤ 判定待ち・様子見'))
 grow = {r['p'] for r in ROWS if r['m'] >= 1.5 and r['m7'] >= 1.5 and not r['young']}
 for r in sorted(ROWS, key=lambda r: -r['m']):
@@ -211,34 +218,35 @@ for r in sorted(ROWS, key=lambda r: -r['m']):
         else: h = '② 置いておく'; why = f"14日は 1.5 以上だが7日は {r['m7']:.2f}"
     else:
         long_drop = bool(b) and r['ctr'] / (b[0] * 100) <= 0.85
-        if reach and (a_.startswith('動画') or long_drop):
+        best_txt = (f"｜いちばん押された14日 {b[0]*100:.2f}% → いま {r['ctr']:.2f}%（×{r['ctr']/(b[0]*100):.2f}・上限として）" if b else '')
+        if r['rel'] >= HIGH:
             h = '③ 新しい動画を別の広告セットで'
-            why = (a_.split('（', 1)[1].rstrip('）') if a_.startswith('動画') else '6週は見せる値段の側') + f"｜いちばん押された14日 {b[0]*100:.2f}% → いま {r['ctr']:.2f}%（×{r['ctr']/(b[0]*100):.2f}）＝目標のクリック率 {n169:.2f}% に届いたことがある"
+            why = f"1人呼ぶ値段 {r['cpc']:.0f}円がサイト平均 {SITE:.0f}円の ×{r['rel']:.2f}（×{HIGH} 以上＝新しい動画で安くなりやすい側）" + ('｜' + a_.split('（', 1)[1].rstrip('）') if a_.startswith('動画') else '') + best_txt
         else:
             h = '④ 予算の基準で絞る'
-            why = (a_.split('→')[0].strip() if '→' in a_ else a_) + ('' if reach else f"｜目標のクリック率 {n169:.2f}% に届いたことがない（いちばん押された14日 {b[0]*100:.2f}%）" if b else '')
+            why = (a_.split('→')[0].strip() if '→' in a_ else a_) + f"｜1人呼ぶ値段はサイト平均の ×{r['rel']:.2f}（×{HIGH} 未満＝新しい動画で安くなる見込みは小さい）" + (best_txt if (a_.startswith('動画') or long_drop) else '')
             other = [o['name'] for o in ROWS if o['p'] == r['p'] and o['k'] != r['k'] and o['m'] >= 1.5]
             if other: why += f"｜同じ商品の {other[0]} へ寄せる（基準8）"
     r['h'] = h; r['why'] = why; r['b'] = b
-    ST[h].append(f"  {r['name']}｜{r['m']:.2f}／{r['m7']:.2f}｜{r['cpm']:,.0f}／{r['cpm7']:,.0f}円｜{r['ctr']:.2f}／{r['ctr7']:.2f}%｜{r['cpc']:.0f}／{r['cpc7']:.0f}円（{r['t15']:.0f}円）｜{r['pr']:.2f}件（{r['o']}件）｜{r['move'].replace('出してから前半→後半: ', '前半→後半 ')}｜{why}")
+    ST[h].append(f"  {r['name']}｜{r['m']:.2f}／{r['m7']:.2f}｜{r['cpm']:,.0f}／{r['cpm7']:,.0f}円｜{r['ctr']:.2f}／{r['ctr7']:.2f}%｜{r['cpc']:.0f}／{r['cpc7']:.0f}円（{r['t15']:.0f}円）｜×{r['rel']:.2f}｜{r['pr']:.2f}件（{r['o']}件）｜{r['move'].replace('出してから前半→後半: ', '前半→後半 ')}｜{why}")
 for h, v in ST.items():
     if v:
         P(f'  {h}')
         for l in v: P(l)
 P('')
 P('■ 広告セットごとの案内（こうだから → こうする｜見込みは計算上の目安〔円/日〕・大きい順）（2026-12-12 ユーザー「広告セット毎に詳細にこうだからこうするべきという案内」）')
-P('  見込みの式: 新しい動画＝日予算 × 倍率 ×（いちばん押されたクリック率 ÷ いまのクリック率 − 1）〔クリック率が戻りきった場合の上限〕／寄せる＝動かす額 ×（寄せる先の倍率 − この広告セットの倍率）／上げる・下げる＝動かす額 ×（倍率 − 1）〔効率が同じと置いた場合〕')
+P('  見込みの式: 新しい動画＝日予算 × 倍率 ×（1 ÷ 0.87 − 1）〔サイト平均より2割以上高かった広告の次の広告は、1人呼ぶ値段が真ん中で ×0.87。27本中18本が安くなった〕。いちばん押された14日まで戻った場合は上限として添える（めったに届かない）／寄せる＝動かす額 ×（寄せる先の倍率 − この広告セットの倍率）／上げる・下げる＝動かす額 ×（倍率 − 1）〔効率が同じと置いた場合〕')
 G = []
 for r in ROWS:
     bud = BUD.get(r['k'][1], 0); b = r.get('b'); h = r['h']; m = r['m']; note = ''
-    state = f"倍率 {m:.2f}（7日 {r['m7']:.2f}）・1人呼ぶ値段 {r['cpc']:.0f}円（倍率 1.5 の目標 {r['t15']:.0f}円）・来た100人の注文 {r['pr']:.2f}件"
+    state = f"倍率 {m:.2f}（7日 {r['m7']:.2f}）・1人呼ぶ値段 {r['cpc']:.0f}円（倍率 1.5 の目標 {r['t15']:.0f}円・サイト平均の ×{r['rel']:.2f}）・来た100人の注文 {r['pr']:.2f}件"
     long_ = ''
     if b:
         cb = win_cpm(r['k'], b[1], b[2])
         long_ = f"いちばん押された14日（{b[1][5:]}〜{b[2][5:]}）→ いま: クリック率 {b[0]*100:.2f}% → {r['ctr']:.2f}%（×{r['ctr']/(b[0]*100):.2f}）・見せる値段 {cb:,.0f} → {r['cpm']:,.0f}円（×{r['cpm']/cb:.2f}）" if cb else ''
     if h.startswith('①'): do = f"予算を寄せる先。毎朝の一覧で条件がそろえば +2割（+{0.2*bud:,.0f}円）"; est = 0.2 * bud * (m - 1); note = '効率が同じなら'
     elif h.startswith('②'): do = 'そのまま（上げ下げは毎朝の一覧で）'; est = 0
-    elif h.startswith('③'): do = '新しい動画を別の広告セット（8,000円/日・約150クリック＝約2日で判定）で。今の広告セットは触らない'; est = bud * m * (b[0] * 100 / r['ctr'] - 1); note = 'クリック率が戻りきった場合の上限'
+    elif h.startswith('③'): do = '新しい動画を別の広告セット（8,000円/日・約150クリック＝約2日で判定）で。今の広告セットは触らない'; est = bud * m * (1 / 0.87 - 1); note = '1人呼ぶ値段が ×0.87 になった場合' + (f"・いちばん押された14日のクリック率まで戻った場合は {bud * m * (b[0] * 100 / r['ctr'] - 1):+,.0f}円/日（後から出した広告でそこまで届いたのは 52本中4本）" if b and b[0] * 100 > r['ctr'] else '')
     elif h.startswith('④'):
         oth = [o for o in ROWS if o['p'] == r['p'] and o['k'] != r['k'] and o['m'] >= 1.5]
         if oth: do = f"予算の2割（{0.2*bud:,.0f}円）を {oth[0]['name']} へ寄せる（基準8 の条件は毎朝の配分の計算で確かめる）"; est = 0.2 * bud * (oth[0]['m'] - m)
