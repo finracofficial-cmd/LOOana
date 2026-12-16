@@ -41,4 +41,27 @@ for key, (camp, sets) in SETS.items():
     se = math.sqrt(1 / T[la][2] + 1 / T[lb][2]); rat = (T[hi][3] / T[hi][0]) / (T[lo][3] / T[lo][0])
     P(f"  → 7週の差 {d7:.0%}（線 15%）・直近14日も同じ向き: {'はい' if same else 'いいえ'} ＝ {'寄せる（' + lo + ' の日予算の2割を ' + hi + ' へ）' if d7 >= 0.15 and same else '寄せない（同じ割合のまま）'}｜注文数から見た比の幅 ×{rat*math.exp(-2*se):.2f}〜×{rat*math.exp(2*se):.2f}")
     P('')
+# 2026-12-16 ユーザー「広告間のリバランスも日々の提案に入れてね」: ナノガラス脱毛パッド２ と 冬テスト も毎朝並べる。
+# 冬テストは 12/06 開始なので 7週は無い → 出してからの通算で 15%以上の差があり、直近7日も同じ向き → 低い方の日予算の2割を高い方へ（商品の合計は変えない）
+END = '2026-12-15'; START = '2026-12-06'
+PAIR = (('ナノガラス脱毛パッド２', ('6982375685008',)), ('ナノガラス脱毛パッド２冬テスト', ('52591064841012',)))
+SP = collections.defaultdict(lambda: collections.defaultdict(lambda: [0.0, 0]))
+for r in csv.DictReader(open('data/daily/daily_ad_video.csv', encoding='utf-8')):
+    if START <= r['date'] <= END and 'ナノガラス脱毛パッド' in r['campaign']:
+        x = SP[r['ad_id']][r['date']]; x[0] += float(r['cost']); x[1] += int(r['link_clicks'] or 0)
+L7 = [(datetime.date.fromisoformat(END) - datetime.timedelta(i)).isoformat() for i in range(7)]
+def agg(ids, days):
+    c = sum(SP[i][d][0] for i in ids for d in days); k = sum(SP[i][d][1] for i in ids for d in days)
+    o = sum(UD[i][d][0] for i in ids for d in days if d in UD[i]); s_ = sum(UD[i][d][1] for i in ids for d in days if d in UD[i])
+    return c, k, o, s_
+ALL = sorted({d for i in ('6982375685008', '52591064841012') for d in SP[i]})
+P(f'■ ナノガラス脱毛パッド: 今の広告セット（広告A）｜冬テスト（{START[5:]}〜{END[5:]}・印つきの注文）')
+TT = {}
+for lab, ids in PAIR:
+    c, k, o, s_ = agg(ids, ALL); c7, k7, o7, s7 = agg(ids, L7); TT[lab] = (s_ / c, s7 / c7, o, c)
+    P(f"  {lab}: 通算 売上÷広告費 {s_/c:.2f}（広告費 {c:,.0f}・注文 {o}・来た100人に {o/k*100:.2f}件・1人 {c/k:.0f}円）｜直近7日 {s7/c7:.2f}（注文 {o7}・1人 {c7/k7:.0f}円）")
+(la, a), (lb, b) = list(TT.items()); hi = la if a[0] > b[0] else lb; lo = lb if hi == la else la
+dd = max(a[0], b[0]) / min(a[0], b[0]) - 1; same = TT[hi][1] > TT[lo][1]
+P(f"  → 通算の差 {dd:.0%}（線 15%）・直近7日も同じ向き: {'はい' if same else 'いいえ'} ＝ {'寄せる（' + lo + ' の日予算の2割を ' + hi + ' へ）' if dd >= 0.15 and same else '寄せない（同じ割合のまま）'}")
+P('')
 open(D0 + 'alloc_1216.txt', 'w', encoding='utf-8').write('\n'.join(out) + '\n')
