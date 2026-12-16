@@ -53,6 +53,7 @@ def build(spec, source, existing):
     assert 3 <= len(s['steps_free']) <= 6, '道具なしの手順は3〜6個'
     assert 2 <= len(s['facts']) <= 6, '商品の事実は2〜6個'
     assert len(s['faq']) == 3, 'よくある質問は3つ'
+    assert s.get('image') and s['image'].get('url', '').startswith('https://cdn.shopify.com/'), '画像は必須（2026-12-16 ユーザー「画像いれなきゃ意味がない」）: 商品画像の URL と alt を入れる'
     # ---- 商品の事実は元の文に必ずある（作り話を止める） ----
     for label, value, quote in s['facts']:
         assert norm(quote) in src, f'事実「{label}」の引用が商品ページに無い: {quote}'
