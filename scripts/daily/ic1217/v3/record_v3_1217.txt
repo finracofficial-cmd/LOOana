@@ -1,0 +1,30 @@
+■ ポータブルヒートシーラー v3（12/17 19:5x の直読）
+  キャンペーン 52593388009812・ENABLED・配信 ACTIVE／広告セット 52593388009612・日予算 8,000円・開始 2026-12-17T16:01:30+0900
+  広告 A 52593388039812・審査 APPROVED・creative 1199622339116636・動画 1217.mp4（asset 1459971585850199）・ボタン SHOP_NOW・リンク先 https://looty-japan.com/products/small-portable-mini-sealing-machine-heat-seal-food-hand-press-snack-plastic-bag
+  見出し 6本・本文 5本・商品の拡張 OPT_OUT・商品閲覧 OPT_OUT・Advantage+ クリエイティブ OPT_OUT
+  商品 ACTIVE・在庫 17,730・売価 4,480円・原価 1,119円（25.0%）・1個の粗利 3,361円
+  止める線（粗利×1.5）5,042円・広告費1万円あたり 倍率1.25＝3.7個・1.5＝4.5個・1.94＝5.8個
+
+■ 携帯電動シェーバー v3（12/17 19:5x の直読）
+  キャンペーン 52593431593812・ENABLED・配信 ACTIVE／広告セット 52593431594412・日予算 8,000円・開始 2026-12-17T19:48:46+0900
+  広告 A 52593431594012・審査 IN_REVIEW・creative 1170060349224588・動画 0622.mp4（asset 1714721753192765）・ボタン SHOP_NOW・リンク先 https://looty-japan.com/products/reciprocating-shaver
+  見出し 6本・本文 6本・商品の拡張 OPT_OUT・商品閲覧 OPT_IN・Advantage+ クリエイティブ OPT_OUT
+  商品 ACTIVE・在庫 8,777・売価 4,980円・原価 1,764円（35.4%）・1個の粗利 3,216円
+  止める線（粗利×1.5）4,824円・広告費1万円あたり 倍率1.25＝3.9個・1.5＝4.7個・1.94＝6.0個
+
+■ 12/17 の途中（19:57 の取得）: ポータブルヒートシーラーv3,A,1193,165,5,4,75,null,null（携帯電動シェーバー v3 は審査中でまだ行が無い）
+■ 変更履歴（12/17・日本時間）
+  10:24:39 UPDATE_CAMPAIGN_RUN_STATUS｜健康サンダルv2（52593187221012）｜アクティブ → オフ｜Ads Manager App for iOS
+  10:33:56 UPDATE_CAMPAIGN_RUN_STATUS｜静電気ペット毛取りグローブ（52593243969412）｜アクティブ → オフ｜Ads Manager App for iOS
+  15:04:09 AD_ACCOUNT_BILLING_CHARGE｜LOOTY SHOP（1124340806289175）｜None → 100000｜
+  16:01:29 CREATE_CAMPAIGN_GROUP｜ポータブルヒートシーラーv3（52593388009812）｜None → None｜Power Editor
+  16:01:31 CREATE_AD｜A（52593388039812）｜None → None｜Power Editor
+  16:01:52 UPDATE_CAMPAIGN_RUN_STATUS｜ポータブルヒートシーラーv3（52593388009812）｜オフ → アクティブ｜Power Editor
+  16:02:12 UPDATE_AD_RUN_STATUS｜A（52593388039812）｜処理待ち → 承認待ち｜Power Editor
+  16:05:33 UPDATE_AD_RUN_STATUS｜A（52593388039812）｜承認待ち → アクティブ｜
+  16:35:44 FIRST_DELIVERY_EVENT｜A（52593388039812）｜None → 配信開始｜
+  16:44:18 FIRST_DELIVERY_EVENT｜A（52593388850812）｜None → 配信開始｜
+  19:48:45 CREATE_CAMPAIGN_GROUP｜携帯電動シェーバーv3（52593431593812）｜None → None｜Power Editor
+  19:48:47 CREATE_AD｜A（52593431594012）｜None → None｜Power Editor
+  19:49:26 UPDATE_CAMPAIGN_RUN_STATUS｜携帯電動シェーバーv3（52593431593812）｜オフ → アクティブ｜Power Editor
+  19:49:28 UPDATE_AD_RUN_STATUS｜A（52593431594012）｜処理待ち → 承認待ち｜Power Editor
