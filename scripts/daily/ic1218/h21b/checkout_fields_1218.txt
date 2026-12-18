@@ -1,4 +1,4 @@
-status 200 url https://looty-japan.com/checkouts/…/hWNKQdMUqetYQM7UugXRqv2n/ja-jp?_r=AQABmYcyeQmormPP-g00q83siJbp0I_x9wlmjf_l_G8P7GhEMh
+status 200 url https://looty-japan.com/checkouts/…（セッションの番号は消した）
 title お支払い - LOOTY height 2028
 FIELDS
   {"name":"email","type":"text","label":"メールアドレス","required":true}
