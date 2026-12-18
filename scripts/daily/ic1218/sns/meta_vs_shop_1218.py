@@ -1,11 +1,11 @@
 # 12/18 21時台: Meta の購入の数え方の変更（端末側でも数える・11/12 から初期設定でオン＝外の記事）が LOOTY に出ているか。
-# Meta が数えた購入（daily_ad_video.csv）÷ Shopify の注文（daily_utm_content.csv・印なしも含む全注文）を週ごとに並べる。
+# Meta が数えた購入（daily_ad_video.csv）÷ Shopify の注文（daily_utm_content.csv・印なしも含む全注文）を週ごとに並べる。daily_utm_content は 10/30 からなので 11/01 の週から。
 import csv, collections, datetime
 mp = collections.Counter(); so = collections.Counter()
 for r in csv.DictReader(open('/home/user/LOOana/data/daily/daily_ad_video.csv', encoding='utf-8')):
-    if r['date'] >= '2026-10-25': mp[r['date']] += float(r['purchases'] or 0)
+    if r['date'] >= '2026-11-01': mp[r['date']] += float(r['purchases'] or 0)
 for r in csv.DictReader(open('/home/user/LOOana/data/daily/daily_utm_content.csv', encoding='utf-8')):
-    if r['date'] >= '2026-10-25': so[r['date']] += int(float(r['orders'] or 0))
+    if r['date'] >= '2026-11-01': so[r['date']] += int(float(r['orders'] or 0))
 W = collections.defaultdict(lambda: [0, 0])
 for d in set(mp) | set(so):
     if d > '2026-12-17': continue
