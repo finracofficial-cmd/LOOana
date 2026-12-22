@@ -1,0 +1,10 @@
+■ Safari: HTTP 200・表示の準備 2393ms・first-paint 1632・first-contentful-paint 1632・429 が 0件
+  画面の上に重なる物: ["IMG.header__heading-logo motion-reduce","BUTTON.product__media-toggle quick-add-hidden product__me","SECTION.product__info-container product__column-sticky"]
+  画像の読み込み: true,true,false・動画 0・値段 undefined・ページの長さ 14126
+  ボタン: {"text":"カートに追加する","disabled":false,"covered":false,"y":2051}・押したらカートへの送信 6回（途中で止めた）
+  エラー: {"NetworkError: Failed to execute 'importScripts' on 'WorkerGlobalScope': The script at 'htt":1,"TypeError: Cannot set properties of null (setting 'textContent')":10}
+■ Instagram のアプリ内: HTTP 200・表示の準備 1459ms・first-paint 604・first-contentful-paint 604・429 が 0件
+  画面の上に重なる物: ["IMG.header__heading-logo motion-reduce","BUTTON.product__media-toggle quick-add-hidden product__me","SECTION.product__info-container product__column-sticky"]
+  画像の読み込み: true,true,false・動画 0・値段 undefined・ページの長さ 14126
+  ボタン: {"text":"カートに追加する","disabled":false,"covered":false,"y":2051}・押したらカートへの送信 6回（途中で止めた）
+  エラー: {"NetworkError: Failed to execute 'importScripts' on 'WorkerGlobalScope': The script at 'htt":1,"TypeError: Cannot set properties of null (setting 'textContent')":10}
