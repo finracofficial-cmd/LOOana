@@ -1,0 +1,10 @@
+■ ナノガラス脱毛パッド・Instagram のアプリ内: HTTP 200・表示の準備 2101ms・first-paint 1352・first-contentful-paint 1352・429 が 0件
+  画面の上に重なる物: ["IMG.header__heading-logo motion-reduce","BUTTON.product__media-toggle quick-add-hidden product__me","SECTION.product__info-container product__column-sticky"]
+  画像の読み込み: true,true,false・動画 0・値段 undefined・ページの長さ 16233
+  ボタン: {"text":"カートに追加する","disabled":false,"covered":false,"y":2053}・押したらカートへの送信 6回（途中で止めた）
+  エラー: {"NetworkError: Failed to execute 'importScripts' on 'WorkerGlobalScope': The script at 'htt":1,"TypeError: Cannot set properties of null (setting 'textContent')":10}
+■ W固定スマホ車載ホルダー・Instagram のアプリ内: HTTP 200・表示の準備 1368ms・first-paint 528・first-contentful-paint 528・429 が 0件
+  画面の上に重なる物: ["IMG.header__heading-logo motion-reduce","BUTTON.product__media-toggle quick-add-hidden product__me","SECTION.product__info-container product__column-sticky"]
+  画像の読み込み: true,true,false・動画 0・値段 undefined・ページの長さ 14742
+  ボタン: {"text":"カートに追加する","disabled":false,"covered":false,"y":1933}・押したらカートへの送信 6回（途中で止めた）
+  エラー: {"NetworkError: Failed to execute 'importScripts' on 'WorkerGlobalScope': The script at 'htt":1,"TypeError: Cannot set properties of null (setting 'textContent')":10}
