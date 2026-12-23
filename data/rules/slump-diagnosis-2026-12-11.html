@@ -1,5 +1,5 @@
 <title>不調の原因と打ち手</title>
-<meta name="claude:search" content="ネットショップの利益が落ちた理由の原因メモ。3つのパンチ（呼ぶ値段・予算・柱の商品）、商品ごとの呼ぶ値段の上限と余裕の棒グラフ、違うと確かめたもの、打ち手の順番、抜けたかを見分ける日付を1枚で振り返る診断ページ。2026年12月22日時点。">
+<meta name="claude:search" content="ネットショップの利益が落ちた理由を1枚で振り返る診断ページ。夏から今までの全体の流れ（CPM・押す人・買う割合・1件売るのに使う広告費の表）、12月21〜23日の3日に起きたこと、3つのパンチ、商品ごとの呼ぶ値段の上限の棒グラフ、原因ではないもの、打ち手の順番、見分ける日付。原因メモ・不調の振り返り。2026年12月23日時点。">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600;800&family=Noto+Sans+JP:wght@400;600;800&display=swap" rel="stylesheet">
@@ -74,19 +74,80 @@ tr.cur td{background:color-mix(in srgb,var(--hot) 8%,var(--bg))}
 </style>
 
 <section class="band top"><div class="wrap">
-  <p class="date">2026-12-22 更新・毎朝の報告で振り返る原因メモ</p>
+  <p class="date">2026-12-23 15時 更新・いつでも振り返る原因メモ</p>
   <h1>不調の原因と打ち手</h1>
-  <p class="lede"><b>3つのパンチが重なりました。</b>お客さん1人を呼ぶ値段が上がり、そのぶん予算を減らし、その前から柱の商品が弱っていました。抜け出す道は「待ちながら、次の柱を作る」です。</p>
+  <p class="lede"><b>長い目では、広告の値段と売れる商品の減り。</b>この3日（12/21〜23）は、その薄いもうけの上に、来た人が買わない日が重なりました。抜け出す道は「待ちながら、次の柱を作る」です。</p>
   <div class="trail" aria-label="1日あたりの利益の流れ">
     <div class="stop"><small>7月後半</small><span class="num">40.3万円</span><span>1日1万円以上もうける商品が9本</span></div>
     <div class="stop"><small>9/28 の週</small><span class="num">18.5万円</span><span>同 5本</span></div>
     <div class="stop"><small>11/6〜12</small><span class="num">12.0万円</span><span>同 5本</span></div>
-    <div class="stop now"><small>12/15〜21</small><span class="num">5.6万円</span><span>同 0本</span></div>
+    <div class="stop now"><small>12/15〜22</small><span class="num">5.1万円</span><span>同 0本</span></div>
   </div>
 </div></section>
 
 <section class="band"><div class="wrap">
-  <h2>原因は3つのパンチ</h2>
+  <h2>原因は、長さで2つに分かれる</h2>
+  <div class="three" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,20em),1fr));margin-top:16px">
+    <div class="col real"><h3>夏から今まで（長い目）</h3><p class="kind">利益 1日 40.3万円 → 5.1万円</p>
+      <div class="item"><p>1件売るのに使う広告費が <span class="num">2,294円 → 3,006円</span> に増えました。広告を見せる値段（CPM）が上がり、広告を押す人も減ったためです。もうかる商品も減り、広告費は1日 <span class="num">54万円 → 16万円</span> になりました。</p></div>
+      <div class="item"><p>来た人の買う割合は、週で見ると下がっていません。</p></div></div>
+    <div class="col open"><h3>この3日（12/21〜23）</h3><p class="kind">利益 3.3万円 → 1.6万円 → 今日は途中で赤字</p>
+      <div class="item"><p>良かった土日が終わって平日に戻り、来た人が商品をカートに入れる割合が低い日が続きました。いちばん低かったのは <span class="num">12/23 の午前</span> です。12時からはふだんどおりに戻りました。</p></div>
+      <div class="item"><p>カートに入れなかった理由は、分かっていません（未確認）。</p></div></div>
+  </div>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+  <h2>全体の流れ</h2>
+  <p class="sub">1件売るのに使う広告費 ＝ 広告費 ÷ 注文の数。これが1件の粗利に近づくほど、もうけが薄くなります。</p>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>時期（1日平均）</th><th>利益</th><th>注文</th><th>見せる値段（CPM）</th><th>1,000回で押す人</th><th>1人呼ぶ値段</th><th>押した100人の注文</th><th>1件売るのに使う広告費</th><th>1件の粗利</th></tr></thead>
+    <tbody>
+      <tr><td class="k">7月後半</td><td class="n" data-l="利益">40.3万円</td><td class="n" data-l="注文">237件</td><td class="n" data-l="CPM">2,511円</td><td class="n" data-l="1,000回で押す人">34.1人</td><td class="n" data-l="1人呼ぶ値段">74円</td><td class="n" data-l="押した100人の注文">3.21件</td><td class="n" data-l="1件売るのに使う広告費"><b>2,294円</b></td><td class="n" data-l="1件の粗利">3,994円</td></tr>
+      <tr><td class="k">11/6〜12</td><td class="n" data-l="利益">12.0万円</td><td class="n" data-l="注文">86件</td><td class="n" data-l="CPM">2,411円</td><td class="n" data-l="1,000回で押す人">31.1人</td><td class="n" data-l="1人呼ぶ値段">78円</td><td class="n" data-l="押した100人の注文">3.41件</td><td class="n" data-l="1件売るのに使う広告費"><b>2,280円</b></td><td class="n" data-l="1件の粗利">3,680円</td></tr>
+      <tr><td class="k">12/1〜13</td><td class="n" data-l="利益">6.9万円</td><td class="n" data-l="注文">67件</td><td class="n" data-l="CPM">2,756円</td><td class="n" data-l="1,000回で押す人">27.0人</td><td class="n" data-l="1人呼ぶ値段">102円</td><td class="n" data-l="押した100人の注文">3.64件</td><td class="n" data-l="1件売るのに使う広告費"><b>2,806円</b></td><td class="n" data-l="1件の粗利">3,840円</td></tr>
+      <tr class="cur"><td class="k">12/15〜22</td><td class="n" data-l="利益">5.1万円</td><td class="n" data-l="注文">52件</td><td class="n" data-l="CPM">2,994円</td><td class="n" data-l="1,000回で押す人">28.1人</td><td class="n" data-l="1人呼ぶ値段">107円</td><td class="n" data-l="押した100人の注文">3.54件</td><td class="n" data-l="1件売るのに使う広告費"><b>3,006円</b></td><td class="n" data-l="1件の粗利">3,986円</td></tr>
+    </tbody>
+  </table></div>
+  <div class="ifs" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,20em),1fr))">
+    <div><small>夏から今まで：1件あたり</small><span class="num">+712円</span>CPM +463円、押す人の減り +508円、買う割合は良くなって −260円。CPM と押す人の減りが半分ずつです。</div>
+    <div><small>11月上旬から今まで：1件あたり</small><span class="num">+726円</span>CPM +569円、押す人の減り +262円、買う割合 −105円。約8割が CPM です。</div>
+    <div><small>夏から今まで：注文は1日</small><span class="num">−185件</span>うち 152件（約8割）は広告費を減らした分、33件は1件の広告費が増えた分です。</div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>この3日（12/21〜23）に起きたこと</h2>
+  <p class="sub">12/23 は15時ごろまでの途中の数字です。1日分がそろう 12/24 の朝に直します。</p>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>日</th><th>利益</th><th>注文</th><th>来た人</th><th>カートに入れた割合</th><th>来た100人の注文</th></tr></thead>
+    <tbody>
+      <tr><td class="k">先週の平日（1日平均）</td><td class="n" data-l="利益">3.9万円</td><td class="n" data-l="注文">50.5件</td><td class="n" data-l="来た人">1,798人</td><td class="n" data-l="カートに入れた割合">5.3%</td><td class="n" data-l="来た100人の注文">2.81件</td></tr>
+      <tr><td class="k">先週末 12/19・20（1日平均）</td><td class="n" data-l="利益">10.1万円</td><td class="n" data-l="注文">65.5件</td><td class="n" data-l="来た人">1,938人</td><td class="n" data-l="カートに入れた割合">6.0%</td><td class="n" data-l="来た100人の注文">3.38件</td></tr>
+      <tr><td class="k">12/21（月）</td><td class="n" data-l="利益">3.3万円</td><td class="n" data-l="注文">48件</td><td class="n" data-l="来た人">1,651人</td><td class="n" data-l="カートに入れた割合">5.2%</td><td class="n" data-l="来た100人の注文">2.91件</td></tr>
+      <tr><td class="k">12/22（火）</td><td class="n" data-l="利益">1.6万円</td><td class="n" data-l="注文">35件</td><td class="n" data-l="来た人">1,415人</td><td class="n" data-l="カートに入れた割合">4.8%</td><td class="n" data-l="来た100人の注文">2.47件</td></tr>
+      <tr class="cur"><td class="k">12/23（水）0〜11時台</td><td class="n" data-l="利益">途中</td><td class="n" data-l="注文">9件</td><td class="n" data-l="来た人">594人</td><td class="n" data-l="カートに入れた割合"><b>3.4%</b></td><td class="n" data-l="来た100人の注文">1.52件</td></tr>
+      <tr><td class="k">12/23（水）12〜14時台</td><td class="n" data-l="利益">途中</td><td class="n" data-l="注文">10件</td><td class="n" data-l="来た人">215人</td><td class="n" data-l="カートに入れた割合">6.5%</td><td class="n" data-l="来た100人の注文">4.65件</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">12/23 の利益は、14:34 までで約 −1.2万円（18件・全部1個買い）。</p>
+  <div class="three" style="margin-top:24px">
+    <div class="col real"><h3>1. 良かった土日が終わった</h3><p class="kind">「急に落ちた」ように見えた分</p>
+      <div class="item"><p>先週末と比べると、利益は1日 <span class="num">約 −7.7万円</span>。先週の平日と比べると <span class="num">約 −1.5万円</span> です。急な落ち込みに見えた分の多くは、平日に戻った分でした。</p></div></div>
+    <div class="col real"><h3>2. もうけが薄いまま</h3><p class="kind">長い目の原因が、そのまま効いている</p>
+      <div class="item"><p>先週の平日からの −1.5万円のうち、いちばん大きいのは広告の値段です（来た1人あたりの広告費 88円 → 95円で <span class="num">−1.2万円</span>）。来た人の減りと買う割合の低さが、残りの減りです。</p></div></div>
+    <div class="col real"><h3>3. 来た人がカートに入れなかった</h3><p class="kind">12/23 の午前がいちばん低い</p>
+      <div class="item"><p>12/23 の午前は、ふだんの平日なら35人がカートに入れるところ <span class="num">20人</span>。偶然では起きにくい少なさです。カートに入れたあとの買う割合は、ふだんと同じ約5割でした。</p></div></div>
+  </div>
+  <div class="ruled" style="margin-top:22px">
+    <div><b>売れなかった商品（12/21〜23 の昼まで）</b><span>伸縮ガラスクリーナー、ワイド水切りワイパー、W固定スマホ車載ホルダー、クリアビューレインガードフィルム v2、高見えレザードアポケット v2、快適マジックインソール v4-2、カタログ全部（テスト）。見込み 51件に対して 32件。</span></div>
+    <div><b>ふつうに売れた商品</b><span>油膜除去＆撥水ガラスクリーナー、ソーラー充電式トランクセンサーライト、4-in-1マルチクリーナー、ナノガラス脱毛パッド、スマートノーズEMS美顔器 v2。</span></div>
+    <div><b>このあとどうなりやすいか</b><span>7月からの同じくらいの落ち込みは4回。3回は、次の3日でふだん並みに戻りました（4回だけの実績です）。</span></div>
+  </div>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+  <h2>11月からの減りを分けると、3つのパンチ</h2>
   <p class="sub">11/6〜12 から 12/15〜21 までに、利益は1日 約64,000円減りました。1と2がその内訳で、3はそれより前から続いている原因です。</p>
   <div class="three">
     <div class="col real"><h3>1. 呼ぶ値段が上がった</h3><p class="kind">利益への影響 約 −46,000円/日（倍率の低下）</p>
@@ -94,14 +155,14 @@ tr.cur td{background:color-mix(in srgb,var(--hot) 8%,var(--bg))}
       <div class="item"><b>いつ抜けるか</b><p>外の資料では 12/26 以降に下がりやすい時期です。保証はありません。</p></div></div>
     <div class="col real"><h3>2. 予算を減らした</h3><p class="kind">利益への影響 約 −17,500円/日</p>
       <div class="item"><p>広告費は1日 <span class="num">19.5万円 → 15.9万円</span>。このうち、7日の倍率が 1.25 以上の商品まで下げた分は減らしすぎでした（1日 約7,000〜10,000円の目安）。</p></div>
-      <div class="item"><b>いつ抜けるか</b><p>待たなくてよい分です。12/23 の朝から、黒字の商品を戻す一覧を出します。</p></div></div>
+      <div class="item"><b>いつ抜けるか</b><p>待たなくてよい分です。毎朝の一覧で、倍率が取れている商品から戻します。</p></div></div>
     <div class="col real"><h3>3. 柱の商品が弱った</h3><p class="kind">CPM が上がる前からの原因</p>
       <div class="item"><p>利益は 9/28 の週の <span class="num">18.5万円</span> から、11/16 の週には <span class="num">8.1万円</span>。CPM が上がり始めたのは 11/22 ごろで、その前にもう落ちていました。</p></div>
       <div class="item"><b>いつ抜けるか</b><p>待っても戻りません。次の柱を作るしかない部分です。</p></div></div>
   </div>
 </div></section>
 
-<section class="band alt"><div class="wrap">
+<section class="band"><div class="wrap">
   <h2>生き死には「呼ぶ値段の上限」で決まる</h2>
   <p class="sub">商品の売値ではなく、来た1人から平均でいくら粗利が残るかで決まります。それが、その商品で払える「呼ぶ値段の上限」です。上限を使い切った商品から赤字になります。</p>
   <p class="keyline"><span style="background:var(--blue)"></span>今の1人呼ぶ値段　<span style="background:var(--hot)"></span>同じ（倍率 1.25 未満）　<span style="background:color-mix(in srgb,var(--ok) 30%,var(--bg))"></span>残っている余裕　（12/8〜12/21・12/14 を除く13日）</p>
@@ -133,33 +194,26 @@ tr.cur td{background:color-mix(in srgb,var(--hot) 8%,var(--bg))}
   <p class="note">売値が高ければ助かるわけではありません。3,980円前後の11本は倍率 1.34、4,400円以上の4本は 1.40 でほぼ同じ。1個の粗利は 2,980円と 4,098円で高いほうが大きいのに、来た100人に売れる数が 4.9個と 3.2個に減って打ち消し合います。粗利は商品の全部の注文で数えています（カタログの広告から来た分も入るので、少し高めに出ます）。</p>
 </div></section>
 
-<section class="band"><div class="wrap">
-  <h2>利益の式</h2>
-  <p class="sub">利益 ＝（来た1人から残る粗利 − 1人呼ぶ値段）× 呼んだ人数。残る粗利は落ちていません。</p>
-  <div class="scroll"><table>
-    <thead><tr><th>時期</th><th>残る粗利</th><th>呼ぶ値段</th><th>1人の儲け</th><th>人数/日</th><th>利益/日</th></tr></thead>
-    <tbody>
-      <tr><td class="k">7月後半</td><td class="n">128円</td><td class="n">74円</td><td class="n">54円</td><td class="n">約7,350人</td><td class="n">40.3万円</td></tr>
-      <tr><td class="k">11/6〜12</td><td class="n">125円</td><td class="n">78円</td><td class="n">47円</td><td class="n">約2,520人</td><td class="n">12.0万円</td></tr>
-      <tr class="cur"><td class="k">12/15〜21</td><td class="n">143円</td><td class="n">106円</td><td class="n">37円</td><td class="n">約1,500人</td><td class="n">5.6万円</td></tr>
-    </tbody>
-  </table></div>
+<section class="band alt"><div class="wrap">
+  <h2>どこまで戻るか</h2>
+  <p class="sub">CPM が下がるだけなら1日 8〜11万円まで。9月の15〜18万円には、新しい当たりが要ります。</p>
   <div class="ifs">
     <div><small>CPM が11月下旬の水準に戻ったら</small><span class="num">約8.5万円/日</span>ほかは今のまま</div>
-    <div><small>CPM が11月上旬の水準に戻ったら</small><span class="num">約10.8万円/日</span>ほかは今のまま</div>
+    <div><small>CPM が11月上旬の水準に戻ったら</small><span class="num">約10〜11万円/日</span>ほかは今のまま</div>
     <div><small>当たりの新商品が1本出たら</small><span class="num">+1.7〜2.9万円/日</span>最初の1〜2週の実績</div>
   </div>
-  <p class="note">金額は計算上の目安です。CPM が戻っても、9月の15〜18万円には届きません。</p>
+  <p class="note">金額は計算上の目安です。CPM は、同じ広告どうしで比べると 12/16 が山でした（11/18〜24 を100として 123 → 12/22 は 105）。海外の1社の集計では、去年の CPM は 12/15 の週の 9.63ドルから 12/29 の週は 4.93ドルに下がっています。Meta 自身は「年末のあとが安いと決めつけないこと」と書いていて、保証はありません。</p>
 </div></section>
 
-<section class="band alt"><div class="wrap">
+<section class="band"><div class="wrap">
   <h2>原因ではないもの</h2>
   <p class="sub">疑って、データで外したものです。同じところを二度調べないための一覧です。</p>
   <div class="ruled">
-    <div><b>来た人が買わなくなった</b><span>平日どうしで 2.87% → 2.82%。ほぼ同じ。美容の2商品の若い人だけは落ちた。</span></div>
-    <div><b>この2日（12/21・22）で急に壊れた</b><span>12月のふつうの平日。良かったのは土日のほう。</span></div>
+    <div><b>買う割合がずっと下がり続けている</b><span>押した100人の注文は 3.4件（11月上旬）→ 3.5件（12/15〜22）で同じ。低いのはこの3日と、12/16 からの美容の2商品だけ。</span></div>
+    <div><b>ページや決済の故障</b><span>iPhone の実機で、広告からカート、決済の手前まで進めた。在庫・値段・ページの設定も変わりなし。</span></div>
+    <div><b>12/23 だけ広告が高かった</b><span>朝の1人呼ぶ値段は 112円（12/22）→ 101円。むしろ下がっていた。</span></div>
     <div><b>モールのセールに吸われた</b><span>大型セールのある日 2.98件、ない日 2.89件（来た100人）。美容の2商品だけ疑いが残る。</span></div>
-    <div><b>届く相手が変わった</b><span>年代・性別・配置の割合は同じ。</span></div>
+    <div><b>届く相手が変わった</b><span>年代・性別・配置の割合は、土日もこの3日もほぼ同じ。</span></div>
     <div><b>同じ人に見せすぎている</b><span>7日で1人 1.1〜1.7回。外の目安（2〜3回）より少ない。</span></div>
     <div><b>天気・曜日の偶然</b><span>天気は関係なし。曜日は、土日祝が平日より倍率で約1割高いのがふつう。</span></div>
     <div><b>配信先を絞れば安くなる</b><span>どの年代・性別・配置でも、1件売る広告費はほぼ同じ。</span></div>
@@ -167,7 +221,7 @@ tr.cur td{background:color-mix(in srgb,var(--hot) 8%,var(--bg))}
   </div>
 </div></section>
 
-<section class="band"><div class="wrap">
+<section class="band alt"><div class="wrap">
   <h2>毎日の上下は、別の話</h2>
   <p class="sub">原因探しをしなくてよい上下と、まだ理由が分からないものを分けておきます。</p>
   <div class="three" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,20em),1fr))">
@@ -176,35 +230,38 @@ tr.cur td{background:color-mix(in srgb,var(--hot) 8%,var(--bg))}
       <div class="item"><b>土日祝と平日</b><p>25週のうち23週で土日祝が上。平日は平日と、土日は土日と比べます。</p></div></div>
     <div class="col open"><h3>まだ分からない</h3><p class="kind">未確認のまま残しているもの</p>
       <div class="item"><b>CPM が上がった理由</b><p>時期は年末と合いますが、去年のデータがなく確定できません。</p></div>
-      <div class="item"><b>12/22 の 11〜14時台に3件しか売れなかった理由</b><p>広告はふだんどおり人を呼んでいました。</p></div>
-      <div class="item"><b>iPhone からの注文が少ないこと</b><p>12/23 の朝に1日分で見ます。</p></div></div>
+      <div class="item"><b>12/22 の 11〜14時台と、12/23 の午前に売れなかった理由</b><p>広告はふだんどおり人を呼び、ページも動いていました。どちらも、そのあとふだんの売れ方に戻っています。</p></div>
+      <div class="item"><b>美容の2商品のカートが 12/16 から減ったこと</b><p>モールのセールと時期が重なります。セールが終わったあとの 12/28 に見分けます。</p></div></div>
   </div>
 </div></section>
 
-<section class="band alt"><div class="wrap">
+<section class="band"><div class="wrap">
   <h2>打ち手（大きい順）</h2>
+  <p class="sub">この3日が悪かったからといって、全体の予算は下げず、黒字の商品も止めません。長い目の原因に効く手を続けます。</p>
   <div class="scroll"><table class="stack">
     <thead><tr><th></th><th>やること</th><th>効くパンチ</th><th>大きさの目安</th><th>見る線</th></tr></thead>
     <tbody>
       <tr><td class="rank">1</td><td><b>車まわりの新商品を週3本、1/15 までに10本</b><br>3,980円前後・仕入れ値 995円以下・2個使う理由がある物</td><td data-l="効くパンチ">3</td><td data-l="大きさの目安">当たり1本で +1.7〜2.9万円/日</td><td data-l="見る線">来た1人から残る粗利が170円以上。注文0のまま粗利の1.5倍（約4,500円）で停止</td></tr>
-      <tr><td class="rank">2</td><td><b>CPM が下がったら予算を戻す</b></td><td data-l="効くパンチ">1と2</td><td data-l="大きさの目安">約 +3〜5万円/日</td><td data-l="見る線">1人呼ぶ値段の3日平均が 95円以下。7日の倍率 1.5 以上の商品を2割ずつ、合計20万円/日まで</td></tr>
+      <tr><td class="rank">2</td><td><b>CPM が下がったら予算を戻す</b></td><td data-l="効くパンチ">1と2</td><td data-l="大きさの目安">約 +3〜5万円/日</td><td data-l="見る線">1人呼ぶ値段の3日平均が 95円以下で、カートに入れる割合も5%台。両方そろったら、7日の倍率 1.5 以上の商品を2割ずつ、合計20万円/日まで</td></tr>
       <tr><td class="rank">3</td><td><b>下げすぎた黒字の商品を戻す</b></td><td data-l="効くパンチ">2</td><td data-l="大きさの目安">約 +7,000〜10,000円/日</td><td data-l="見る線">7日の倍率 1.25 以上。下げるのは、前日も7日も 1.25 未満のときだけ</td></tr>
-      <tr><td class="rank">4</td><td><b>新しい動画で呼ぶ値段を下げる</b></td><td data-l="効くパンチ">1</td><td data-l="大きさの目安">約 +5,000円/日</td><td data-l="見る線">商品ごとの線（インソール 123円、ドアポケット 180円、スピン 約230円以下）</td></tr>
+      <tr><td class="rank">4</td><td><b>新しい動画で呼ぶ値段を下げる</b></td><td data-l="効くパンチ">1</td><td data-l="大きさの目安">約 +5,000円/日</td><td data-l="見る線">1人呼ぶ値段の線（快適マジックインソール 123円、高見えレザードアポケット 180円以下）</td></tr>
     </tbody>
   </table></div>
   <p class="note">やらないこと: 日中の数字で予算を動かす／黒字の商品を下げる／止めた商品の出し直し（直前まで 1.4 以上で新しい動画がある物を除く）／割引を深くする／配信先を絞る。</p>
 </div></section>
 
-<section class="band"><div class="wrap">
+<section class="band alt"><div class="wrap">
   <h2>抜けたかを見分ける日</h2>
   <div class="cal" style="margin-top:16px">
     <div><b>毎朝</b>新商品の本数・当たりの数・1人呼ぶ値段の3日平均・7日の利益</div>
+    <div><b>12/24 朝</b>12/23 の1日分で、カートに入れる割合が 5%前後ならたまたま、4%未満なら本当に落ちたとして商品ごとに直す</div>
     <div><b>12/25 朝</b>油膜除去＆撥水ガラスクリーナーとソーラー充電式トランクセンサーライトの7日判定</div>
-    <div><b>12/26〜</b>CPM が下がったか。下がれば2割ずつ上げる</div>
+    <div><b>12/26〜</b>CPM とカートに入れる割合が戻ったか。両方戻れば2割ずつ上げる</div>
+    <div><b>12/27 朝</b>伸縮ガラスクリーナーと快適マジックインソールの、残した広告の判定</div>
     <div><b>12/28 朝</b>美容の2商品がセールのあとに戻ったか</div>
     <div><b>12/30 朝</b>予算を毎日動かす試しの答え合わせ</div>
     <div><b>1/5 の週</b>押す人の減りは季節か、広告の側か</div>
     <div><b>1/20</b>目標（1日10万円）と新商品10本の答え合わせ</div>
   </div>
-  <p class="note">数字は Shopify の売上・原価と Meta の広告費から出したものです。「1人呼ぶ値段」は広告費 ÷ リンクのクリック数、「倍率」は粗利 ÷ 広告費。12/11 の版にあった「夜の注文が少ない」「検索からの注文が止まった」は、12/12 に元に戻りました（理由は未確認）。</p>
+  <p class="note">数字は Shopify の売上・原価と Meta の広告費から出したものです。「1人呼ぶ値段」は広告費 ÷ リンクのクリック数、「倍率」は粗利 ÷ 広告費。利益は、決済の手数料を引く前です。12/11 の版にあった「夜の注文が少ない」「検索からの注文が止まった」は、12/12 に元に戻りました（理由は未確認）。</p>
 </div></section>
