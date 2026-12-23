@@ -1,5 +1,5 @@
 <title>広告運用ルール</title>
-<meta name="claude:search" content="ネットショップのMeta広告を毎朝どう動かすかを1枚にまとめたルールブック。儲けの式、倍率の線、広告セットを5つに分ける流れ、予算の基準、新しい動画と新商品の試し方、やらないことを、図と表で並べている。運用マニュアル、判断フロー、チェックリストの類。">
+<meta name="claude:search" content="ネットショップのMeta広告を毎朝どう動かすかを1枚にまとめたルールブック。儲けの式、倍率の線、見る数字と見ない数字、広告ごとの方針の表、予算の基準、新しい動画と新商品の試し方、やらないことを、図と表で並べている。運用マニュアル、判断フロー、チェックリストの類。">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600;800&family=Noto+Sans+JP:wght@400;600;800&display=swap" rel="stylesheet">
@@ -79,53 +79,59 @@ td.k{font:800 15px "Red Hat Display",sans-serif;white-space:nowrap}
 .cal b{display:block;font:800 18px "Red Hat Display",sans-serif}
 .alt{background:var(--panel)}
 .note{font-size:13px;color:var(--mute);margin-top:10px}
+.chip{display:inline-block;border-left:6px solid;border-radius:6px;padding:4px 12px;font-size:15px;font-weight:800;color:var(--ink)}
+.plan td.num{white-space:nowrap}.grp th{border-bottom:0;padding-top:18px}
 @media(max-width:900px){.grid2{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.eq{grid-template-columns:minmax(0,1fr)}.op{display:none}.q{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr)}.gate{grid-template-columns:minmax(0,1fr)}.tick{font-size:12px;width:4.4em}.ruler{height:140px}table{font-size:13px}th,td{padding:6px 4px}}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mute)}.grp tr:first-child{border:0}}
 </style>
 
 <section class="band top"><div class="wrap">
   <h1>広告運用ルール</h1>
-  <p class="lede">儲けは「来た1人から残る粗利 ÷ 1人呼ぶ値段」で決まる。夏から落ちたのは<b>押す人の数</b>。動かせるのは お金の置き場所・動画・商品 の3つだけ。</p>
+  <p class="lede">儲けは「来た1人から残る粗利 ÷ 1人呼ぶ値段」で決まる。夏から悪くなったのは<b>見せる値段の上がりと、押す人の減り</b>。動かせるのは お金の置き場所・動画・商品 の3つだけ。</p>
   <div class="eq" aria-label="儲けの式">
-    <div class="term"><small>1,000回見せる値段（CPM）</small><div class="big">2,717円</div><em class="fixed">相場・動かせない</em></div>
+    <div class="term"><small>1,000回見せる値段（CPM）</small><div class="big">3,006円</div><em class="fixed">相場・動かせない</em></div>
     <div class="op">÷</div>
-    <div class="term"><small>1,000回で押す人（CTR×10）</small><div class="big">24.6人</div><em class="move">動画で動く</em></div>
+    <div class="term"><small>1,000回で押す人（CTR×10）</small><div class="big">28.4人</div><em class="move">動画で動く</em></div>
     <div class="op">=</div>
-    <div class="term"><small>1人呼ぶ値段</small><div class="big">110円</div><em class="fixed">結果</em></div>
+    <div class="term"><small>1人呼ぶ値段</small><div class="big">106円</div><em class="fixed">結果</em></div>
   </div>
   <div class="eq" style="margin-top:10px">
-    <div class="term"><small>来た1人から残る粗利</small><div class="big">144円</div><em class="move">商品・ページで動く</em></div>
+    <div class="term"><small>来た1人から残る粗利</small><div class="big">141円</div><em class="move">商品・ページで動く</em></div>
     <div class="op">÷</div>
-    <div class="term"><small>1人呼ぶ値段</small><div class="big">110円</div><em class="fixed">上の結果</em></div>
+    <div class="term"><small>1人呼ぶ値段</small><div class="big">106円</div><em class="fixed">上の結果</em></div>
     <div class="op">=</div>
-    <div class="term res"><small>倍率（粗利 ÷ 広告費）</small><div class="big">1.31</div><em class="fixed" style="color:#0b1f4b;background:#e8edf7">12/10 の1日</em></div>
+    <div class="term res"><small>倍率（粗利 ÷ 広告費）</small><div class="big">1.33</div><em class="fixed" style="color:#0b1f4b;background:#e8edf7">12/16〜22 の7日</em></div>
   </div>
-  <p class="then">7月後半: 1人呼ぶ値段 <span class="num">74円</span>・残る粗利 <span class="num">128円</span>・倍率 <span class="num">1.74</span>（1,000回で押す人 <span class="num">34.8人</span>）。残る粗利はいまのほうが多い。差は押す人。</p>
+  <p class="then">7月後半: 1人呼ぶ値段 <span class="num">74円</span>・残る粗利 <span class="num">128円</span>・倍率 <span class="num">1.74</span>（1,000回で押す人 <span class="num">34.8人</span>）。残る粗利はいまのほうが多い。差は見せる値段（2,506円 → 3,006円）と押す人。</p>
 </div></section>
 
 <section class="band"><div class="wrap">
   <h2>倍率の線</h2>
   <p class="sub">倍率 ＝ 来た1人から残る粗利 ÷ 1人呼ぶ値段。利益 ＝（倍率 − 1）× 広告費。決めるのはこの数字だけで、CPM・クリック率・買う割合は「どこで落ちたか」を探す用。</p>
   <div class="ruler" id="ruler"></div>
-  <p class="note">目盛りは 0.8〜2.0。いま＝店の直近7日（12/04〜10）。決済手数料を入れると損益ゼロは約 1.05。</p>
+  <p class="note">目盛りは 0.8〜2.0。いま＝店の直近7日（12/16〜22）。決済手数料を入れると損益ゼロは約 1.05。</p>
 </div></section>
 
 <section class="band alt"><div class="wrap">
-  <h2>広告セットを5つに分ける（毎朝の「どこから手をつけるか」）</h2>
-  <p class="sub">上から順に問う。数字は14日／7日の倍率（12/10 時点）。予算を実際に動かすのは下の「予算の基準」だけで、この分け方は手を入れる先を決める用。</p>
-  <div class="flow">
-    <div class="q"><div class="ask"><span class="n">問1</span><br>出して7日以内？ または注文が少なくぶれの範囲？</div>
-      <div class="cls c5"><h3>⑤ 判定待ち</h3><p>新商品・試しの基準で見る</p><ul><li>ナノガラス爪やすり <span class="num">1.32／1.35</span></li><li>姿勢サポートチェア <span class="num">1.16</span>・ナノガラス脱毛パッド２冬テスト（12/13 判定）</li><li>防風あったか裏起毛パンツ v2・むくみ取りかっさ v2（12/11〜）</li></ul></div></div>
-    <div class="q"><div class="ask"><span class="n">問2</span><br>14日の倍率が 1.5 以上？ → 7日も 1.5 以上なら①、7日が下なら②</div>
-      <div class="grid2" style="gap:10px">
-        <div class="cls c1"><h3>① 伸ばす</h3><p>予算を寄せる先（2割ずつ）</p><ul><li>W固定スマホ車載ホルダー -sab <span class="num">1.66／1.57</span></li><li>伸縮ガラスクリーナー sabu <span class="num">1.63／2.02</span></li><li>ナノガラス脱毛パッド２ <span class="num">1.54／1.57</span></li></ul></div>
-        <div class="cls c2"><h3>② 置いておく</h3><p>7日が 1.5 に戻るまで上げない</p><ul><li>スマートノーズEMS美顔器 v2 <span class="num">1.64／1.49</span></li><li>4-in-1マルチクリーナー <span class="num">1.52／1.39</span></li><li>クリアビューレインガードフィルム v2 <span class="num">1.51／1.36</span></li></ul></div>
-      </div></div>
-    <div class="q"><div class="ask"><span class="n">問3</span><br>押す人が減った？（クリック率がぶれの外で下がった、またはいちばん押された14日の 0.85倍以下）<br>かつ、目標のクリック率を出したことがある？</div>
-      <div class="cls c3"><h3>③ 新しい動画を別の広告セットで</h3><p>動画で戻せる見込みがある</p><ul><li>伸縮ガラスクリーナー（主） <span class="num">1.31／1.43</span>（9月 4.95% → 3.52%）</li><li>360°マルチクリップ車載スマホホルダー <span class="num">1.45／1.27</span></li></ul></div></div>
-    <div class="q"><div class="ask"><span class="n">それ以外</span><br>1.5 未満で、動画では届きにくい</div>
-      <div class="cls c4"><h3>④ 予算の基準で絞る</h3><p>同じ商品に①があれば、そちらへ寄せる（基準8）</p><ul><li>W固定スマホ車載ホルダー（主） <span class="num">1.17／1.34</span> → -sab へ</li><li>2WAY防眩サンバイザー <span class="num">1.35／1.13</span>・ワイド水切りワイパー <span class="num">1.22／1.35</span>・快適マジックインソール v3 <span class="num">1.21／1.01</span></li></ul></div></div>
-  </div>
+  <h2>見る数字は3つだけ</h2>
+  <p class="sub">広告セットを7日ずつ区切って、今週の数字が次の週の倍率をどれだけ当てるかを確かめた（11/04〜12/22・73組）。1つでよく当たる数字は無かった。いちばん続いて、少し当たったのは「1人呼ぶ値段」。</p>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>数字</th><th>使い道</th><th>線</th><th>いつ信じてよいか</th></tr></thead>
+    <tbody>
+    <tr><td><b>倍率</b>（粗利 ÷ 広告費）</td><td>予算を決める。これだけで決める</td><td>1.25 と 1.5</td><td>7日・その商品の全部の注文で</td></tr>
+    <tr><td><b>1人呼ぶ値段</b></td><td>動画の合否を早く決める</td><td>その広告の上限（来た1人から残る粗利 ÷ 1.25）以下</td><td>約150クリック（±8%）。次の週もほぼ同じ値段が続く</td></tr>
+    <tr><td><b>来た100人の注文</b></td><td>商品の合否を決める</td><td>呼ぶ値段しだい: 80円なら 2.6件・100円 3.3件・150円 4.9件・230円 7.6件で倍率 1.25</td><td>注文 20件から（それでも ±22%）。次の週は大きく動く</td></tr>
+    </tbody></table></div>
+  <p class="note">CPM・クリック率・3秒まで見た割合・見た人が押す割合・カートに入れる割合は「どこで落ちたか」を探すときだけ見る。1週間の倍率が 1.5 以上だった広告のクリック率は 1.5〜4.6%、カートに入れる割合は 4.3〜13.2% とばらばら＝高ければ成功という線は無い。例外は新しい広告の「見た人が押す 8%」。</p>
+  <p class="note">いちばん良い広告だけに集めない: 1週間の倍率が 1.5 以上だった広告の次の週は 1.18、1.25〜1.5 だった広告は 1.30（印つきの注文だけ）。注文が1週間 20〜30件では ±20% ぶれるため。</p>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>いまの広告ごとの方針（12/22 まで）</h2>
+  <p class="sub">倍率は商品の7日（12/16〜22・全部の注文。カタログだけは印つきの注文）。上限は、来た1人から残る粗利（12/09〜22）から出した「倍率 1.25 になる呼ぶ値段」。</p>
+  <div class="scroll"><table class="stack plan"><thead><tr><th>広告</th><th>倍率</th><th>1人呼ぶ値段</th><th>上限</th><th>いまの状態とやること</th></tr></thead><tbody class="grp"><tr><th colspan="5"><span class="chip c1">伸ばす</span></th></tr><tr><td><b>油膜除去＆撥水ガラスクリーナー</b></td><td class="num">1.85</td><td class="num">140円</td><td class="num">208円</td><td>押す人はふつう・来た人がとてもよく買う。12/24 の朝、前日も 1.5 以上なら2割上げる。7日判定 12/25</td></tr><tr><td><b>ソーラー充電式トランクセンサーライト</b></td><td class="num">1.87</td><td class="num">88円</td><td class="num">131円</td><td>安く呼べている。7日判定 12/25。条件がそろえば2割ずつ上げる</td></tr><tr><td><b>W固定スマホ車載ホルダー 主／-sab</b></td><td class="num">1.52</td><td class="num">90円／86円</td><td class="num">106円／83円</td><td>7日は良いが 12/22 は注文0。12/24 の朝に、上げる前へ戻すかを決める。動画は足さない</td></tr><tr><td><b>カタログ全部（テスト）</b></td><td class="num">1.75</td><td class="num">71円</td><td class="num">81円</td><td>止めた商品まで拾って売れている。いまのまま</td></tr></tbody><tbody class="grp"><tr><th colspan="5"><span class="chip c3">呼ぶ値段を下げる</span></th></tr><tr><td><b>高見えレザードアポケット v2</b></td><td class="num">1.62</td><td class="num">233円</td><td class="num">313円</td><td>よく買われるが、呼ぶ値段が店でいちばん高い。新しい動画 C を試し中。180円以下で続け・220円超で負け（12/29）</td></tr><tr><td><b>快適マジックインソール v4-2</b></td><td class="num">1.43</td><td class="num">147円</td><td class="num">138円</td><td>自分の広告の注文だけなら約1.0。広告 D だけで試し中。123円以下で続け（12/27）</td></tr><tr><td><b>伸縮ガラスクリーナー 主／sabu</b></td><td class="num">1.16</td><td class="num">124円／115円</td><td class="num">130円／107円</td><td>動画の疲れと相場。主は広告 C だけで試し中（12/27）。負けたら新しい動画</td></tr></tbody><tbody class="grp"><tr><th colspan="5"><span class="chip c2">そのまま保つ</span></th></tr><tr><td><b>クリアビューレインガードフィルム v2 コピー</b></td><td class="num">1.40</td><td class="num">124円</td><td class="num">169円</td><td>7日判定 12/26 まで触らない</td></tr><tr><td><b>4-in-1マルチクリーナー</b></td><td class="num">1.39</td><td class="num">89円</td><td class="num">92円</td><td>呼ぶ値段が上限すれすれ。上げない</td></tr><tr><td><b>スマートノーズEMS美顔器 v2</b></td><td class="num">1.33</td><td class="num">88円</td><td class="num">116円</td><td>呼ぶ値段は良い。12/16 から来た人が買わなくなった。動画では直らない。セールのあと（12/26・12/28）に戻るかを見る</td></tr></tbody><tbody class="grp"><tr><th colspan="5"><span class="chip c4">縮める候補</span></th></tr><tr><td><b>ナノガラス脱毛パッド２／冬テスト</b></td><td class="num">1.21</td><td class="num">79円／144円</td><td class="num">92円／132円</td><td>美顔器と同じで、来た人が買わなくなった。前日も7日も 1.25 未満なら2割下げる</td></tr><tr><td><b>ワイド水切りワイパー</b></td><td class="num">1.16</td><td class="num">118円</td><td class="num">126円</td><td>呼ぶ値段が上限すれすれ。前日も7日も 1.25 未満なら2割下げる</td></tr></tbody></table></div>
+  <p class="note">予算を実際に動かすのは、下の「予算の基準」に当たった朝だけ。</p>
 </div></section>
 
 <section class="band"><div class="wrap grid2">
@@ -181,7 +187,7 @@ td.k{font:800 15px "Red Hat Display",sans-serif;white-space:nowrap}
     <div class="step"><h3>4. 通ったら（仮）</h3><p>元の広告セットの予算の2割を新しい方へ移す（商品の合計は変えない）。その後も3日ごとに、① 1人呼ぶ値段が元より1割以上安い ② 印つきの売上÷広告費が元を下回らない、の両方が続く間だけ2割ずつ寄せる。逆向きになったら止める。元の広告セットはいきなり止めない。</p></div>
   </div>
   <div class="gate"><div class="go"><b>1割以上安い</b><br>続けて、元から2割ずつ寄せる</div><div class="mid"><b>差が1割以内</b><br>もう150クリック見る</div><div class="stop"><b>1割以上高い</b><br>止める</div></div>
-  <p class="note">いまの形（12/23）: 弱いほうの広告を止めて1本に寄せた3つ＝伸縮ガラスクリーナー（主）は C だけ・快適マジックインソール v4-2 は D だけ・電動スピンスクラバーは B だけ。高見えレザードアポケット v2 は B と C で結果待ち。次に動画を足す順: ① 伸縮ガラスクリーナー（12/27 の結果しだい・1人 108円以下で続け）② クリアビューレインガードフィルム v2 コピー＝同じ広告セットに足す。目安の線: 新しく届く人/1,000回が出した頃の半分近く かつ クリック率が2割以上落ちた広告（仮）。</p>
+  <p class="note">いまの形（12/23）: 弱いほうの広告を止めて1本に寄せた2つ＝伸縮ガラスクリーナー（主）は C だけ・快適マジックインソール v4-2 は D だけ。電動スピンスクラバーとホットビューラーは 12/23 に停止。高見えレザードアポケット v2 は B と C で結果待ち。次に動画を足す順: ① 伸縮ガラスクリーナー（12/27 の結果しだい・1人 108円以下で続け）② クリアビューレインガードフィルム v2 コピー＝同じ広告セットに足す。目安の線: 新しく届く人/1,000回が出した頃の半分近く かつ クリック率が2割以上落ちた広告（仮）。</p>
 </div></section>
 
 <section class="band"><div class="wrap grid2">
@@ -191,7 +197,7 @@ td.k{font:800 15px "Red Hat Display",sans-serif;white-space:nowrap}
     <div class="scroll"><table>
       <tr><th>条件</th><th>根拠</th></tr>
       <tr><td>車まわり（洗う・拭く・見えやすくする）</td><td>車まわり 4/7 当たり・身につける防寒 0/7</td></tr>
-      <tr><td>来た100人で5〜6個売れる（残る粗利 170円以上）</td><td>いまの新しい広告は1人 約136円</td></tr>
+      <tr><td>見た人が押す 8% 以上 <b>と</b> 来た100人で5個以上（残る粗利 170円以上）の両方</td><td>37本で確かめた: 押される・買われる 1.93／押される・買われない 1.15（冬物5本は全部ここ）</td></tr>
       <tr><td>1人が2個以上使う物</td><td>残る粗利は「1個の粗利」より「100人あたりの個数」とつながる（相関 +0.81）</td></tr>
       <tr><td>原価は売値の25%以下</td><td>利益率 30% に届いた4本は全部 原価 26% 以下</td></tr>
     </table></div>
@@ -205,7 +211,7 @@ td.k{font:800 15px "Red Hat Display",sans-serif;white-space:nowrap}
       <tr><td><b>車まわりの新商品を週3本</b>（1/15 までに10本）</td><td>16本の平均 +101,881円。11/11 からの11本だけなら +22,263円</td></tr>
       <tr><td><b>出し直しは原則やめる</b>（直前まで 1.4 以上で売れていて、新しい動画があるものだけ）</td><td>26本の平均 +12,786円・17本が赤字</td></tr>
       <tr><td><b>黒字の広告は下げない</b></td><td>7日 1.25 以上の商品は、翌日も広告費1万円あたり +4,105〜5,010円</td></tr>
-      <tr><td><b>1人呼ぶ値段の3日平均が 95円以下になったら増やす</b>（7日 1.5 以上の商品を2割ずつ・合計 20万円まで）</td><td>12/15〜21 は 106円・倍率 1.35。95円なら約1.5（買われ方が同じと置いた目安）</td></tr>
+      <tr><td><b>1人呼ぶ値段の3日平均が 95円以下、かつカートに入れる割合が 5% 台に戻ったら増やす</b>（7日 1.5 以上の商品を2割ずつ・合計 20万円まで）</td><td>12/15〜21 は 106円・倍率 1.35。95円なら約1.5（買われ方が同じと置いた目安）</td></tr>
     </table></div>
     <p class="note">1/20 の分かれ道: 10本出して当たり（最初の2週で1日1万円以上）が1本以下なら、車まわりの本数を減らして春夏物の準備を前倒しする。</p>
   </div>
@@ -215,8 +221,8 @@ td.k{font:800 15px "Red Hat Display",sans-serif;white-space:nowrap}
   <h2>これからの判定日</h2>
   <div class="cal">
     <div><b>12/24</b>W固定スマホ車載ホルダー・油膜除去＆撥水ガラスクリーナー・4-in-1マルチクリーナー 上げたあとの確認（4-2）</div>
-    <div><b>12/25</b>ソーラー充電式トランクセンサーライト・油膜除去＆撥水ガラスクリーナー 7日・ホットビューラーを続けるか</div>
-    <div><b>12/26</b>電動スピンスクラバー 広告B＝1人 150円以下で続け・189円を超えていたら終わり・間はもう2日。クリアビューレインガードフィルム v2 コピー 7日。この日から相場の下がりを毎朝見る</div>
+    <div><b>12/25</b>ソーラー充電式トランクセンサーライト・油膜除去＆撥水ガラスクリーナー 7日</div>
+    <div><b>12/26</b>クリアビューレインガードフィルム v2 コピー 7日。この日から相場の下がりを毎朝見る</div>
     <div><b>12/27</b>伸縮ガラスクリーナー（主）広告C＝4日で注文7件以上なら続け・5件以下なら新しい動画。快適マジックインソール v4-2 広告D＝1人 123円以下で続け</div>
     <div><b>12/28</b>ナノガラス脱毛パッドがセール後に戻ったか</div>
     <div><b>12/29</b>高見えレザードアポケット v2 の新しい動画（12/26 に途中経過）</div>
@@ -227,10 +233,11 @@ td.k{font:800 15px "Red Hat Display",sans-serif;white-space:nowrap}
 </div></section>
 
 <script>
+for(const t of document.querySelectorAll('.stack')){const h=[...t.tHead.rows[0].cells].map(c=>c.textContent);for(const r of t.querySelectorAll('tbody tr'))[...r.cells].forEach((c,i)=>{if(c.tagName==='TD')c.dataset.l=h[i]})}
 {
   const lo=0.8,hi=2.0,pos=v=>((v-lo)/(hi-lo)*100).toFixed(2)+'%';
   const ticks=[[1.0,'損益ゼロ'],[1.25,'下げる線'],[1.5,'上げる線'],[1.69,'利益率30%']];
-  const pins=[[1.39,'いま 1.39','now'],[1.74,'7月後半 1.74','sum']];
+  const pins=[[1.33,'いま 1.33','now'],[1.74,'7月後半 1.74','sum']];
   const el=document.getElementById('ruler');
   el.innerHTML='<div class="axis"></div>'+ticks.map(([v,t])=>`<div class="tick" style="left:${pos(v)}"><b>${v.toFixed(2)}</b>${t}</div>`).join('')+pins.map(([v,t,c])=>`<div class="pin ${c}" style="left:${pos(v)}"><b>${t}</b></div>`).join('');
 }
