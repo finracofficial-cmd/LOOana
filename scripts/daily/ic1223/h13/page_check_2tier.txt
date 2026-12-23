@@ -1,0 +1,4 @@
+■ 伸縮ガラスクリーナー（Instagram のアプリ内の名乗り・iPhone 13 の大きさ）: HTTP 200・429 が 0件
+  「2個購入」を選べた=true・ボタン「カートに追加する」を押せた=true・カートへの送信 8回
+  最初の送信の中身: {"items":[{"id":"50036871987442","quantity":2,"properties":{"_pumper_v2_basic-tier":"muyskqhm7eg2i1:muyskqhm7eg2i1-2:bd274266-4418-4b87-af70-01d9f15d619e"}},{"id":"67627474878706","quantity":1,"properties":{"_pumper_v2_progressive-free-gift":"muyskqhm7eg2i1:muyskqhm7eg2i1-2:bd274266-4418-4b87-af70-01d9f15d619e"}}]}
+  枠の文: 限定セール 1個購入 ¥3,980 ¥9,980 限定セール中！⏰ 2個購入で10％オフ ¥7,164 ¥19,960 ブルー ブルー さらに10%オフ！一番人気🥇 3個購入で15％オフ ¥10,149 ¥29,940 さらに15%オフ！一番お得💵 VIP特典 VIP特典が反映されました🎉 1x VIP特典（無料
