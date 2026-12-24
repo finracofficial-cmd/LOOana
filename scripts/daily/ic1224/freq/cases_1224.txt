@@ -1,0 +1,23 @@
+12/24 13時台 ユーザー「他の人の事例もしらべてよ」（直前の話＝同じ広告の予算をどのくらいの間隔で動かすか。CVR 3% が低いのかも一緒に調べた）
+外の資料のまとめ。LOOTY のデータではない。体験談・業者の記事が中心で、毎日と3日おきをきちんと比べた実験は見つからなかった。
+
+■ 予算を動かす間隔（本文を読んだもの）
+・mureo（広告ツールの会社・自分のアカウントの実例）: 日予算 1,500→3,000円（2倍）＋翌日に動画2本。CPM 8,037→10,346円・8日で獲得1件。CPM は変更前から上がっていて、予算のせいだけとは言えないと本人が書いている https://mureo.io/blog/meta-ads-learning-phase-reset/
+・リプラスアジア（代理店）: 1日1万→5万円で獲得単価が3倍になったという相談例（裏づけなし）。1回20%以内・24時間〜3,4日あける。自社の実務の数字で Meta の公式ではないと明記 https://re-plus.asia/trend/meta-ads-budget-scaling/
+・トップキャスト（代理店・note）: 週に1回20%ずつ。「1日単位で予算を上下させるのは、アルゴリズムに対するノイズになります」。悪化したら元に戻して原因を調べる。実例の数字なし https://note.com/topcast/n/n023cbac8a79a
+・River（代理店・note）: 1〜2週間ごとに15〜20%。実例の数字なし https://note.com/river_ad_agency/n/n1a7a37b7d013
+・ROAZ（ツールの会社）: 広告セットの週の購入数で間隔を変える。25件未満は 4〜7日ごとに10〜15%・25〜50件は 3〜4日ごとに15〜20%・50〜150件は 2〜3日ごとに20〜30%。例の数字は架空と明記 https://roaz.app/blog/how-much-to-increase-meta-ads-budget
+・ROAS PIG（ツールの会社）: ふつうは週15〜20%。ほかの形として 3〜4日ごとに10〜15%・毎日なら3〜5%ずつ https://roaspig.com/blog/budget-increase-frequency-meta-ads/
+・プロパゲート（代理店・note）＝毎日動かす側: その日に目標単価で1件でも売れたら日予算を一気に5倍、翌朝に元へ戻す。成績の数字は書かれていない https://note.com/propagate/n/n31134e3308f6
+・ad-stack: Meta のヘルプの文を引用（頻繁な予算の変更は学習のやり直しになりうる）。20%という数字は Meta の文書に見つからない、とも https://www.ad-stack.ai/blog/does-increasing-budget-reset-learning-phase/
+・AdOps: 6時間ごとに+20%の自動ルールの例があるが、数字は架空と明記 https://www.adops.id/use-cases/ecommerce-scaling/
+・その日のうちに上げ続ける形（surf scaling）はブラックフライデーなどセールの日の手として書かれている。検索の要約だけで確認
+
+■ CVR 約3% はほかの店と比べてどうか（本文を読んだもの）
+・Shopify 公式ブログ（Littledata）: 店の平均 1.3%・上位2割は 2.8% 以上・スマホ 1.5% https://www.shopify.com/blog/ecommerce-benchmarks
+・Shogun 745店（2026年1〜6月）: 真ん中 1.74%・上位25% の線 3.39%・車用品の真ん中 1.26%（31店） https://blendcommerce.com/blogs/shopify/ecommerce-conversion-rate-benchmarks-2026
+・Shopify 日本のブログ: 日本の EC の平均 約3〜3.8%（どんな店を数えたかは書かれていない） https://www.shopify.com/jp/blog/cro-statistics
+
+■ LOOTY への読み方
+・いま配信中の16の広告セットの週の購入（Meta 計上・12/17〜23）: 50件以上 1（ナノガラス脱毛パッド２ 58）・25〜49件 1（カタログ全部（テスト）32）・25件未満 14 → ROAZ の表なら、ほとんどが 4〜7日おき。12/24 昼に出した「3日あける」案と同じ向き（3日でも短い側）
+・CVR 約3% は Shopify の店の中では上位2〜3割の線のあたり
