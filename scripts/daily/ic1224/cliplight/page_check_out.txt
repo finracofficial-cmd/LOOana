@@ -1,0 +1,22 @@
+HTTP 200
+クリップ式ソーラーセンサーライト 5
+4,980 4
+8,964 2
+12,699 2
+92灯 3
+600ルーメン 2
+IP65 1
+9cm 1
+Type-C 4
+暖色 3
+白色 2
+バッテリー 0
+mAh 0
+カートに追加する 1
+other product names なし
+add button true false カートに追加する
+page errors 4 [
+  "TypeError: Cannot set properties of null (setting 'textContent')",
+  "TypeError: Cannot set properties of null (setting 'textContent')",
+  "TypeError: Cannot set properties of null (setting 'textContent')"
+]
