@@ -6,7 +6,7 @@ raw.json: graphql の結果。p14（着いたページ別 sessions・カート�
 外すのはユーザー（Shopify の商品の「公開」で Facebook & Instagram をオフ）。すでに外したものは OFF に足す"""
 import json,sys,math
 NAME={'thickened-magic-cleaning-cloth':'クリア仕上げガラスクロス','outdoor-warming-heated-blanket':'3WAY着る電気ブランケット','trapezius-neck':'ネックマッサージャー','silicone-magnetic-door-lock':'マグネットドアクッション','nano-fine-fiber':'伸縮ガラスクリーナー','vacuum-adsorption-car':'W固定スマホ車載ホルダー','vehicle-mounted-storage':'高見えレザードアポケット','reciprocating-shaver':'携帯電動シェーバー','car-phone-holder':'360°マルチクリップ車載スマホホルダー','hotel-toilet':'壁掛けディスペンサー','washable-reusable':'ナノガラス脱毛パッド','car-wiper-hole':'ワイパーリフレッシュツール','soft-silicone-car-squeegee':'ワイド水切りワイパー','portable-small-wireless':'4-in-1マルチクリーナー','car-day-and-night':'2WAY防眩サンバイザー','waterproof-film':'クリアビューレインガードフィルム','car-multifunction-storage':'ドアサイド収納ボックス','thickened-toka':'ふわとろ高密度ブランケット'}
-OFF={'クリア仕上げガラスクロス'}   # 12/24 18:58 にユーザーが Facebook & Instagram から外した
+OFF={'クリア仕上げガラスクロス','3WAY着る電気ブランケット'}   # 12/24 18:58・19:06 にユーザーが Facebook & Instagram から外した
 le=lambda k,m:sum(math.exp(-m)*m**i/math.factorial(i) for i in range(k+1))
 d=json.load(open(sys.argv[1])); d=d.get('data',d); R=lambda k:d[k]['tableData']['rows']
 g=lambda r:(int(r['sessions']),int(r['sessions_with_cart_additions']),int(r['sessions_that_completed_checkout']))
