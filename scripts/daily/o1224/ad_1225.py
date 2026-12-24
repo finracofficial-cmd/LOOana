@@ -5,7 +5,8 @@
 import csv, collections, json, os, re, math
 D = os.path.dirname(os.path.abspath(__file__)) + '/'
 END = '2026-12-24'
-D7 = [f'2026-12-{d:02d}' for d in range(17, 24)]
+import datetime as _dt
+D7 = [(_dt.date.fromisoformat(END) - _dt.timedelta(days=i)).isoformat() for i in range(6, -1, -1)]   # 窓は END から作る（12/25 に直した。直す前は 12/17〜23 になっていた）
 SITE = 103   # 直近14日のサイト平均の1人呼ぶ値段（start_1225）
 # 7日の粗利率（prod_profit_1224.txt から）
 GM = {}
