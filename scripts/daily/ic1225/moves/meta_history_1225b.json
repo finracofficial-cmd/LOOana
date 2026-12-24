@@ -1,0 +1,236 @@
+[
+ {
+  "time_jst": "2026-12-25 01:48:03",
+  "campaign_id": "52593614043212",
+  "campaign": "ソーラー充電式トランクセンサーライト",
+  "type": "CAMPAIGN",
+  "operation": "UPDATE_AD_SET_RUN_STATUS",
+  "change": [
+   "アクティブ",
+   "処理待ち"
+  ],
+  "by": "ユーザー",
+  "app": "Power Editor"
+ },
+ {
+  "time_jst": "2026-12-25 01:48:03",
+  "campaign_id": "52593614043212",
+  "campaign": "ソーラー充電式トランクセンサーライト",
+  "type": "CAMPAIGN",
+  "operation": "UPDATE_AD_SET_BUDGET",
+  "change": [
+   12000,
+   14000
+  ],
+  "by": "ユーザー",
+  "app": "Power Editor"
+ },
+ {
+  "time_jst": "2026-12-25 01:48:21",
+  "campaign_id": "52593614043212",
+  "campaign": "ソーラー充電式トランクセンサーライト",
+  "type": "CAMPAIGN",
+  "operation": "UPDATE_AD_SET_RUN_STATUS",
+  "change": [
+   "処理待ち",
+   "アクティブ"
+  ],
+  "by": "ユーザー",
+  "app": "Power Editor"
+ },
+ {
+  "time_jst": "2026-12-25 02:04:14",
+  "campaign_id": "52594297757812",
+  "campaign": "C",
+  "type": "ADGROUP",
+  "operation": "UPDATE_AD_RUN_STATUS_TO_BE_SET_AFTER_REVIEW",
+  "change": [
+   "アクティブ",
+   "オフ"
+  ],
+  "by": "ユーザー",
+  "app": "Power Editor"
+ },
+ {
+  "time_jst": "2026-12-25 02:04:14",
+  "campaign_id": "52594297757812",
+  "campaign": "C",
+  "type": "ADGROUP",
+  "operation": "UPDATE_AD_RUN_STATUS",
+  "change": [
+   "アクティブ",
+   "処理待ち"
+  ],
+  "by": "ユーザー",
+  "app": "Power Editor"
+ },
+ {
+  "time_jst": "2026-12-25 02:04:18",
+  "campaign_id": "52593667485212",
+  "campaign": "B",
+  "type": "ADGROUP",
+  "operation": "UPDATE_AD_RUN_STATUS_TO_BE_SET_AFTER_REVIEW",
+  "change": [
+   "オフ",
+   "アクティブ"
+  ],
+  "by": "ユーザー",
+  "app": "Power Editor"
+ },
+ {
+  "time_jst": "2026-12-25 02:04:18",
+  "campaign_id": "52593667485212",
+  "campaign": "B",
+  "type": "ADGROUP",
+  "operation": "UPDATE_AD_RUN_STATUS",
+  "change": [
+   "オフ",
+   "処理待ち"
+  ],
+  "by": "ユーザー",
+  "app": "Power Editor"
+ },
+ {
+  "time_jst": "2026-12-25 02:04:31",
+  "campaign_id": "52594297757812",
+  "campaign": "C",
+  "type": "ADGROUP",
+  "operation": "UPDATE_AD_RUN_STATUS",
+  "change": [
+   "処理待ち",
+   "オフ"
+  ],
+  "by": "ユーザー",
+  "app": "Power Editor"
+ },
+ {
+  "time_jst": "2026-12-25 02:04:36",
+  "campaign_id": "52593667485212",
+  "campaign": "B",
+  "type": "ADGROUP",
+  "operation": "UPDATE_AD_RUN_STATUS",
+  "change": [
+   "処理待ち",
+   "アクティブ"
+  ],
+  "by": "ユーザー",
+  "app": "Power Editor"
+ },
+ {
+  "time_jst": "2026-12-25 02:05:01",
+  "campaign_id": "52583270619212",
+  "campaign": "ワイド水切りワイパー",
+  "type": "CAMPAIGN",
+  "operation": "UPDATE_AD_SET_RUN_STATUS",
+  "change": [
+   "アクティブ",
+   "処理待ち"
+  ],
+  "by": "ユーザー",
+  "app": "Power Editor"
+ },
+ {
+  "time_jst": "2026-12-25 02:05:01",
+  "campaign_id": "52583270619212",
+  "campaign": "ワイド水切りワイパー",
+  "type": "CAMPAIGN",
+  "operation": "UPDATE_AD_SET_BUDGET",
+  "change": [
+   6000,
+   5000
+  ],
+  "by": "ユーザー",
+  "app": "Power Editor"
+ },
+ {
+  "time_jst": "2026-12-25 02:05:18",
+  "campaign_id": "52583270619212",
+  "campaign": "ワイド水切りワイパー",
+  "type": "CAMPAIGN",
+  "operation": "UPDATE_AD_SET_RUN_STATUS",
+  "change": [
+   "処理待ち",
+   "アクティブ"
+  ],
+  "by": "ユーザー",
+  "app": "Power Editor"
+ },
+ {
+  "time_jst": "2026-12-25 02:09:21",
+  "campaign_id": "52590122221812",
+  "campaign": "C",
+  "type": "ADGROUP",
+  "operation": "UPDATE_AD_RUN_STATUS_TO_BE_SET_AFTER_REVIEW",
+  "change": [
+   "アクティブ",
+   "オフ"
+  ],
+  "by": "ユーザー",
+  "app": "Power Editor"
+ },
+ {
+  "time_jst": "2026-12-25 02:09:21",
+  "campaign_id": "52590122221812",
+  "campaign": "C",
+  "type": "ADGROUP",
+  "operation": "UPDATE_AD_RUN_STATUS",
+  "change": [
+   "アクティブ",
+   "処理待ち"
+  ],
+  "by": "ユーザー",
+  "app": "Power Editor"
+ },
+ {
+  "time_jst": "2026-12-25 02:09:25",
+  "campaign_id": "52565416390412",
+  "campaign": "A",
+  "type": "ADGROUP",
+  "operation": "UPDATE_AD_RUN_STATUS_TO_BE_SET_AFTER_REVIEW",
+  "change": [
+   "オフ",
+   "アクティブ"
+  ],
+  "by": "ユーザー",
+  "app": "Power Editor"
+ },
+ {
+  "time_jst": "2026-12-25 02:09:25",
+  "campaign_id": "52565416390412",
+  "campaign": "A",
+  "type": "ADGROUP",
+  "operation": "UPDATE_AD_RUN_STATUS",
+  "change": [
+   "オフ",
+   "処理待ち"
+  ],
+  "by": "ユーザー",
+  "app": "Power Editor"
+ },
+ {
+  "time_jst": "2026-12-25 02:09:39",
+  "campaign_id": "52590122221812",
+  "campaign": "C",
+  "type": "ADGROUP",
+  "operation": "UPDATE_AD_RUN_STATUS",
+  "change": [
+   "処理待ち",
+   "オフ"
+  ],
+  "by": "ユーザー",
+  "app": "Power Editor"
+ },
+ {
+  "time_jst": "2026-12-25 02:09:45",
+  "campaign_id": "52565416390412",
+  "campaign": "A",
+  "type": "ADGROUP",
+  "operation": "UPDATE_AD_RUN_STATUS",
+  "change": [
+   "処理待ち",
+   "アクティブ"
+  ],
+  "by": "ユーザー",
+  "app": "Power Editor"
+ }
+]
