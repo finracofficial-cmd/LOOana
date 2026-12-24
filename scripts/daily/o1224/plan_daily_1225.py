@@ -12,7 +12,10 @@ for r in csv.DictReader(open('data/budget-snapshots.csv', encoding='utf-8')):
 AD = collections.defaultdict(dict)
 for d, c, v in csv.reader(open('data/daily/daily_ad.csv', encoding='utf-8')):
     if d[:4] == '2026': AD[c][d] = int(v)
-D7 = [(datetime.date(2026, 12, 23) - datetime.timedelta(i)).isoformat() for i in range(6, -1, -1)]
+nxt0 = lambda d: (datetime.date.fromisoformat(d) + datetime.timedelta(1)).isoformat()
+END = '2026-12-24'   # 前日。12/25 01時台に 12/23 のままだったのを直した（カタログの倍率と7日の消化が1日ずれていた）
+D7 = [(datetime.date.fromisoformat(END) - datetime.timedelta(i)).isoformat() for i in range(6, -1, -1)]
+assert nxt0(END) == max(SN) and all(END in AD[c] for c in ('カタログ全部（テスト）', '伸縮ガラスクリーナー')), (END, max(SN))
 nxt = lambda d: (datetime.date.fromisoformat(d) + datetime.timedelta(1)).isoformat()
 # 商品 → （売上の表の名前, 広告費のキャンペーン名, 予算の記録のキャンペーン名）
 PR = [('ナノガラス脱毛パッド', ['ナノガラス脱毛パッド'], ['ナノガラス脱毛パッド']), ('伸縮ガラスクリーナー', ['伸縮ガラスクリーナー'], ['伸縮ガラスクリーナー']),

@@ -1,0 +1,98 @@
+[
+ {
+  "time_jst": "2026-12-25 01:20:38",
+  "id": "52594558105812",
+  "name": "コードレス毛玉クリーナーv3",
+  "operation": "UPDATE_CAMPAIGN_RUN_STATUS",
+  "change": [
+   "アクティブ",
+   "オフ"
+  ],
+  "by": "ユーザー",
+  "app": "Power Editor"
+ },
+ {
+  "time_jst": "2026-12-25 01:21:41",
+  "id": "52593610180612",
+  "name": "油膜除去＆撥水ガラスクリーナー",
+  "operation": "UPDATE_AD_SET_BUDGET",
+  "change": [
+   8000,
+   9500
+  ],
+  "by": "ユーザー",
+  "app": "Power Editor"
+ },
+ {
+  "time_jst": "2026-12-25 01:22:11",
+  "id": "6966272711408",
+  "name": "カタログ全部（テスト）",
+  "operation": "UPDATE_AD_SET_BUDGET",
+  "change": [
+   15000,
+   18000
+  ],
+  "by": "ユーザー",
+  "app": "Power Editor"
+ },
+ {
+  "time_jst": "2026-12-25 01:22:50",
+  "id": "52550574687212",
+  "name": "W固定スマホ車載ホルダー",
+  "operation": "UPDATE_AD_SET_BUDGET",
+  "change": [
+   7000,
+   9000
+  ],
+  "by": "ユーザー",
+  "app": "Power Editor"
+ },
+ {
+  "time_jst": "2026-12-25 01:24:32",
+  "id": "6982375684808",
+  "name": "ナノガラス脱毛パッド２",
+  "operation": "UPDATE_AD_SET_BUDGET",
+  "change": [
+   13000,
+   10000
+  ],
+  "by": "ユーザー",
+  "app": "Power Editor"
+ },
+ {
+  "time_jst": "2026-12-25 01:28:15",
+  "id": "52585638480612",
+  "name": "スマートノーズEMS美顔器v2",
+  "operation": "UPDATE_AD_SET_BUDGET",
+  "change": [
+   9000,
+   7000
+  ],
+  "by": "ユーザー",
+  "app": "Power Editor"
+ },
+ {
+  "time_jst": "2026-12-25 01:36:17",
+  "id": "52565416390812",
+  "name": "伸縮ガラスクリーナー",
+  "operation": "UPDATE_AD_SET_BUDGET",
+  "change": [
+   7000,
+   5000
+  ],
+  "by": "ユーザー",
+  "app": "Power Editor"
+ },
+ {
+  "time_jst": "2026-12-25 01:36:33",
+  "id": "52564932932812",
+  "name": "4-in-1マルチクリーナー",
+  "operation": "UPDATE_AD_SET_BUDGET",
+  "change": [
+   9000,
+   7500
+  ],
+  "by": "ユーザー",
+  "app": "Power Editor"
+ }
+]
