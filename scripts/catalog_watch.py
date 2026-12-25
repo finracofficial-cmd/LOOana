@@ -1,4 +1,5 @@
 """カタログ全部（テスト）が、売れないページに人を送っていないかを見る（2026-12-24 ユーザー「今後カタログで送客して全然売れねーやつ来たらおしえて」）
+（12/25〜 外す・残すはここの人数ではなく scripts/catalog_money.py の広告費と粗利で決める。★は「人は多いが買われていない」の印だけ）
 使い方: python3 scripts/catalog_watch.py <raw.json> [保存先]
 取得: { p14: shopifyqlQuery(query:"FROM sessions SHOW sessions, sessions_with_cart_additions, sessions_that_completed_checkout WHERE utm_campaign = '6966272711008' GROUP BY landing_page_path SINCE <14日前> UNTIL <昨日> ORDER BY sessions DESC LIMIT 20"){parseErrors tableData{rows}} t14: 同じ文で GROUP BY なし・p30／t30: 30日前から（p30 は AND landing_page_path CONTAINS '/products/'・LIMIT 35）}
 raw.json: graphql の結果。p14（着いたページ別 sessions・カート・購入・直近14日・utm_campaign 6966272711008）と t14（合計）を別名で入れる
