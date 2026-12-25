@@ -6,7 +6,7 @@
  印つきで売れた商品と、見せた商品は同じとは限らない（別の商品を見て買った人もいる）"""
 import json,re,csv,collections,sys,os
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-COST=eval(re.search(r'^COST = (\{.*?\})',open(R+'/scripts/product_tabs.py',encoding='utf-8').read(),re.S|re.M)[1]); COST.update({'ナノガラス脱毛パッド':749,'優先配送':0})
+COST=eval(re.search(r'^COST = (\{.*?\})',open(R+'/scripts/product_tabs.py',encoding='utf-8').read(),re.S|re.M)[1]); COST.update({'ナノガラス脱毛パッド':749,'優先配送':0,'完全遮光・形状記憶・晴雨兼用・UV日傘':1309})
 nm=lambda x: re.sub(r'【[^】]*】','',x).replace('LOOTY','').strip()
 C=collections.defaultdict(lambda:[0.,0]); S=collections.defaultdict(lambda:[0,0.])
 for l in json.load(open(sys.argv[2]))['data']['data'].split('\n')[1:]:
