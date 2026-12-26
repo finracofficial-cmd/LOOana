@@ -1,0 +1,21 @@
+79本目 かかとアップインソール｜639033606386｜公開 2026-12-26T07:09:33Z（UTC）
+  URL: https://looty-japan.com/blogs/ニュース/heel-lift-insole-guide
+  登録内容と下書きの一致: OK（本文=True タイトル=True 要約=True タグ=True SEOタイトル=True SEO説明=True 公開=True 著者=True 画像=True）
+  公開ページ: HTTP 403 → 未確認（お店の接続確認などで開けない。開き直さずここで止めた）
+80本目 クリップ式ソーラーセンサーライト｜639033639154｜公開 2026-12-26T07:13:33Z（UTC）
+  URL: https://looty-japan.com/blogs/ニュース/clip-on-solar-sensor-light-guide
+  登録内容と下書きの一致: OK（本文=True タイトル=True 要約=True タグ=True SEOタイトル=True SEO説明=True 公開=True 著者=True 画像=True）
+  公開ページ: 未確認（前の1本で止めたので開いていない）
+81本目 ホットビューラー｜639033737458｜公開 2026-12-26T07:18:27Z（UTC）
+  URL: https://looty-japan.com/blogs/ニュース/heated-eyelash-curler-guide
+  登録内容と下書きの一致: OK（本文=True タイトル=True 要約=True タグ=True SEOタイトル=True SEO説明=True 公開=True 著者=True 画像=True）
+  公開ページ: 未確認（前の1本で止めたので開いていない）
+82本目 伸縮式2WAY洗車モップ｜639034065138｜公開 2026-12-26T07:52:18Z（UTC）
+  URL: https://looty-japan.com/blogs/ニュース/telescopic-2way-car-wash-mop-guide
+  登録内容と下書きの一致: OK（本文=True タイトル=True 要約=True タグ=True SEOタイトル=True SEO説明=True 公開=True 著者=True 画像=True）
+  公開ページ: 未確認（前の1本で止めたので開いていない）
+83本目 電動スピンスクラバー｜639034130674｜公開 2026-12-26T07:54:17Z（UTC）
+  URL: https://looty-japan.com/blogs/ニュース/electric-spin-scrubber-guide
+  登録内容と下書きの一致: OK（本文=True タイトル=True 要約=True タグ=True SEOタイトル=True SEO説明=True 公開=True 著者=True 画像=True）
+  公開ページ: 未確認（前の1本で止めたので開いていない）
+登録内容の NG: 0本・ブログの記事数 138（登録前 133）・公開ページは HTTP 403 で止めた
