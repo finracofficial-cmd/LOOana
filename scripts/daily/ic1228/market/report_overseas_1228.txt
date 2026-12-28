@@ -1,0 +1,136 @@
+海外マーケット・ドロップシッピングの売れ筋調べ（2026-12-28 作成・LOOTY のデータではない）
+対象: 2027年1〜3月に日本で売る候補（Meta 動画広告・CJ 中国直送・3,980円前後・仕入れ 995円以下が理想）
+
+■ 開けた・開けなかった
+開けた:
+ - Hubfluence（TikTok Shop US の推計 GMV・期間 2026/11/03〜12/02・12/03 更新）: 自動車全体／洗車・メンテ／車内アクセ／車外アクセ／車の電子機器／車のライト／修理工具／ホームケア用品／バスルーム用品／全体の売れ筋
+ - FindNiche（AliExpress US の自動車カテゴリ・データ日 2026-03-01＝古め）
+ - AdMapix（TikTok Shop 商品ページ・取得日の記載なし）
+ - Dropified（2027年1月の9品・2026/12/16）・Tradelle（2027年1月の12品・2026/11/10）・CJ ブログ（2026年11月の10品・2026/10/19）
+ - AfterShip（TikTok Shop の伸び率リスト＝日付が食い違い、使わない）・FastMoss（2026年4〜6月）
+ - Kickstarter/BackerKit の報道（Lens Lizard ほか）
+開けなかった・見つからなかった:
+ - Amazon.com の Movers & Shakers・Best Sellers（自動車・ホーム）＝HTTP 503（2回）
+ - Kalodata・EchoTik・Minea・Sell The Trend の公開ページ（今回は当たらず）
+ - Temu の売れ筋ページ（12月のランキングは見つからず）
+ - CJ の商品検索・仕入れ値（見られていない）
+ - Coupang・Shopee 台湾（公式の売れ筋は見つからず。Yahoo!台湾の車用品ランキングだけ見えた）
+
+■ 1. 候補（順位は Claude の判断。数字は出どころの推計そのまま）
+
+1) 洗車・拭き上げ用マイクロファイバータオル（大判・2〜5枚セット）
+ - 見た所: AliExpress US 自動車カテゴリ 1〜3位（累計 30.7万・30.1万・30.1万件、7日 12.4万／8.9万／14.0万件・価格 $1.18〜$9.59・データ日 2026-03-01＝FindNiche）／TikTok Shop US「Car Wash Accessories」GMV $1.9M・8.4万個・平均 $21.90（Hubfluence・11/3〜12/2）
+ - 合う理由: 洗う・拭く系で LOOTY の当たりの型。消耗品で2枚以上買う。電気・液体なし。前回からの1位候補が海外でも最上位
+ - 動画: 濡れたボンネットに1枚かけて引くだけで水が消える／吸水量をコップで見せる
+ - 仕入れ: AliExpress $1〜3（CJ は未確認）
+ - 注意: 「傷が付かない」「吸水◯倍」は根拠がないと景表法。安い品が多く比べられやすい（大判・厚手で差をつける）
+
+2) 車内クリーニングジェル（スライム状・吹き出し口やカップホルダーのホコリ取り）
+ - 見た所: TikTok で繰り返し話題（AOL・SlashGear の記事＝日付は古め）／ProductLair「過去1か月 6K+」＝媒体・期間不明で未確認
+ - 合う理由: 15秒で前後がはっきり（押し付けて剥がすとホコリが取れる）。安い・軽い・複数個買い
+ - 動画: 吹き出し口に押し当て→持ち上げるとホコリごと取れる
+ - 仕入れ: 未確認（米国の小売 $6〜9）
+ - 注意: ゲル（液体扱いか、航空便・CJ の配送区分を確認）。夏の車内で溶ける・べたつくという口コミが出やすい。「除菌」は書かない（薬機法）
+
+3) 緊急脱出ハンマー＋シートベルトカッター（2個組）
+ - 見た所: TikTok Shop の1商品で累計 199,906個・7日 145個（AdMapix・取得日不明）／Hubfluence の車内アクセで最大の型「Escape Tools」GMV $4.6M・3.3万個（ただしジャンプスターターが混ざっている可能性＝未確認）
+ - 合う理由: 運転席と助手席・家族の車で2個以上。電気・液体なし・サイズなし。前の候補⑧
+ - 動画: ガラス板を一押しで割る／ベルトをスッと切る
+ - 仕入れ: 未確認（Walmart で $5〜18）
+ - 注意: フロントガラス（合わせガラス）は割れない＝側面ガラス用と明記。「命を守る」など言い切りに注意。ポンチ型はばねの力で割る構造
+
+4) サンバイザー用マグネット写真クリップ（2個組）
+ - 見た所: TikTok Shop US 車外アクセ 5位 GMV $46K・5,425個・$8.70（Hubfluence・11/3〜12/2）
+ - 合う理由: 安く・軽く・2個組。子ども・ペットの写真を飾る贈り物需要
+ - 動画: サンバイザーに貼って写真をはさむ・取り替える
+ - 仕入れ: 未確認（SHEIN で類似 $2〜3）
+ - 注意: 「洗う・拭く・見えやすくする」型ではない＝LOOTY では弱い側の可能性。3,980円は高すぎる見込み（2個で 1,980〜2,480円帯か、セット物向き）
+
+5) 車内ディテイリングブラシセット（電気なし・柔らかい毛・吹き出し口／隙間用）
+ - 見た所: 「Car Wash Accessories」GMV $1.9M の中（個別の数字は未確認）／Alibaba のまとめ記事（2025年1月＝古い）
+ - 合う理由: 拭く・掃除の型。タオルと組んでセットにできる
+ - 動画: 吹き出し口の奥のホコリを1回でかき出す
+ - 仕入れ: 未確認
+ - 注意: 4-in-1マルチクリーナー（既存）と似すぎないもの（電気なし・毛の柔らかさ）を選ぶ
+
+6) ホイール・タイヤ用ブラシ（長い柄・スポークの奥まで届く形）
+ - 見た所: 「Car Wash Accessories」$1.9M の中にある型（個別の数字は未確認）。前の候補③
+ - 合う理由: 洗う型・年末年始の洗車。前後が見える
+ - 動画: 黒くなったホイールの内側をなでて白く戻る
+ - 仕入れ: 未確認
+ - 注意: 洗剤は付けない（液体を避ける）
+
+7) 車用ゴミ箱・吊り下げ収納（シート背面・コンソール）
+ - 見た所: 車内アクセ「Stowing & Tidying」GMV $642K・5.2万個・平均 $25.67（Hubfluence）
+ - 合う理由: 家族の車で2個。ただし LOOTY では収納・固定は当たり半々
+ - 動画: 散らかったドリンクホルダー → まとめて片付く
+ - 注意: シートボックス・隙間ポケット（既存）と重ならない形に
+
+8) 車内用ダスター／ほこり取り（ダッシュボード・家兼用）
+ - 見た所: ホームケアの「Dusters/Duster Heads」GMV $395K・3.5万個・平均 $19.73（Hubfluence）
+ - 合う理由: 拭く型・電気液体なし
+ - 注意: 個別の売れ筋商品は未確認。ガラスクロス（既存）と役割が近い
+
+9) 内装パネル剥がし（トリムリムーバー）セット
+ - 見た所: AliExpress US 8位 累計 12.4万件・$2.49〜2.77（FindNiche・2026-03-01・7日 0件＝勢いは落ちている）
+ - 合う理由: 安い。ただし DIY 好き向けで、日本の45歳以上の男性に刺さるかは未確認
+ - 注意: 動画で前後を見せにくい → 優先度は低い
+
+10) ローリングナイフシャープナー（電気なし・家庭用）
+ - 見た所: Tradelle の2027年1月の12品（仕入れ $7.93・売値 $39.99・月間検索 約52万・2026/11/10）
+ - 合う理由: 前後が分かる（紙が切れる・トマトが切れる）。値段帯が合う
+ - 注意: 仕入れ $7.93 は目標 995円（約 $6.5）を超える。刃物（配送・広告審査の可否は未確認）。車まわりではない
+
+11) 2027年1月の新年需要（参考・LOOTY の型からは外れる）
+ - Dropified（2026/12/16）: 折りたたみ腕立てボード（仕入れ $19.79）・ミニマッサージガン・LED フェイスマッサージャー・温熱マッサージャー各種
+ - Tradelle: 加重フラフープ（$7.98・検索 約4.2万）・貯金箱（$2.96）・ケトルベル用グリップ（$6.49）
+ - 合いそうなのは「加重フラフープ」「腕立てボード」程度。どれも車まわりではなく、多くは電気（PSE）・効き目の表現（薬機法）に注意
+
+■ 2. 売れているが日本・LOOTY のルールに合わないもの
+ - コードレス高圧洗浄ガン（SEESE 6-in-1・GMV $3.1M・約7万個・$37.80）＝電池（PSE・リチウム電池の配送）・値段も高い
+ - ジャンプスターター（NOCO・Hieha など）＝電池・高額
+ - ドラレコ・CarPlay アダプター・120W 車載充電器＝電子機器・高額・技適の確認が要る
+ - LED ストロボ・ボンネット隙間 LED・アンビエントライト（DIBMS・Ceesooi など）＝点滅灯・外装の灯火は保安基準（車検）に触れる恐れ。車内でも走行中の点灯は注意
+ - エアホーン・トレインホーン＝保安基準違反の恐れ
+ - カーステッカー＝作り物・在庫の種類が多い
+ - 吊り下げ芳香剤（Godrej aer・3.3万個）＝ゲル・香り物、成分表示が要る
+ - 水アカ取り・ヘッドライト研磨液・油膜クリーム（QIFOR は既に販売済みの型）＝液体
+ - 伸縮窓ガラスクリーナー（TikTok 3位 GMV $268K）＝既に販売済み
+ - 窓用フロストカバー（CJ の11月の推し）＝既に試した
+ - タッチ対応手袋・着る毛布・温熱マッサージャー＝冬の身につける物・電気
+ - ラチェットベルト（Rhino）・トノカバー＝米国のトラック文化・日本で需要が小さい
+ - Medicube などの美容液・サプリ＝薬機法
+ - ネズミよけポーチ＝効き目の表現が要る
+ - Lens Lizard（バックカメラ洗浄・Kickstarter 43万ドル以上・3,500人超）＝ウォッシャー液と配線が要る・$99・取り付けが車種ごと
+ - 電動スピンスクラバー（TikTok バスルーム4位）＝既に試した
+
+■ 3. 出どころ
+ - https://www.hubfluence.io/tiktok-shop-data/categories/automotive-and-motorcycle
+ - https://www.hubfluence.io/tiktok-shop-data/categories/automotive-and-motorcycle/car-washing-and-maintenance
+ - https://www.hubfluence.io/tiktok-shop-data/categories/automotive-and-motorcycle/car-interior-accessories
+ - https://www.hubfluence.io/tiktok-shop-data/categories/automotive-and-motorcycle/car-exterior-accessories
+ - https://www.hubfluence.io/tiktok-shop-data/categories/automotive-and-motorcycle/car-electronics
+ - https://www.hubfluence.io/tiktok-shop-data/categories/automotive-and-motorcycle/car-lights
+ - https://www.hubfluence.io/tiktok-shop-data/categories/automotive-and-motorcycle/car-repair-tools
+ - https://www.hubfluence.io/tiktok-shop-data/categories/home-supplies/home-care-supplies
+ - https://www.hubfluence.io/tiktok-shop-data/categories/home-supplies/bathroom-supplies
+ - https://www.hubfluence.io/tiktok-shop-data/products
+ - https://findniche.com/aliexpress/best-selling-automobiles-and-motorcycles-products-us
+ - https://www.admapix.com/tiktok-shop/product/2-in-1-emergency-window-breaker-and-seatbelt-cutter-1729415931952009891
+ - https://www.admapix.com/tiktok-shop/product/joytutus-2-pack-magnetic-mount-sun-visor-photo-clips-1731761618854974302
+ - https://productlair.com/dropshipping-products/automotive/car-cleaning-gel-and-slime-cleaner
+ - https://www.slashgear.com/1633562/car-cleaning-slime-viral-videos-tested
+ - https://www.dropified.com/blog/products-to-sell-in-january-2027/
+ - https://www.tradelle.io/blog/12-best-january-products-to-dropship-in-2027/
+ - https://cjdropshipping.com/blogs/winning-products/Best-Dropshipping-Products-November-2026
+ - https://www.fastmoss.com/blog/best-selling-tiktok-shop-products-us-q2-2026/
+ - https://www.junglescout.com/resources/reports/amazon-market-trends-car-care-and-cleaning/ （車用品は12月と3〜8月が山・検索の抜粋のみ）
+ - https://newatlas.com/automotive/backup-camera-cleaner-car-truck-lens-lizard-kickstarter
+ - https://www.backerkit.com/projects/lenslizard/lens-lizard-a-remote-controlled-backup-camera-cleaner
+ - https://tw.buy.yahoo.com/shopdaily/chart/3M_%E8%BB%8A%E5%85%A7%E7%94%A8%E5%93%81 （台湾の参考のみ）
+
+■ 限り
+ - Hubfluence・AdMapix・FindNiche はどれも第三者の推計。TikTok・AliExpress の公式数字ではない
+ - 米国の売れ筋で、日本の45歳以上の男性に合うかは未確認
+ - CJ の仕入れ値（送料込み）は見られていない
+ - Amazon の Movers & Shakers は開けなかったので、Amazon の「いま伸びている物」は入っていない
